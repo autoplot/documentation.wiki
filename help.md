@@ -1,6 +1,20 @@
 # Introduction
+Autoplot is an interactive browser for data on the web. In the same way that you browse content stored in HTML, JPEG, and PNG files on the web, Autoplot allows you to interactively browse data stored in CDF, netCDF, ASCII, and many more data file formats.
+
+Autoplot tries to create a sensible plot given a URL or a name of a data file on your computer so you can quickly get your data from one or more data files to a presentation- or publication-ready graphic within minutes. Plots are zoomable and annotations are easily adjusted.
+
+Feel free to ask questions on the discussion group mailto:autoplot@groups.google.com if you need assistance, or browse the archive there at https://groups.google.com/forum/#!forum/autoplot.
 
 # Installation
+Autoplot can be found at http://autoplot.org/latest/.  It is typically started with Java's WebStart, where clicking on the "Start Autoplot" link will download and start the application after security risk dialogs are confirmed.  Development releases with new features and bug fixes are made about once a week.  Though each release is tested using a suite of automatic tests, these development releases may contain new bugs which could interfere use, and should not be used in production environments. Production-quality releases have been more thoroughly tested, and made monthly.
+
+WebStart has been end-of-lifed by Oracle and other methods are often used.  
+
+On Macs, a .dmg file which contains the Autoplot release and a bundled version of the Java Runtime Environment is used.  This 70Mb download is signed and should run on macs.
+
+Windows machines can use the "single-jar" release.  This is downloaded, and then double-clicking on the jar should launch the application.
+
+On Linux machines, the single-jar release can be used as well.  We've prepended a bash launch script at its beginning so that if the downloaded jar's executable bit is set, it can be launched like any other executable file.   
 
 # Getting Started
 ## Bookmarks
