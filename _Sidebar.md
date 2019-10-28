@@ -1,0 +1,50 @@
+# Introduction
+
+# Installation
+
+# Getting Started
+## Bookmarks
+## Navigation
+### zoom in
+### undo
+## URIs that Point to Data Files
+### Download a CDF and Plot it with Autoplot
+### Load a CDF directly from a website
+## URIs that Point to Data Servers
+### CDAWeb
+### HAPI
+## URIs 
+### History
+### URI uses
+## Saving Plots to .vap Files
+### Saving to vap files 
+### Loading vap files
+
+# Data Sources
+## ASCII Files
+## CDF Files
+## HDF/NetCDF Files
+## Aggregation
+## CDAWeb
+## Das2Servers
+## HAPI Servers
+
+# Exporting Data
+## Export Types
+## Additional controls
+## Aggregation
+
+# PNGWalk Tool
+
+# Annotations
+
+# Advanced Topics
+## Granny Strings 
+## Colors
+## TimeSeriesBrowse and other Capabilities
+## Events Lists
+## Caching
+## Autoranging
+## Managing Autoplot's Data Cache
+
+# Scripting
