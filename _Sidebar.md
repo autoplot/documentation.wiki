@@ -3,8 +3,11 @@
 # [Installation](help#Installation)
 
 # [Getting Started](help#Getting Started)
+
 ## [Bookmarks](help#Bookmarks)
+
 ## [Navigation](help#Navigation)
+
 ### zoom in
 ### undo
 ## URIs that Point to Data Files
