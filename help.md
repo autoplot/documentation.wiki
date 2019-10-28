@@ -18,6 +18,9 @@ Windows machines can use the "single-jar" release.  This is downloaded, and then
 
 On Linux machines, the single-jar release can be used as well.  We've prepended a bash launch script at its beginning so that if the downloaded jar's executable bit is set, it can be launched like any other executable file.   
 
+![autoplot logo](http://autoplot.org/data/logos/logo48.png)
+![autoplot logo](http://autoplot.org/data/logos/logo48.png|align=right)
+
 # Getting Started
 ## Bookmarks
 ## Navigation
