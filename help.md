@@ -16,10 +16,9 @@ On Macs, a .dmg file which contains the Autoplot release and a bundled version o
 
 Windows machines can use the "single-jar" release.  This is downloaded, and then double-clicking on the jar should launch the application.
 
-On Linux machines, the single-jar release can be used as well.  We've prepended a bash launch script at its beginning so that if the downloaded jar's executable bit is set, it can be launched like any other executable file.   
+<img src="http://autoplot.org/data/logos/logo48.png" align="right" alt="autoplot logo">
 
-![autoplot logo](http://autoplot.org/data/logos/logo48.png)
-![autoplot logo|align=right](http://autoplot.org/data/logos/logo48.png)
+On Linux machines, the single-jar release can be used as well.  We've prepended a bash launch script at its beginning so that if the downloaded jar's executable bit is set, it can be launched like any other executable file.   
 
 # Getting Started
 ## Bookmarks
