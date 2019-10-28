@@ -1,6 +1,7 @@
 # Introduction
 
 # Installation
+[Installation](help#Installation)
 
 # Getting Started
 ## Bookmarks
