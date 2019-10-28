@@ -3,7 +3,9 @@ Autoplot is an interactive browser for data on the web. In the same way that you
 
 Autoplot tries to create a sensible plot given a URL or a name of a data file on your computer so you can quickly get your data from one or more data files to a presentation- or publication-ready graphic within minutes. Plots are zoomable and annotations are easily adjusted.
 
-Feel free to ask questions on the discussion group mailto:autoplot@groups.google.com if you need assistance, or browse the archive there at https://groups.google.com/forum/#!forum/autoplot.
+Feel free to ask questions on the discussion group autoplot@groups.google.com if you need assistance, or browse the archive there at https://groups.google.com/forum/#!forum/autoplot.
+
+This document is intended to introduce scientists to the software and go over its features.  Autoplot is intended to be easy to use for new scientists, but quite capable and suitable for those who wish to use it for most of their science products.  This document tries to be comprehensive, but one needn't understand later sections to use the software productively.
 
 # Installation
 Autoplot can be found at http://autoplot.org/latest/.  It is typically started with Java's WebStart, where clicking on the "Start Autoplot" link will download and start the application after security risk dialogs are confirmed.  Development releases with new features and bug fixes are made about once a week.  Though each release is tested using a suite of automatic tests, these development releases may contain new bugs which could interfere use, and should not be used in production environments. Production-quality releases have been more thoroughly tested, and made monthly.
