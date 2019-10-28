@@ -1,3 +1,5 @@
+**Help Table of Contents**
+
 # [Introduction](help#Introduction)
 
 # [Installation](help#Installation)
