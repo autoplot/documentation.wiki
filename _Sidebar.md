@@ -2,10 +2,8 @@
 
 # [Installation](help#Installation)
 
-# [Getting Started](help#Getting Started)
-
+# [Getting Started](help#Getting_Started)
 ## [Bookmarks](help#Bookmarks)
-
 ## [Navigation](help#Navigation)
 
 ### zoom in
