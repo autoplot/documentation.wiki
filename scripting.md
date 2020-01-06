@@ -55,3 +55,35 @@ Autoplot application isn't running--just its libraries.  The other context is
 the application context, and this has access to everything, including references
 to the running application.  These can load dataset URIs making plots, respond
 to mouse events, and create new plot rendering types.
+
+## Data Source Context
+Here scripts can load in data and return a new dataset (or datasets). This is 
+the "data source context" and these are files that can be used as if they were 
+datasets. If the above script were saved in the file 
+"http://autoplot.org/data/imageDiff.jyds," then 
+http://autoplot.org/data/imageDiff.jyds?result would refer to this dataset. 
+This allows scientists to publish operations done to data as well as data 
+itself. Note these scripts are unaware of the Autoplot application, they can 
+load and operate on data, but they cannot plot it. Commands available in this 
+context are described below under the section "Ops."
+
+Script examples: https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/JythonDataSource/src/ 
+and http://autoplot/cookbook#Scripting. 
+
+## Application Context
+These scripts access the application itself. Take for example the following application:
+
+plot( 'vap+cdaweb:ds=AC_H2_MFI&id=Magnitude&timerange=2010-01-01' )
+trs= generateTimeRanges( '$Y-$m-$d', '2010-January' )
+for tr in trs:
+   dom.timeRange= DatumRangeUtil.parseTimeRange(tr)
+   writeToPng( '/tmp/%s.png' % tr )
+
+This script would run the application through each day of the month January 2010, making images of each day. All commands are available in this context.
+
+Examples are available at 
+https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/Autoplot/src/scripts/ 
+and http://autoplot/cookbook#Scripting. 
+
+This javadoc, http://apps-pw.physics.uiowa.edu/hudson/job/autoplot-javadoc2017/lastSuccessfulBuild/artifact/doc/org/autoplot/ScriptContext.html,
+describes the commands available in this Jython Application Context. 
