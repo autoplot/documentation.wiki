@@ -88,5 +88,7 @@ Examples are available at
 https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/Autoplot/src/scripts/ 
 and http://autoplot/cookbook#Scripting. 
 
-This javadoc, http://apps-pw.physics.uiowa.edu/hudson/job/autoplot-javadoc2017/lastSuccessfulBuild/artifact/doc/org/autoplot/ScriptContext.html,
-describes the commands available in this Jython Application Context. 
+This javadoc, https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/autoplot/ScriptContext.html,
+describes the additional commands available in this Jython Application Context. 
+Note the symbol "dom" is also available in Application Context scripts, and is
+the state of the application canvas.
