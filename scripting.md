@@ -62,6 +62,7 @@ the "data source context" and these are files that can be used as if they were
 datasets. If the above script were saved in the file 
 "http://autoplot.org/data/imageDiff.jyds," then 
 http://autoplot.org/data/imageDiff.jyds?result would refer to this dataset. 
+(Note result is what's plotted by default.)
 This allows scientists to publish operations done to data as well as data 
 itself. Note these scripts are unaware of the Autoplot application, they can 
 load and operate on data, but they cannot plot it. Commands available in this 
@@ -73,11 +74,13 @@ and http://autoplot/cookbook#Scripting.
 ## Application Context
 These scripts access the application itself. Take for example the following application:
 
+~~~~~
 plot( 'vap+cdaweb:ds=AC_H2_MFI&id=Magnitude&timerange=2010-01-01' )
 trs= generateTimeRanges( '$Y-$m-$d', '2010-January' )
 for tr in trs:
    dom.timeRange= DatumRangeUtil.parseTimeRange(tr)
    writeToPng( '/tmp/%s.png' % tr )
+~~~~~
 
 This script would run the application through each day of the month January 2010, making images of each day. All commands are available in this context.
 
