@@ -19,7 +19,7 @@ result= abs( ds2- ds1 )
 It should be fairly clear what the script does.  It loads in two grayscale views of images, and then assigns the absolute difference to the variable "result."  This variable could then be plotted, for example, or we might look for the greatest difference. 
 
 # Script Editor
-<img align="right" src="scriptEditor.png">
+<img align="right" src="image/ScriptEditor.png">
 
 Autoplot provides a editor GUI for working with scripts. Selecting Options&rarr;Enable Feature&rarr;Script Panel will reveal a tab named "script" where scripts may be entered and executed. The editor provides simple completions for this environment. To see completions, enter TAB or ctrl-space. 
 
