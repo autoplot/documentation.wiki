@@ -50,4 +50,4 @@
 ## Autoranging
 ## Managing Autoplot's Data Cache
 
-# Scripting
+# [Scripting](scripting)
