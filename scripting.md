@@ -16,4 +16,4 @@ ds2= getDataSet( 'http://autoplot.org/data/image/Capture_00159.jpg?channel=greys
 result= abs( ds2- ds1 )
 ~~~~~
 
-It should be fairly clear what the script does: load in two grayscale views of images, and then assign the absolute difference to the variable result. This variable could then be plotted, for example, or we might look for the greatest difference. 
+It should be fairly clear what the script does.  It loads in two grayscale views of images, and then assigns the absolute difference to the variable "result."  This variable could then be plotted, for example, or we might look for the greatest difference. 
