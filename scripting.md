@@ -17,3 +17,9 @@ result= abs( ds2- ds1 )
 ~~~~~
 
 It should be fairly clear what the script does.  It loads in two grayscale views of images, and then assigns the absolute difference to the variable "result."  This variable could then be plotted, for example, or we might look for the greatest difference. 
+
+# Script Editor
+<img align="right" src="scriptEditor.png">
+Autoplot provides a editor GUI for working with scripts. Selecting Options&rarr;Enable Feature&rarr;Script Panel will reveal a tab named "script" where scripts may be entered and executed. The editor provides simple completions for this environment. To see completions, enter TAB or ctrl-space. 
+
+Note the completions use a trick to work, and that is to refactor the script to an equivalent script which can be executed immediately. This works by reducing the script to just imports and constructor calls, and to a number of routines which are known to be quick. Of course this doesn't always work, but provides pretty good results. However, because of this, some parts of the code can not support completions, like callbacks from Java code (def boxSelected). It's also possible that a constructor call is very slow, which would hang completions, but this assumption has been effective. Last, there may be some side effects that occur as well, like GUIs created. The completions are getting more attention than before as many more people are using the editor, and this code is maturing. 
