@@ -1,4 +1,5 @@
-**Help Table of Contents**
+Table Of Contents
+-----------------
 
 # [Introduction](help#Introduction)
 
