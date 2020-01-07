@@ -148,3 +148,5 @@ condition is true, and ds[r[-1,0],r[-1,1]] is the last.
 The third command plots the subset of the data where the condition is true, 
 using "My Data" for the title of the plot.
 
+<img src="image/completions.png" width=300>
+Tab completions are useful for looking up command documentation.  
