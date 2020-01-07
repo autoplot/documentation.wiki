@@ -49,14 +49,14 @@ than before as many more people are using the editor, and this code is maturing.
 The editor also has a control for the context where the script will be run.  You
 may know already that there are two kinds of scripts: application context and
 data source context.  Data source context scripts know only what's needed to
-load data.  These might be called by a server and used to send numbers to a 
+load data.  These might be called by a server and used to send data to a 
 remote client.  These don't have the command "plot," for example, because the 
 Autoplot application isn't running--just its libraries.  The other context is
 the application context, and this has access to everything, including references
 to the running application.  These can load dataset URIs making plots, respond
 to mouse events, and create new plot rendering types.
 
-## Data Source Context
+# Data Source Context
 Here scripts can load in data and return a new dataset (or datasets). This is 
 the "data source context" and these are files that can be used as if they were 
 datasets. If the above script were saved in the file 
@@ -71,8 +71,11 @@ context are described below under the section "Ops."
 Script examples: https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/JythonDataSource/src/ 
 and http://autoplot/cookbook#Scripting. 
 
-## Application Context
-These scripts access the application itself. Take for example the following application:
+These scripts are saved with the extension ".jyds" and like all Autoplot data
+can reside on a web site so that anyone can use them from any where.
+
+# Application Context
+These scripts access the application itself. Take the following:
 
 ~~~~~
 plot( 'vap+cdaweb:ds=AC_H2_MFI&id=Magnitude&timerange=2010-01-01' )
@@ -82,7 +85,8 @@ for tr in trs:
    writeToPng( '/tmp/%s.png' % tr )
 ~~~~~
 
-This script would run the application through each day of the month January 2010, making images of each day. All commands are available in this context.
+This script would run the application through each day of the month January 
+2010, making images of each day.  All commands are available in this context.
 
 Examples are available at 
 https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/Autoplot/src/scripts/ 
@@ -92,3 +96,24 @@ This javadoc, https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfu
 describes the additional commands available in this Jython Application Context. 
 Note the symbol "dom" is also available in Application Context scripts, and is
 the state of the application canvas.
+
+Application context scripts are saved with the extension ".jy" and scripts need
+not be saved to disk to run.
+
+# Getting Started
+This document hopes to introduce scripting sufficiently that the scientist will
+be enabled to understand scripts encountered and write scripts on their own.  
+There are hundreds of commands available, and this section starts with a number
+of commonly used commands to introduce scripting.
+
+|Name|description|example|
+|:----|:----|:----|
+|getFile|retrieve a file to make it local to the machine|print(getFile('http://autoplot.org/data/14MB.qds').length())|
+|getDataSet|load the URI into memory|ds=getDataSet('http://autoplot.org/data/14MB.qds')|
+|ds.putProperty|set a property for the data|ds.putProperty(QDataSet.TITLE,'14 MB of data')|
+|plot|plot the data set|plot(ds,ytitle='14MB')|
+|trim|trim the data to the indeces or range|ds=trim(ds,datumRange('2014-01-01T01:00/02:00'))|
+|where|return indeces where the condition is true|r=where(ds.gt(0))|
+|sum|return the sum of the data|print(sum(ds[where(ds.gt(0))]))|
+|reduceMax|return the maximum value found in rows of the dataset|ds=randu(20,10)<br>plot(reduceMax(ds,1))|
+
