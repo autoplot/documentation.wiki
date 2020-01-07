@@ -106,7 +106,7 @@ be enabled to understand scripts encountered and write scripts on their own.
 There are hundreds of commands available, and this section starts with a number
 of commonly used commands to introduce scripting.
 
-|Name|Description|Example|
+|Name |<div style='width:200px'>Description</div>|<div style='width:200px'>Example</div>|
 |:----|:----|:----|
 |getFile|retrieve a file to make it local to the machine|`print(getFile('http://autoplot.org/data/14MB.qds',monitor).length())`|
 |getDataSet|load the URI into memory|`ds=getDataSet('http://autoplot.org/data/14MB.qds',monitor)`|
@@ -117,5 +117,6 @@ of commonly used commands to introduce scripting.
 |sum|return the sum of the data|`print(sum(ds[where(ds.gt(1e5))]))`|
 |reduceMax|return the maximum value found in rows of the dataset|`plot(reduceMax(ds,1))`|
 
-You can try each of these commands interactively in the log console, at the "AP>" prompt.
+You can try each of these commands interactively in the log console at the "AP>" prompt, or
+in the script window.
 
