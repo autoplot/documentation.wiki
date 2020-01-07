@@ -117,6 +117,34 @@ of commonly used commands to introduce scripting.
 |sum|return the sum of the data|`print(sum(ds[where(ds.gt(1e5))]))`|
 |reduceMax|return the maximum value found in rows of the dataset|`plot(reduceMax(ds,1))`|
 
-You can try each of these commands interactively in the log console at the "AP>" prompt, or
-in the script window.
+You can try each of these commands interactively in the log console at the "AP>"
+prompt, or
+in the script panel.  If your console is not enabled, activate it with 
+[menubar]&rarr;Options&rarr;Enable Feature&rarr;Log Console.  You will also want
+to enable the script panel as well.
+
+Here is an example script you can try:
+
+~~~~~
+ds=getDataSet('http://autoplot.org/data/14MB.qds',monitor)
+r=where(ds.gt(1e5))
+plot(ds[r],title='My Data')
+~~~~~
+
+The first line loads the data into the variable "ds" using the monitor.  When a
+script is run, a number of variables are already defined, like monitor which is
+a device for providing progress feedback.  The variable ds is a QDataSet, which
+is like an array in any other language, but can also carry metadata and also
+contains the time tags.
+
+The second line uses the "where" command, which is much like the IDL where 
+command, to return a list of indices showing where the condition is true.  Note
+that ds is a two-index dataset, or "rank 2" dataset, containing measurements
+for each time and energy of the dataset.  The variable "r" is also rank 2, but
+the first index is for the count of true positions, and the second index is for
+the number of indices.  So ds[r[0,0],r[0,1]] is the first value where the 
+condition is true, and ds[r[-1,0],r[-1,1]] is the last.
+
+The third command plots the subset of the data where the condition is true, 
+using "My Data" for the title of the plot.
 
