@@ -150,3 +150,123 @@ using "My Data" for the title of the plot.
 
 <img src="image/completions.png" width=300><br>
 Tab completions are useful for looking up command documentation.  
+
+# Building Scripts
+
+## Use of Progress Monitor
+All scripts have a progress monitor that can be used to provide feedback to 
+users. This is the variable 'monitor' and is used like so:
+
+~~~~~
+monitor.setTaskSize(200)                     # the number of steps (arbitrary units)
+monitor.started()                            # the task is started  
+
+for i in xrange(200):                        # xrange(200) iterates through 0,1,...,198,199
+   if ( monitor.isCancelled() ): break       # check to see if the task has been cancelled.
+   monitor.setProgressMessage('at %d' % i)   # this describes actions done to perform the task.  
+   monitor.setTaskProgress(i)
+   sleep(100)                                # sleep for 100 milliseconds
+
+monitor.finished()     # indicate the task is complete
+~~~~~
+A well-written script will use the monitor to effectively convey information to
+the user. Imagine the scientist is the CEO of a company, and the script is the
+Manager of a process. The process is implemented by a Worker. All three parties
+use the progress monitor. The Worker calls setProgressMessage and 
+setTaskProgress to convey the state of the task. The Worker checks isCancelled 
+to see if they can abort the process. The Manager calls setLabel to convey the 
+overall goal of the progress. Typically Autoplot will play the role of the 
+Manager, setting the label "loading data" or "executing script", but it is 
+acceptable for the script to take on this role as well, since it can be more 
+descriptive.
+
+## Adding Controls
+Controls are added to the script using the "getParam" call.  This call will 
+get numbers, strings, URIs, and other types, using named parameters.  Further,
+default values must be specified as well, and a single-line label may be used
+to describe the control.  These controls are usually provided to the scientist
+using the script as a Java GUI control, but using a call like this allows 
+scripts to be called from the command line with command line arguments, or from
+a web server where HTML is used to create the controls.
+
+~~~~~
+s= getParam( 's', 'deflt', 'label to describe' )   # gets a string parameter, with default value "deflt"
+f= getParam( 'f', 2.34, 'label to describe' )      # gets a float parameter, with default value 2.34
+i= getParam( 'i', 100, 'array size' )              # gets an integer parameter.  Be careful--user input of a real is truncated, so 100 is quite different than
+f= getParam( 'f', 100.0, 'volume' )                # gets a float parameter. 
+e= getParam( 'e', 'RBSPA', 'spacecraft', [ 'RBSPA', 'RBSPB' ] )   # enumeration with the values given
+b= getParam( 'v', 'F', 'apply correction', [ 'T', 'F' ] )         # booleans are just enumerations with the values 'T' and 'F'
+l= getParam( 'l', 0, 'threshold', { 'labels':['all','<20','20-50','>50'], values:[0,1,2,3]  # labels provided for each value of enumeration.
+~~~~~
+Autoplot will look for this in scripts and automatically add to GUI. The type is
+determined by the default value. Types are shown above, and there are also 
+"Datums" which are a physical quantity (like 5Hz), "DatumRanges" which span a 
+range from min datum to max datum, often used for time ranges, "URIs" which 
+locate data, and "URLs" which locate web resources. Note files are not a type, 
+and URLs can be used for this purpose with the "file:" prefix.
+
+This is mostly used for .jyds scripts that create new datasets, but all script 
+types can use this command. The jyds plugin creates a GUI by simplifying the 
+script to just getParam calls and trivial commands.
+
+Enumerations are supported as well, where a list of possible values is 
+enumerated. For example:
+~~~~~
+sensor= getParam( 'sensor', 'left', 'sensor antenna', ['left','right'] )
+~~~~~
+will get the parameter sensor, which can be either left or right (with left as 
+the default). When a GUI is created, a droplist of possible values is used 
+instead of a text entry field.
+
+Last, booleans are allowed, and a checkbox is used when a GUI is produced:
+~~~~~
+correct= getParam( 'correct', 'T', 'perform correction on the data', [ 'T', 'F' ] )
+~~~~~
+Note you cannot use the result as a boolean in the Jython code. You must 
+compare it to 'T'.
+
+Application-context scripts can use get param as well. When the execute button 
+is pressed the default values are used, but when shift-Execute is pressed a 
+dialog for controlling the parameters is shown. Scripts can be run from the 
+command line as well, and would look like:
+~~~~~
+java -cp autoplot.jar org.autoplot.AutoplotUI --script /tmp/myscript.jy sensor=right correct=T
+~~~~~
+
+## Exceptions and Logging
+Often a process will typically execute, but we know exceptional cases may occur and we want to invoke special code to handle them. For example, we may open a sequence of files, and if one is misformatted, we want to log it to a file and carry on with processing other files.
+
+In Jython we use try/exception blocks, something like:
+~~~~~
+try: 
+    plot( uri )
+    writeToPng( '/tmp/pngs/%s.png' % uri )
+except Exception, ex:
+    ERROR.write( '# unable to plot ' + uri + ' because of ' + str(ex) )
+~~~~~
+and sometimes you need to throw an exception, indicating a strange case the 
+script has encountered:
+~~~~~
+if ds.length()==0:
+    raise Exception('Dataset is empty')
+~~~~~
+Logging is useful for providing feedback to the script developer when things
+are broken but suppressing information when it's not needed.
+~~~~~
+from java.util.logging import Logger,Level
+from org.das2.util import LoggerManager
+logger= Logger.getLogger('myScript')
+logger.setLevel(Level.DEBUG) # Normally this is set to INFO, meaning only informational messages are printed.
+logger.debug('loading data')
+~~~~~
+Using Loggers is useful, because you can set the level to Level.DEBUG when debugging
+code, but then leave it at Level.INFO when using it for science.
+
+## Symbols Automatically Defined
+
+|name|description|
+|:----|:----|
+|monitor|progress monitor|
+|DOM|object representing the state of the current application|
+|PWD|directory containing the script, which can be http://...|
+
