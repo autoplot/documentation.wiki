@@ -112,8 +112,10 @@ of commonly used commands to introduce scripting.
 |getDataSet|load the URI into memory|`ds=getDataSet('http://autoplot.org/data/14MB.qds',monitor)`|
 |ds.putProperty|set a property for the data|`ds.putProperty(QDataSet.TITLE,'14 MB of data')`|
 |plot|plot the data set|`plot(ds,ytitle='14MB'`)|
-|trim|trim the data to the indeces or range|`ds=trim(ds,datumRange('2014-01-01T01:00/02:00'))`|
-|where|return indeces where the condition is true|`r=where(ds.gt(0))`|
-|sum|return the sum of the data|`print(sum(ds[where(ds.gt(0))]))`|
-|reduceMax|return the maximum value found in rows of the dataset|`ds=randu(20,10)<br>plot(reduceMax(ds,1))`|
+|trim|trim the data to the indeces or range|`ds=trim(ds,datumRange('2000-01-19T01:00/2000-01-20T10:00'))`|
+|where|return indeces where the condition is true|`r=where(ds.gt(1e5))`|
+|sum|return the sum of the data|`print(sum(ds[where(ds.gt(1e5))]))`|
+|reduceMax|return the maximum value found in rows of the dataset|`plot(reduceMax(ds,1))`|
+
+You can try each of these commands interactively in the log console, at the "AP>" prompt.
 
