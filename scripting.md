@@ -109,7 +109,7 @@ of commonly used commands to introduce scripting.
 |Name|Description|Example|
 |:----|:----|:----|
 |getFile|retrieve a file to make it local to the machine|`print(getFile('http://autoplot.org/data/14MB.qds',monitor).length())`|
-|getDataSet|load the URI into memory|ds=getDataSet(`'http://autoplot.org/data/14MB.qds',monitor)`|
+|getDataSet|load the URI into memory|`ds=getDataSet('http://autoplot.org/data/14MB.qds',monitor)`|
 |ds.putProperty|set a property for the data|`ds.putProperty(QDataSet.TITLE,'14 MB of data')`|
 |plot|plot the data set|`plot(ds,ytitle='14MB'`)|
 |trim|trim the data to the indeces or range|`ds=trim(ds,datumRange('2014-01-01T01:00/02:00'))`|
