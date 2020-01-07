@@ -196,7 +196,8 @@ i= getParam( 'i', 100, 'array size' )              # gets an integer parameter. 
 f= getParam( 'f', 100.0, 'volume' )                # gets a float parameter. 
 e= getParam( 'e', 'RBSPA', 'spacecraft', [ 'RBSPA', 'RBSPB' ] )   # enumeration with the values given
 b= getParam( 'v', 'F', 'apply correction', [ 'T', 'F' ] )         # booleans are just enumerations with the values 'T' and 'F'
-l= getParam( 'l', 0, 'threshold', { 'labels':['all','<20','20-50','>50'], values:[0,1,2,3]  # labels provided for each value of enumeration.
+l= getParam( 'l', 0, 'threshold', 
+             { 'labels':['all','<20','20-50','>50'], 'values':[0,1,2,3] } ) # labels provided for each value of enumeration.
 ~~~~~
 Autoplot will look for this in scripts and automatically add to GUI. The type is
 determined by the default value. Types are shown above, and there are also 
