@@ -326,6 +326,12 @@ and then run at the command line:
 /usr/bin/java -jar /home/jbf/bin/autoplot.jar --headless --testPngFilename=/tmp/foo.png --script=demoParams.jy nc=4 noise=0.01
 ~~~~~
 
+Autoplot's "Run Batch" tool takes a script and generates parameter states and
+runs the script against each state.  For example, suppose you want to detect an
+error condition in your data.  You could write a script that detects if one 
+day's data contains the condition, then use the Run Batch tool to test the 
+entire mission.
+
 Scripts are useful for testing as well.  The Autoplot testing server contains 
 hundreds of scripts which verify corners of its functionality which aren't 
 tested using .vap files.  Often scripts are provided by others which demonstrate
