@@ -325,3 +325,6 @@ and then run at the command line:
 ~~~~~
 /usr/bin/java -jar /home/jbf/bin/autoplot.jar --headless --testPngFilename=/tmp/foo.png --script=demoParams.jy nc=4 noise=0.01
 ~~~~~
+
+# Relation Between Nouns
+A .jy file can refer to a .vap file.  A .vap file can refer to a .jyds file.
