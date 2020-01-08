@@ -112,7 +112,7 @@ of commonly used commands to introduce scripting.
 |getDataSet|load the URI into memory|`ds=getDataSet('http://autoplot.org/data/14MB.qds',monitor)`|
 |ds.putProperty|set a property for the data|`ds.putProperty(QDataSet.TITLE,'14 MB of data')`|
 |plot|plot the data set|`plot(ds,ytitle='14MB'`)|
-|trim|trim the data to the indeces or range|`ds=trim(ds,datumRange('2000-01-19T01:00/2000-01-20T10:00'))`|
+|trim|trim the data to the indeces or range|`tr='2000-01-19T01:00/2000-01-20T10:00'`<br>`ds=trim(ds,datumRange(tr))`|
 |where|return indeces where the condition is true|`r=where(ds.gt(1e5))`|
 |sum|return the sum of the data|`print(sum(ds[where(ds.gt(1e5))]))`|
 |reduceMax|return the maximum value found in rows of the dataset|`plot(reduceMax(ds,1))`|
@@ -124,7 +124,6 @@ in the script panel.  If your console is not enabled, activate it with
 to enable the script panel as well.
 
 Here is an example script you can try:
-
 ~~~~~
 ds=getDataSet('http://autoplot.org/data/14MB.qds',monitor)
 r=where(ds.gt(1e5))
