@@ -338,8 +338,5 @@ tested using .vap files.  Often scripts are provided by others which demonstrate
 a bug, and these scripts are incorporated into the testing environment to ensure
 the bug doesn't return.
 
-test
-
-
 # Relation Between Nouns
 A .jy file can refer to a .vap file.  A .vap file can refer to a .jyds file.
