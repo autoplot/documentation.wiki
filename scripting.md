@@ -108,8 +108,8 @@ of commonly used commands to introduce scripting.
 
 |Name |<div style='width:200px'>Description</div>|<div style='width:200px'>Example</div>|
 |:----|:----|:----|
-|getFile|retrieve a file to make it local to the machine|`f='http://autoplot.org/data/14MB.qds'`<br>`print(getFile(f),monitor).length())`|
-|getDataSet|load the URI into memory|`u='http://autoplot.org/data/14MB.qds'`<br>`ds=getDataSet(u,monitor)`|
+|getFile|retrieve a file to make it local to the machine|`f='http://autoplot.org/data/14MB_1.qds'`<br>`print(getFile(f),monitor).length())`|
+|getDataSet|load the URI into memory|`u='http://autoplot.org/data/14MB_1.qds'`<br>`ds=getDataSet(u,monitor)`|
 |ds.putProperty|set a property for the data|`ds.putProperty(QDataSet.TITLE,'14 MB of data')`|
 |plot|plot the data set|`plot(ds,ytitle='14MB'`)|
 |trim|trim the data to the indeces or range|`tr='2000-01-19T01:00/2000-01-20T10:00'`<br>`ds=trim(ds,datumRange(tr))`|
@@ -155,7 +155,6 @@ Tab completions are useful for looking up command documentation.
 ## Use of Progress Monitor
 All scripts have a progress monitor that can be used to provide feedback to 
 users. This is the variable 'monitor' and is used like so:
-
 ~~~~~
 monitor.setTaskSize(200)                     # the number of steps (arbitrary units)
 monitor.started()                            # the task is started  
@@ -187,7 +186,6 @@ to describe the control.  These controls are usually provided to the scientist
 using the script as a Java GUI control, but using a call like this allows 
 scripts to be called from the command line with command line arguments, or from
 a web server where HTML is used to create the controls.
-
 ~~~~~
 s= getParam( 's', 'deflt', 'label to describe' )   # gets a string parameter, with default value "deflt"
 f= getParam( 'f', 2.34, 'label to describe' )      # gets a float parameter, with default value 2.34
@@ -261,7 +259,7 @@ logger.debug('loading data')
 ~~~~~
 Using Loggers is useful, because you can set the level to Level.DEBUG when debugging
 code, but then leave it at Level.INFO when using it for science.
-
+<img src='image/consoleSettings.png' width=800>
 ## Symbols Automatically Defined
 
 |name|description|
