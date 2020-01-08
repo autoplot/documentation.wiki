@@ -169,7 +169,7 @@ for i in xrange(100):                        # xrange(200) iterates through 0,1,
 monitor.finished()     # indicate the task is complete
 ~~~~~
 A well-written script will use the monitor to effectively convey information to
-the user. Imagine the scientist is the CEO of a company, and the script is the
+its user. Imagine the scientist is the CEO of a company, and the script is the
 Manager of a process. The process is implemented by a Worker. All three parties
 use the progress monitor. The Worker calls setProgressMessage and 
 setTaskProgress to convey the state of the task. The Worker checks isCancelled 
