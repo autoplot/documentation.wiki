@@ -229,7 +229,7 @@ problem:
 correct= getParam( 'correct', True, 'perform correction on the data', [ True, False ] )
 if correct: doCorrection()
 ~~~~~
-Application-context scripts can use get param as well. When the execute button 
+Application-context scripts can use getParam as well.  When the execute button 
 is pressed the default values are used, but when shift-Execute is pressed a 
 dialog for controlling the parameters is shown. Scripts can be run from the 
 command line as well, and would look like:
@@ -238,7 +238,10 @@ java -cp autoplot.jar org.autoplot.AutoplotUI --script /tmp/myscript.jy sensor=r
 ~~~~~
 
 ## Exceptions and Logging
-Often a process will typically execute, but we know exceptional cases may occur and we want to invoke special code to handle them. For example, we may open a sequence of files, and if one is misformatted, we want to log it to a file and carry on with processing other files.
+Often a process will typically execute, but we know exceptional cases may occur 
+and we want to invoke special code to handle them. For example, we may open a 
+sequence of files, and if one is misformatted, we want to log it to a file and 
+carry on with processing other files.
 
 In Jython we use try/exception blocks, something like:
 ~~~~~
