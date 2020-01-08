@@ -154,7 +154,7 @@ Tab completions are useful for looking up command documentation.
 
 ## Use of Progress Monitor
 All scripts have a progress monitor that can be used to provide feedback to 
-users. This is the variable 'monitor' and is used like so:
+the script's invoker.  This is the variable 'monitor' and is used like so:
 ~~~~~
 monitor.setTaskSize(200)                     # the number of steps (arbitrary units)
 monitor.started()                            # the task is started  
@@ -169,7 +169,7 @@ for i in xrange(100):                        # xrange(200) iterates through 0,1,
 monitor.finished()     # indicate the task is complete
 ~~~~~
 A well-written script will use the monitor to effectively convey information to
-its user. Imagine the scientist is the CEO of a company, and the script is the
+the person running it. Imagine the scientist is the CEO of a company, and the script is the
 Manager of a process. The process is implemented by a Worker. All three parties
 use the progress monitor. The Worker calls setProgressMessage and 
 setTaskProgress to convey the state of the task. The Worker checks isCancelled 
@@ -190,7 +190,7 @@ a web server where HTML is used to create the controls.
 ~~~~~
 s= getParam( 's', 'deflt', 'label to describe' )   # gets a string parameter, with default value "deflt"
 f= getParam( 'f', 2.34, 'label to describe' )      # gets a float parameter, with default value 2.34
-i= getParam( 'i', 100, 'array size' )              # gets an integer parameter.  Be careful--user input of a real is truncated, so 100 is quite different than
+i= getParam( 'i', 100, 'array size' )              # gets an integer parameter.  
 f= getParam( 'f', 100.0, 'volume' )                # gets a float parameter. 
 e= getParam( 'e', 'RBSPA', 'spacecraft', [ 'RBSPA', 'RBSPB' ] )   # enumeration with the values given
 b= getParam( 'v', 'F', 'apply correction', [ 'T', 'F' ] )         # booleans are just enumerations with the values 'T' and 'F'
@@ -220,10 +220,15 @@ instead of a text entry field.
 Last, booleans are allowed, and a checkbox is used when a GUI is produced:
 ~~~~~
 correct= getParam( 'correct', 'T', 'perform correction on the data', [ 'T', 'F' ] )
+if correct=='T': doCorrection()
 ~~~~~
 Note you cannot use the result as a boolean in the Jython code. You must 
-compare it to 'T'.
-
+compare it to 'T'.  With Autoplot 2020, you can finally use booleans to avoid this
+problem:
+~~~~~
+correct= getParam( 'correct', True, 'perform correction on the data', [ True, False ] )
+if correct: doCorrection()
+~~~~~
 Application-context scripts can use get param as well. When the execute button 
 is pressed the default values are used, but when shift-Execute is pressed a 
 dialog for controlling the parameters is shown. Scripts can be run from the 
@@ -258,7 +263,7 @@ logger= Logger.getLogger('myScript')
 logger.setLevel(Level.DEBUG) # Normally this is set to INFO, meaning only informational messages are printed.
 logger.debug('loading data')
 ~~~~~
-Using Loggers is useful, because you can set the level to Level.DEBUG when debugging
+Using Loggers is useful, because you can set the level to Level.FINE when debugging
 code, but then leave it at Level.INFO when using it for science.
 <img src='image/consoleSettings.png' width=800>
 
