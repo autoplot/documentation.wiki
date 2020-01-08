@@ -297,3 +297,31 @@ string containing the URI location of the script, be it on a local hard drive or
 a remote web folder. This will always end with a slash, and will often start 
 with "http://" or "file://". The script editor tab allows a script to be 
 composed without saving it to a file.  In this case, PWD is not defined.
+
+# More Utility
+Scripts have a central role in Autoplot.  While Autoplot makes it easy to plot
+data directly from files, often a bit more "massaging" of the data is needed
+before it's useful for analysis.  That first use case is just one of many 
+fulfilled by scripts.
+
+Scripts allow additional functionality to added to the application.  For 
+example, PNGWalk generation was once just a script.  Scripts allow new 
+functionality to be added to Autoplot by anyone, not just Java developers who
+have commit access to Autoplot's source code.  Note that when a script is run,
+Autoplot provides an option to add it to the Tools menu, so that it's easily
+run.  Note this also will run the script without any security checks, scripts
+referenced here are trusted for use.
+
+Scripts can also be used to create simple web applications.  For example, 
+https://jfaden.net/AutoplotServlet/ScriptGUIServlet shows how a script is read
+by the server to create a web GUI and the image resulting from running the 
+script is displayed alongside the controls.  Groups interested in setting up 
+such a server should contact Autoplot's developers.
+
+Simple commands can be created as well, using the command-line interface.  For
+example, download the script from 
+https://jfaden.net/AutoplotServlet/ScriptGUIServlet
+and then run at the command line:
+~~~~~
+/usr/bin/java -jar /home/jbf/bin/autoplot.jar --headless --testPngFilename=/tmp/foo.png --script=demoParams.jy nc=4 noise=0.01
+~~~~~
