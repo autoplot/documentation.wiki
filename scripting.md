@@ -274,3 +274,23 @@ code, but then leave it at Level.INFO when using it for science.
 |DOM|object representing the state of the current application|
 |PWD|directory containing the script, a URL like http://autoplot.org/data/tools/<br>or file:///home/user/analysis/|
 
+The Autoplot DOM contains the state of the application.  This is a tree-like
+structure containing the list of plots and their positions on the canvas, the 
+data URIs, and the plot elements with references to the data to read and plot
+on to which the data will be rendered.  Any DOM property can be set, for example
+try dom.plots[0].title='My Data' or dom.plotElements[0].style.color=Color.RED.
+
+DOM refers to a running application, and you will often see references 
+containing "controller" like in dom.plots[0].controller.isPendingChanges().  The
+plot's controller node is added to manage the run-time data needed for managing 
+the plot.  This also provides access to the Das2 objects which are used to 
+implement the plot, and additional functionality is provided by these.  (Das2 is
+the graphics library used to create Autoplot.)  Last the controller node may
+provide functions useful in scripts like 
+dom.controller.addConnector(dom.plots[0],dom.plots[1]).
+
+PWD is allowed in scripts to refer to folder containing the script. This is a 
+string containing the URI location of the script, be it on a local hard drive or
+a remote web folder. This will always end with a slash, and will often start 
+with "http://" or "file://". The script editor tab allows a script to be 
+composed without saving it to a file.  In this case, PWD is not defined.
