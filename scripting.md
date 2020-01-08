@@ -159,10 +159,11 @@ users. This is the variable 'monitor' and is used like so:
 monitor.setTaskSize(200)                     # the number of steps (arbitrary units)
 monitor.started()                            # the task is started  
 
-for i in xrange(200):                        # xrange(200) iterates through 0,1,...,198,199
+d=getFile('http://autoplot.org/data/14MB.qds',monitor.getSubtaskMonitor(0,100,'load file'))
+for i in xrange(100):                        # xrange(200) iterates through 0,1,...,198,199
    if ( monitor.isCancelled() ): break       # check to see if the task has been cancelled.
    monitor.setProgressMessage('at %d' % i)   # this describes actions done to perform the task.  
-   monitor.setTaskProgress(i)
+   monitor.setTaskProgress(i+100)
    sleep(100)                                # sleep for 100 milliseconds
 
 monitor.finished()     # indicate the task is complete
@@ -260,11 +261,12 @@ logger.debug('loading data')
 Using Loggers is useful, because you can set the level to Level.DEBUG when debugging
 code, but then leave it at Level.INFO when using it for science.
 <img src='image/consoleSettings.png' width=800>
+
 ## Symbols Automatically Defined
 
 |name|description|
 |:----|:----|
-|monitor|progress monitor|
+|monitor|progress monitor, which can be ignored or passed to slow function.|
 |DOM|object representing the state of the current application|
-|PWD|directory containing the script, which can be http://...|
+|PWD|directory containing the script, a URL like http://autoplot.org/data/tools/<br>or file:///home/user/analysis/|
 
