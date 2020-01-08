@@ -108,8 +108,8 @@ of commonly used commands to introduce scripting.
 
 |Name |<div style='width:200px'>Description</div>|<div style='width:200px'>Example</div>|
 |:----|:----|:----|
-|getFile|retrieve a file to make it local to the machine|`print(getFile('http://autoplot.org/data/14MB.qds',monitor).length())`|
-|getDataSet|load the URI into memory|`ds=getDataSet('http://autoplot.org/data/14MB.qds',monitor)`|
+|getFile|retrieve a file to make it local to the machine|`f='http://autoplot.org/data/14MB.qds'`<br>`print(getFile(f),monitor).length())`|
+|getDataSet|load the URI into memory|`u='http://autoplot.org/data/14MB.qds'`<br>`ds=getDataSet(u,monitor)`|
 |ds.putProperty|set a property for the data|`ds.putProperty(QDataSet.TITLE,'14 MB of data')`|
 |plot|plot the data set|`plot(ds,ytitle='14MB'`)|
 |trim|trim the data to the indeces or range|`tr='2000-01-19T01:00/2000-01-20T10:00'`<br>`ds=trim(ds,datumRange(tr))`|
