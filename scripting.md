@@ -265,7 +265,7 @@ logger.debug('loading data')
 ~~~~~
 Using Loggers is useful, because you can set the level to Level.FINE when debugging
 code, but then leave it at Level.INFO when using it for science.
-<figure><img src='image/consoleSettings.png' width=800><figcaption>image caption</figcaption></figure>
+<figure align='right' width=400><img src='image/consoleSettings.png' width=400><figcaption>image caption</figcaption></figure>
 
 ## Symbols Automatically Defined
 
