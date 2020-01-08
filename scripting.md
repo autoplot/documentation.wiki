@@ -326,5 +326,11 @@ and then run at the command line:
 /usr/bin/java -jar /home/jbf/bin/autoplot.jar --headless --testPngFilename=/tmp/foo.png --script=demoParams.jy nc=4 noise=0.01
 ~~~~~
 
+Scripts are useful for testing as well.  The Autoplot testing server contains 
+hundreds of scripts which verify corners of its functionality which aren't 
+tested using .vap files.  Often scripts are provided by others which demonstrate
+a bug, and these scripts are incorporated into the testing environment to ensure
+the bug doesn't return.
+
 # Relation Between Nouns
 A .jy file can refer to a .vap file.  A .vap file can refer to a .jyds file.
