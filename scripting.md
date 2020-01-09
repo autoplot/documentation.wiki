@@ -82,7 +82,7 @@ plot( 'vap+cdaweb:ds=AC_H2_MFI&id=Magnitude&timerange=2010-01-01' )
 trs= generateTimeRanges( '$Y-$m-$d', '2010-January' )
 for tr in trs:
    dom.timeRange= DatumRangeUtil.parseTimeRange(tr)
-   writeToPng( '/tmp/%s.png' % tr )
+   writeToPng( '/tmp/ap/%s.png' % tr )
 ~~~~~
 
 This script would run the application through each day of the month January 
@@ -262,12 +262,15 @@ are broken but suppressing information when it's not needed.
 ~~~~~
 from java.util.logging import Logger,Level
 from org.das2.util import LoggerManager
-logger= Logger.getLogger('myScript')
-logger.setLevel(Level.DEBUG) # Normally this is set to INFO, meaning only informational messages are printed.
-logger.debug('loading data')
+logger= LoggerManager.getLogger('myScript')
+logger.setLevel(Level.FINE) # Normally this is set to INFO, meaning only informational messages are printed.
+logger.info('loading data')    # the script invoker is interested in these messages
+logger.fine('reading record')  # only the developer is interested in this fine detail.
 ~~~~~
-Using Loggers is useful, because you can set the level to Level.FINE when debugging
-code, but then leave it at Level.INFO when using it for science.
+Using Loggers is useful, because you can set the level to Level.FINE when 
+debugging code, but then leave it at Level.INFO when using it for science.  Note
+that the console has a useful control for setting log levels.
+<img src="image/logLevels.png" width=200>
 
 ## Symbols Automatically Defined
 
@@ -338,5 +341,22 @@ tested using .vap files.  Often scripts are provided by others which demonstrate
 a bug, and these scripts are incorporated into the testing environment to ensure
 the bug doesn't return.
 
-# Relation Between Nouns
-A .jy file can refer to a .vap file.  A .vap file can refer to a .jyds file.
+# Relation Between .jy, .jyds, and .vap files.
+With two types of Jython scripts running around, it can be confusing as to 
+what is used where.  A .jy script can do everything Java and Autoplot can do,
+and can have references to .vap files.  These extend Autoplot's functionality
+to perform some science task.  For example, a .jy script can load a .vap and 
+create a screenshot.  It can also contain a "getDataSet" call to a .jyds file as
+well.  A .vap file can contain references to a .jyds file (to load data), but it
+will not be able to use a .jy script.  
+
+# Examples of .jy scripts
+Autoplot is able to load resources from GitHub, and one area has been set up to 
+contain hundreds of example scripts.  The GitHub site 
+https://github.com/autoplot/dev/bugs/ contains codes which demonstrate bugs
+(which have been fixed).  https://github.com/autoplot/dev/demos/ and 
+https://github.com/autoplot/dev/rfe/ contain small but complete scripts which 
+demonstrate commands.  Note there's not much effort to create useful names for 
+these scripts, but they are easily searched.  (See the upper-left search box, as
+of January 2020.)
+
