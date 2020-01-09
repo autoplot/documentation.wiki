@@ -23,11 +23,11 @@ QDataSet complexDataset(QDataSet realPart,QDataSet imaginaryPart)
 create a complex dataset.
 
 ### Parameters:
-        realPart - the real component.
-        imaginaryPart - the complex component.
+realPart - the real component.
+<br>imaginaryPart - the complex component.
+
 ### Returns:
-        complex dataset
+complex dataset
+
 ### See Also:
-        Schemes.rank2ComplexNumbers()
-
-
+Schemes.rank2ComplexNumbers()
