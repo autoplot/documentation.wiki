@@ -1,3 +1,16 @@
+# complexConj
+
+QDataSet complexConj(QDataSet ds)
+
+return the complex conjugate of the rank 1 or rank 2 QDataSet.
+
+### Parameters:
+ds - ds[2] or ds[n,2]
+### Returns:
+ds[2] or ds[n,2]
+### See Also:
+complexMultiply(org.das2.qds.QDataSet, org.das2.qds.QDataSet)
+
 # complexMultiply
 
 QDataSet complexMultiply(QDataSet ds1,QDataSet ds2)
