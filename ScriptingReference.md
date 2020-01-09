@@ -14,3 +14,20 @@ ds[2] or ds[n,2] or ds[n,m,2]
 ### See Also:
 complexConj(QDataSet)
 
+
+
+# complexDataset
+
+QDataSet complexDataset(QDataSet realPart,QDataSet imaginaryPart)
+
+create a complex dataset.
+
+### Parameters:
+        realPart - the real component.
+        imaginaryPart - the complex component.
+### Returns:
+        complex dataset
+### See Also:
+        Schemes.rank2ComplexNumbers()
+
+
