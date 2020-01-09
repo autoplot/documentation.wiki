@@ -267,10 +267,10 @@ logger.setLevel(Level.FINE) # Normally this is set to INFO, meaning only informa
 logger.info('loading data')    # the script invoker is interested in these messages
 logger.fine('reading record')  # only the developer is interested in this fine detail.
 ~~~~~
+<img src="image/logLevels.png" width=200 align="right">
 Using Loggers is useful, because you can set the level to Level.FINE when 
-debugging code, but then leave it at Level.INFO when using it for science.  Note
-that the console has a useful control for setting log levels.
-<img src="image/logLevels.png" width=200>
+debugging code, but then leave it at Level.INFO when using it for science. The
+console also has a useful control for setting log levels.
 
 ## Symbols Automatically Defined
 
