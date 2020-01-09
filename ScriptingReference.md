@@ -9,7 +9,7 @@ ds - ds[2] or ds[n,2]
 ### Returns:
 ds[2] or ds[n,2]
 ### See Also:
-complexMultiply(org.das2.qds.QDataSet, org.das2.qds.QDataSet)
+<a href='#complexMultiply'>complexMultiply(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a>
 
 # complexMultiply
 
@@ -25,7 +25,7 @@ ds1 - ds[2] or ds[n,2] or ds[n,m,2]
 ds[2] or ds[n,2] or ds[n,m,2]
     
 ### See Also:
-complexConj(QDataSet)
+<a href='#complexConj'>complexConj(QDataSet)</a>
 
 
 
