@@ -181,8 +181,8 @@ descriptive.
 
 ## Adding Controls
 Controls are added to the script using the "getParam" call.  This call will 
-get numbers, strings, URIs, and other types, using named parameters.  Further,
-default values must be specified as well, and a single-line label may be used
+get numbers, strings, URIs, and other types, using named parameters.  Default 
+values must be specified as well, and a single-line label may be used
 to describe the control.  These controls are usually provided to the scientist
 using the script as a Java GUI control, but using a call like this allows 
 scripts to be called from the command line with command line arguments, or from
@@ -356,7 +356,6 @@ contain hundreds of example scripts.  The GitHub site
 https://github.com/autoplot/dev/bugs/ contains codes which demonstrate bugs
 (which have been fixed).  https://github.com/autoplot/dev/demos/ and 
 https://github.com/autoplot/dev/rfe/ contain small but complete scripts which 
-demonstrate commands.  Note there's not much effort to create useful names for 
-these scripts, but they are easily searched.  (See the upper-left search box, as
-of January 2020.)
+demonstrate commands.  Note these scripts typically have dates for names, but 
+they are easily searched.  (See the upper-left search box, as of January 2020.)
 
