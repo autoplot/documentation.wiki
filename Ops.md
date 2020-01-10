@@ -1,6 +1,6 @@
 # abs
 
-abs( QDataSet ds1 ) &rarrow; QDataSet
+abs( QDataSet ds1 ) &rarr; QDataSet
 
 element-wise abs.  For vectors, this returns the length of each element.
  Note Jython conflict needs to be resolved.  Note the result of this
@@ -19,7 +19,7 @@ QDataSet ???<COMMENT>???
 
 # abs
 
-abs( java.lang.Object ds1 ) &rarrow; QDataSet
+abs( java.lang.Object ds1 ) &rarr; QDataSet
 
 promote the list, double, array etc to QDataSet before taking abs.
 
@@ -32,7 +32,7 @@ QDataSet ???<COMMENT>???
 
 # accum
 
-accum( QDataSet accumDs, QDataSet ds ) &rarrow; QDataSet
+accum( QDataSet accumDs, QDataSet ds ) &rarr; QDataSet
 
 return an array that is the running sum of each element in the array,
  starting with the value accum.
@@ -50,7 +50,7 @@ QDataSet ???<COMMENT>???
 
 # accum
 
-accum( java.lang.Object accumDs, java.lang.Object ds ) &rarrow; QDataSet
+accum( java.lang.Object accumDs, java.lang.Object ds ) &rarr; QDataSet
 
 
 
@@ -62,7 +62,7 @@ QDataSet ???<COMMENT>???
 
 # accum
 
-accum( QDataSet ds ) &rarrow; QDataSet
+accum( QDataSet ds ) &rarr; QDataSet
 
 return an array that is the running sum of each element in the array,
  starting with the value accum.
@@ -79,7 +79,7 @@ QDataSet ???<COMMENT>???
 
 # accum
 
-accum( java.lang.Object ds ) &rarrow; QDataSet
+accum( java.lang.Object ds ) &rarr; QDataSet
 
 
 
@@ -91,7 +91,7 @@ QDataSet ???<COMMENT>???
 
 # acos
 
-acos( QDataSet ds ) &rarrow; QDataSet
+acos( QDataSet ds ) &rarr; QDataSet
 
 element-wise arccos.
 
@@ -104,7 +104,7 @@ QDataSet ???<COMMENT>???
 
 # acos
 
-acos( java.lang.Object ds ) &rarrow; QDataSet
+acos( java.lang.Object ds ) &rarr; QDataSet
 
 
 
@@ -116,7 +116,7 @@ QDataSet ???<COMMENT>???
 
 # add
 
-add( QDataSet ds1, QDataSet ds2 ) &rarrow; QDataSet
+add( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
 add the two datasets which have the compatible geometry and units.  For example,
 <blockquote><pre>{@code
@@ -139,7 +139,7 @@ QDataSet ???<COMMENT>???
 
 # add
 
-add( java.lang.Object ds1, java.lang.Object ds2 ) &rarrow; QDataSet
+add( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
 add the two datasets which have the compatible geometry and units.
 
@@ -155,7 +155,7 @@ QDataSet ???<COMMENT>???
 
 # and
 
-and( QDataSet ds1, QDataSet ds2 ) &rarrow; QDataSet
+and( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
 element-wise logical and function.  non-zero is true, zero is false.
 
@@ -171,7 +171,7 @@ QDataSet ???<COMMENT>???
 
 # and
 
-and( java.lang.Object ds1, java.lang.Object ds2 ) &rarrow; QDataSet
+and( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
 
 
@@ -183,7 +183,7 @@ QDataSet ???<COMMENT>???
 
 # append
 
-append( QDataSet ds1, QDataSet ds2 ) &rarrow; QDataSet
+append( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
 append two datasets that are QUBEs.  DEPEND_0 and other metadata is
  handled as well.  So for example: 
@@ -205,7 +205,7 @@ QDataSet ???<COMMENT>???
 
 # appendEvents
 
-appendEvents( QDataSet ev1, QDataSet ev2 ) &rarrow; QDataSet
+appendEvents( QDataSet ev1, QDataSet ev2 ) &rarr; QDataSet
 
 provide explicit method for appending two events scheme datasets.  This will probably be 
  deprecated, and this was added at 17:30 for a particular need.
@@ -220,7 +220,7 @@ QDataSet ???<COMMENT>???
 
 # applyBinaryOp
 
-applyBinaryOp( QDataSet ds1, QDataSet ds2, org.das2.qds.ops.Ops.BinaryOp op ) &rarrow; MutablePropertyDataSet
+applyBinaryOp( QDataSet ds1, QDataSet ds2, org.das2.qds.ops.Ops.BinaryOp op ) &rarr; MutablePropertyDataSet
 
 apply the binary operator element-for-element of the two datasets, minding
  dataset geometry, fill values, etc.  The two datasets are coerced to
@@ -240,7 +240,7 @@ MutablePropertyDataSet ???<COMMENT>???
 
 # applyBinaryOp
 
-applyBinaryOp( java.lang.Object ds1, java.lang.Object ds2, org.das2.qds.ops.Ops.BinaryOp op ) &rarrow; MutablePropertyDataSet
+applyBinaryOp( java.lang.Object ds1, java.lang.Object ds2, org.das2.qds.ops.Ops.BinaryOp op ) &rarr; MutablePropertyDataSet
 
 As with applyBinaryOp, but promote compatible objects to QDataSet first.
 
@@ -257,7 +257,7 @@ MutablePropertyDataSet ???<COMMENT>???
 
 # applyIndex
 
-applyIndex( QDataSet vv, QDataSet ds, java.lang.Number fillValue ) &rarrow; WritableDataSet
+applyIndex( QDataSet vv, QDataSet ds, java.lang.Number fillValue ) &rarr; WritableDataSet
 
 apply the indeces, checking for out-of-bounds values.
 
@@ -275,7 +275,7 @@ WritableDataSet ???<COMMENT>???
 
 # applyIndex
 
-applyIndex( QDataSet ds, QDataSet r ) &rarrow; WritableDataSet
+applyIndex( QDataSet ds, QDataSet r ) &rarr; WritableDataSet
 
 apply the indeces
 
@@ -292,7 +292,7 @@ WritableDataSet ???<COMMENT>???
 
 # applyIndex
 
-applyIndex( java.lang.Object dso, QDataSet r ) &rarrow; WritableDataSet
+applyIndex( java.lang.Object dso, QDataSet r ) &rarr; WritableDataSet
 
 apply the indeces
 
@@ -308,7 +308,7 @@ WritableDataSet ???<COMMENT>???
 
 # applyIndex
 
-applyIndex( QDataSet ds, int dimension, QDataSet indices ) &rarrow; MutablePropertyDataSet
+applyIndex( QDataSet ds, int dimension, QDataSet indices ) &rarr; MutablePropertyDataSet
 
 apply the indeces to the given dimension.
 
@@ -325,7 +325,7 @@ MutablePropertyDataSet ???<COMMENT>???
 
 # applyUnaryOp
 
-applyUnaryOp( QDataSet ds1, org.das2.qds.ops.Ops.UnaryOp op ) &rarrow; MutablePropertyDataSet
+applyUnaryOp( QDataSet ds1, org.das2.qds.ops.Ops.UnaryOp op ) &rarr; MutablePropertyDataSet
 
 apply the unary operation (such as "cos") to the dataset.
  DEPEND_[0-3] is propagated.
@@ -340,7 +340,7 @@ MutablePropertyDataSet ???<COMMENT>???
 
 # applyUnaryOp
 
-applyUnaryOp( java.lang.Object ds1, org.das2.qds.ops.Ops.UnaryOp op ) &rarrow; MutablePropertyDataSet
+applyUnaryOp( java.lang.Object ds1, org.das2.qds.ops.Ops.UnaryOp op ) &rarr; MutablePropertyDataSet
 
 apply the unary operation (such as "cos") to the dataset.
  DEPEND_[0-3] is propagated.
@@ -355,7 +355,7 @@ MutablePropertyDataSet ???<COMMENT>???
 
 # asin
 
-asin( QDataSet ds ) &rarrow; QDataSet
+asin( QDataSet ds ) &rarr; QDataSet
 
 element-wise arcsin.
 
@@ -368,7 +368,7 @@ QDataSet ???<COMMENT>???
 
 # asin
 
-asin( java.lang.Object ds ) &rarrow; QDataSet
+asin( java.lang.Object ds ) &rarr; QDataSet
 
 
 
@@ -380,7 +380,7 @@ QDataSet ???<COMMENT>???
 
 # atan
 
-atan( QDataSet ds ) &rarrow; QDataSet
+atan( QDataSet ds ) &rarr; QDataSet
 
 element-wise atan.
 
@@ -393,7 +393,7 @@ QDataSet ???<COMMENT>???
 
 # atan
 
-atan( java.lang.Object ds ) &rarrow; QDataSet
+atan( java.lang.Object ds ) &rarr; QDataSet
 
 
 
@@ -405,7 +405,7 @@ QDataSet ???<COMMENT>???
 
 # atan2
 
-atan2( QDataSet y, QDataSet x ) &rarrow; QDataSet
+atan2( QDataSet y, QDataSet x ) &rarr; QDataSet
 
 element-wise atan2, 4-quadrant atan.  Note different languages have different argument order.  
  Microsoft office uses atan2(x,y); IDL uses atan(y,x);  Matlab uses atan2(y,x); and  
@@ -421,7 +421,7 @@ QDataSet ???<COMMENT>???
 
 # atan2
 
-atan2( java.lang.Object dsy, java.lang.Object dsx ) &rarrow; QDataSet
+atan2( java.lang.Object dsy, java.lang.Object dsx ) &rarr; QDataSet
 
 
 
@@ -433,7 +433,7 @@ QDataSet ???<COMMENT>???
 
 # autoHistogram
 
-autoHistogram( QDataSet ds ) &rarrow; QDataSet
+autoHistogram( QDataSet ds ) &rarr; QDataSet
 
 AutoHistogram is a one-pass self-scaling histogram, useful in autoranging data.  
  The data is fed into the routine, and bins will grow as more and more data is added,
@@ -449,7 +449,7 @@ QDataSet ???<COMMENT>???
 
 # binsWithin
 
-binsWithin( QDataSet ds, QDataSet bounds ) &rarrow; QDataSet
+binsWithin( QDataSet ds, QDataSet bounds ) &rarr; QDataSet
 
 return non-zero where the bins of ds are within the bounds.
 
@@ -465,7 +465,7 @@ QDataSet ???<COMMENT>???
 
 # binsWithout
 
-binsWithout( QDataSet ds, QDataSet bounds ) &rarrow; QDataSet
+binsWithout( QDataSet ds, QDataSet bounds ) &rarr; QDataSet
 
 return non-zero where the bins of ds are outside of the bounds.
 
@@ -481,7 +481,7 @@ QDataSet ???<COMMENT>???
 
 # bitwiseAnd
 
-bitwiseAnd( QDataSet ds1, QDataSet ds2 ) &rarrow; QDataSet
+bitwiseAnd( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
 bitwise AND operator treats the data as (32-bit) integers, and 
  returns the bit-wise AND.
@@ -496,7 +496,7 @@ QDataSet ???<COMMENT>???
 
 # bitwiseAnd
 
-bitwiseAnd( java.lang.Object ds1, java.lang.Object ds2 ) &rarrow; QDataSet
+bitwiseAnd( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
 
 
@@ -508,7 +508,7 @@ QDataSet ???<COMMENT>???
 
 # bitwiseOr
 
-bitwiseOr( QDataSet ds1, QDataSet ds2 ) &rarrow; QDataSet
+bitwiseOr( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
 bitwise OR operator treats the data as (32-bit) integers, and 
  returns the bit-wise OR.
@@ -523,7 +523,7 @@ QDataSet ???<COMMENT>???
 
 # bitwiseOr
 
-bitwiseOr( java.lang.Object ds1, java.lang.Object ds2 ) &rarrow; QDataSet
+bitwiseOr( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
 
 
@@ -535,7 +535,7 @@ QDataSet ???<COMMENT>???
 
 # bitwiseXor
 
-bitwiseXor( QDataSet ds1, QDataSet ds2 ) &rarrow; QDataSet
+bitwiseXor( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
 bitwise XOR (exclusive or) operator treats the data as (32-bit) integers, and 
  returns the bit-wise XOR.  Note there is no bitwise not, and this is because
@@ -552,7 +552,7 @@ QDataSet ???<COMMENT>???
 
 # bitwiseXor
 
-bitwiseXor( java.lang.Object ds1, java.lang.Object ds2 ) &rarrow; QDataSet
+bitwiseXor( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
 
 
@@ -564,7 +564,7 @@ QDataSet ???<COMMENT>???
 
 # buckshotInterpolate
 
-buckshotInterpolate( QDataSet xyz, QDataSet data, QDataSet xinterp, QDataSet yinterp, QDataSet zinterp ) &rarrow; QDataSet
+buckshotInterpolate( QDataSet xyz, QDataSet data, QDataSet xinterp, QDataSet yinterp, QDataSet zinterp ) &rarr; QDataSet
 
 3-D interpolation performed by tesselating the space (with 4-point 
  tetrahedra) and doing interpolation.
@@ -583,7 +583,7 @@ QDataSet ???<COMMENT>???
 
 # buckshotInterpolate
 
-buckshotInterpolate( QDataSet xy, QDataSet data, QDataSet xinterp, QDataSet yinterp ) &rarrow; QDataSet
+buckshotInterpolate( QDataSet xy, QDataSet data, QDataSet xinterp, QDataSet yinterp ) &rarr; QDataSet
 
 2-D interpolation performed by tessellating the space (with 3-point 
  triangles) and doing interpolation.
@@ -601,7 +601,7 @@ QDataSet ???<COMMENT>???
 
 # bundle
 
-bundle( QDataSet ds ) &rarrow; QDataSet
+bundle( QDataSet ds ) &rarr; QDataSet
 
 bundle the dataset, making an initial bundle, adding a bundle dimension.
 
@@ -614,7 +614,7 @@ QDataSet ???<COMMENT>???
 
 # bundle
 
-bundle( QDataSet ds1, QDataSet ds2 ) &rarrow; QDataSet
+bundle( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
 bundle the two datasets, adding if necessary a bundle dimension.  This
  will try to bundle on the second dimension, unlike join.  This will also
@@ -633,7 +633,7 @@ QDataSet ???<COMMENT>???
 
 # bundle
 
-bundle( QDataSet ds1, QDataSet ds2, QDataSet ds3 ) &rarrow; QDataSet
+bundle( QDataSet ds1, QDataSet ds2, QDataSet ds3 ) &rarr; QDataSet
 
 bundle three datasets, giving them a common zeroth index, typically time.
  unlike join.  This bundles on the second dimension,
@@ -653,7 +653,7 @@ QDataSet ???<COMMENT>???
 
 # bundle
 
-bundle( QDataSet ds1, QDataSet ds2, QDataSet ds3, QDataSet ds4 ) &rarrow; QDataSet
+bundle( QDataSet ds1, QDataSet ds2, QDataSet ds3, QDataSet ds4 ) &rarr; QDataSet
 
 bundle four datasets, making them share their zeroth index, typically time,
  unlike join.  This is just like bundle(ds1,ds2), in fact this just calls
@@ -673,7 +673,7 @@ QDataSet ???<COMMENT>???
 
 # butterworth
 
-butterworth( QDataSet in, int order, Datum f, boolean lowp ) &rarrow; QDataSet
+butterworth( QDataSet in, int order, Datum f, boolean lowp ) &rarr; QDataSet
 
 Perform Butterworth filter for high pass or low pass.
 
@@ -689,7 +689,7 @@ QDataSet ???<COMMENT>???
 
 # butterworth
 
-butterworth( QDataSet in, int order, Datum flow, Datum fhigh, boolean pass ) &rarrow; QDataSet
+butterworth( QDataSet in, int order, Datum flow, Datum fhigh, boolean pass ) &rarr; QDataSet
 
 Perform Butterworth filter for notch or band pass or band reject.
 
@@ -706,7 +706,7 @@ QDataSet ???<COMMENT>???
 
 # bytarr
 
-bytarr( int len0 ) &rarrow; QDataSet
+bytarr( int len0 ) &rarr; QDataSet
 
 create a dataset filled with zeros, stored in unsigned bytes.  Each
  element can contain numbers from 0 to 255.
@@ -722,7 +722,7 @@ QDataSet ???<COMMENT>???
 
 # bytarr
 
-bytarr( int len0, int len1 ) &rarrow; QDataSet
+bytarr( int len0, int len1 ) &rarr; QDataSet
 
 create a rank 2 dataset filled with zeros, stored in unsigned bytes.
 
@@ -736,7 +736,7 @@ QDataSet ???<COMMENT>???
 
 # bytarr
 
-bytarr( int len0, int len1, int len2 ) &rarrow; QDataSet
+bytarr( int len0, int len1, int len2 ) &rarr; QDataSet
 
 create a rank 3 dataset filled with zeros, stored in unsigned bytes.
 
@@ -751,7 +751,7 @@ QDataSet ???<COMMENT>???
 
 # ceil
 
-ceil( QDataSet ds1 ) &rarrow; QDataSet
+ceil( QDataSet ds1 ) &rarr; QDataSet
 
 element-wise ceil function.
 
@@ -764,7 +764,7 @@ QDataSet ???<COMMENT>???
 
 # ceil
 
-ceil( java.lang.Object x ) &rarrow; QDataSet
+ceil( java.lang.Object x ) &rarr; QDataSet
 
 
 
@@ -776,7 +776,7 @@ QDataSet ???<COMMENT>???
 
 # chirp
 
-chirp( QDataSet t, Datum df0, Datum dt1, Datum df1 ) &rarrow; QDataSet
+chirp( QDataSet t, Datum df0, Datum dt1, Datum df1 ) &rarr; QDataSet
 
 scipy chirp function, used for testing.
 
@@ -792,7 +792,7 @@ QDataSet ???<COMMENT>???
 
 # circle
 
-circle( QDataSet radius, QDataSet x, QDataSet y ) &rarrow; QDataSet
+circle( QDataSet radius, QDataSet x, QDataSet y ) &rarr; QDataSet
 
 return a dataset with X and Y forming a circle, introduced as a convenient way to indicate planet location.
 
@@ -807,7 +807,7 @@ QDataSet ???<COMMENT>???
 
 # circle
 
-circle( double radius, double x, double y ) &rarrow; QDataSet
+circle( double radius, double x, double y ) &rarr; QDataSet
 
 return a dataset with X and Y forming a circle, introduced as a 
  convenient way to indicate planet location.  Note this is presently
@@ -825,7 +825,7 @@ QDataSet ???<COMMENT>???
 
 # circle
 
-circle( QDataSet radius ) &rarrow; QDataSet
+circle( QDataSet radius ) &rarr; QDataSet
 
 return a dataset with X and Y forming a circle, introduced as a convenient way to indicate planet location.
 
@@ -838,7 +838,7 @@ QDataSet ???<COMMENT>???
 
 # circle
 
-circle( double dradius ) &rarrow; QDataSet
+circle( double dradius ) &rarr; QDataSet
 
 return a dataset with X and Y forming a circle, introduced as a convenient way to indicate planet location.
 
@@ -851,7 +851,7 @@ QDataSet ???<COMMENT>???
 
 # circle
 
-circle( java.lang.String sradius ) &rarrow; QDataSet
+circle( java.lang.String sradius ) &rarr; QDataSet
 
 return a dataset with X and Y forming a circle, introduced as a convenient way to indicate planet location.
 
@@ -864,7 +864,7 @@ QDataSet ???<COMMENT>???
 
 # clearWritable
 
-clearWritable( WritableDataSet ds ) &rarrow; void
+clearWritable( WritableDataSet ds ) &rarr; void
 
 assign zeros to all the values of the dataset.  The 
  dataset must be mutable.  This was used to verify Jython behavior.
@@ -878,7 +878,7 @@ void ???<COMMENT>???
 
 # collapse0
 
-collapse0( QDataSet fillDs, int st, int en ) &rarrow; QDataSet
+collapse0( QDataSet fillDs, int st, int en ) &rarr; QDataSet
 
 this is introduced to mimic the in-line function which reduces the dimensionality by averaging over the zeroth dimension.
    collapse0( ds[30,20] ) &rarr; ds[20]
@@ -894,7 +894,7 @@ QDataSet ???<COMMENT>???
 
 # collapse0
 
-collapse0( QDataSet fillDs ) &rarrow; QDataSet
+collapse0( QDataSet fillDs ) &rarr; QDataSet
 
 this is introduced to mimic the in-line function which reduces the dimensionality by averaging over the zeroth dimension.
    collapse0( ds[30,20] ) &rarr; ds[20]
@@ -908,7 +908,7 @@ QDataSet ???<COMMENT>???
 
 # collapse0R4
 
-collapse0R4( QDataSet ds, ProgressMonitor mon ) &rarrow; QDataSet
+collapse0R4( QDataSet ds, ProgressMonitor mon ) &rarr; QDataSet
 
 Collapse the rank 4 dataset on the zeroth index.
 
@@ -924,7 +924,7 @@ QDataSet ???<COMMENT>???
 
 # collapse1
 
-collapse1( QDataSet ds ) &rarrow; QDataSet
+collapse1( QDataSet ds ) &rarr; QDataSet
 
 this is introduced to mimic the in-line function which reduces the dimensionality by averaging over the first dimension
    collapse1( ds[30,20] ) &rarr; ds[30]
@@ -938,7 +938,7 @@ QDataSet ???<COMMENT>???
 
 # collapse1R4
 
-collapse1R4( QDataSet ds, ProgressMonitor mon ) &rarrow; QDataSet
+collapse1R4( QDataSet ds, ProgressMonitor mon ) &rarr; QDataSet
 
 Collapse the rank 4 dataset on the first index.
 
@@ -954,7 +954,7 @@ QDataSet ???<COMMENT>???
 
 # collapse2
 
-collapse2( QDataSet fillDs ) &rarrow; QDataSet
+collapse2( QDataSet fillDs ) &rarr; QDataSet
 
 this is introduced to mimic the in-line function which reduces the dimensionality by averaging over the first dimension
    collapse2( ds[30,20,10,5] ) &rarr; ds[30,20,5]
@@ -968,7 +968,7 @@ QDataSet ???<COMMENT>???
 
 # collapse2R4
 
-collapse2R4( QDataSet ds, ProgressMonitor mon ) &rarrow; QDataSet
+collapse2R4( QDataSet ds, ProgressMonitor mon ) &rarr; QDataSet
 
 Collapse the rank 4 dataset on the second index.
 
@@ -984,7 +984,7 @@ QDataSet ???<COMMENT>???
 
 # collapse3
 
-collapse3( QDataSet fillDs ) &rarrow; QDataSet
+collapse3( QDataSet fillDs ) &rarr; QDataSet
 
 this is introduced to mimic the in-line function which reduces the dimensionality by averaging over the first dimension
    collapse3( ds[30,20,10,5] ) &rarr; ds[30,20,10]
@@ -998,7 +998,7 @@ QDataSet ???<COMMENT>???
 
 # collapse3R4
 
-collapse3R4( QDataSet ds, ProgressMonitor mon ) &rarrow; QDataSet
+collapse3R4( QDataSet ds, ProgressMonitor mon ) &rarr; QDataSet
 
 Collapse the rank 4 dataset on the third index.
 
@@ -1014,7 +1014,7 @@ QDataSet ???<COMMENT>???
 
 # colorFromString
 
-colorFromString( java.lang.String sval ) &rarrow; java.awt.Color
+colorFromString( java.lang.String sval ) &rarr; java.awt.Color
 
 return the color encoded as one of:<ul>
  <li>"red" or "RED" or X11 color names like "LightPink" 
@@ -1031,7 +1031,7 @@ java.awt.Color ???<COMMENT>???
 
 # complexConj
 
-complexConj( QDataSet ds ) &rarrow; QDataSet
+complexConj( QDataSet ds ) &rarr; QDataSet
 
 return the complex conjugate of the rank 1 or rank 2 QDataSet.
 
@@ -1046,7 +1046,7 @@ QDataSet ???<COMMENT>???
 
 # complexDataset
 
-complexDataset( QDataSet realPart, QDataSet imaginaryPart ) &rarrow; QDataSet
+complexDataset( QDataSet realPart, QDataSet imaginaryPart ) &rarr; QDataSet
 
 create a complex dataset.
 
@@ -1062,7 +1062,7 @@ QDataSet ???<COMMENT>???
 
 # complexMultiply
 
-complexMultiply( QDataSet ds1, QDataSet ds2 ) &rarrow; QDataSet
+complexMultiply( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
 perform complex multiplication, where the two datasets must have the same
  rank and must both end with a complex dimension.
@@ -1079,7 +1079,7 @@ QDataSet ???<COMMENT>???
 
 # concatenate
 
-concatenate( QDataSet ds1, QDataSet ds2 ) &rarrow; QDataSet
+concatenate( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
 concatenates the two datasets together, appending the datasets on the zeroth dimension.
  The two datasets must be QUBES have similar geometry on the higher dimensions.
@@ -1100,7 +1100,7 @@ QDataSet ???<COMMENT>???
 
 # concatenate
 
-concatenate( java.lang.Object ds1, java.lang.Object ds2 ) &rarrow; QDataSet
+concatenate( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
 
 
@@ -1112,7 +1112,7 @@ QDataSet ???<COMMENT>???
 
 # contour
 
-contour( QDataSet tds, QDataSet vv ) &rarrow; QDataSet
+contour( QDataSet tds, QDataSet vv ) &rarr; QDataSet
 
 contour the data in rank 2 table tds at rank 0 vv.  The result
  is a rank 2 bundle of [:,'x,y,z'] where i is the contour number.
@@ -1129,7 +1129,7 @@ QDataSet ???<COMMENT>???
 
 # contour
 
-contour( java.lang.Object tds, java.lang.Object vv ) &rarrow; QDataSet
+contour( java.lang.Object tds, java.lang.Object vv ) &rarr; QDataSet
 
 
 
@@ -1141,7 +1141,7 @@ QDataSet ???<COMMENT>???
 
 # convertPropertyValue
 
-convertPropertyValue( QDataSet context, java.lang.String name, java.lang.Object value ) &rarrow; java.lang.Object
+convertPropertyValue( QDataSet context, java.lang.String name, java.lang.Object value ) &rarr; java.lang.Object
 
 convert the object into the type needed for the property.
 
@@ -1158,7 +1158,7 @@ java.lang.Object ???<COMMENT>???
 
 # convertUnitsTo
 
-convertUnitsTo( QDataSet ds, Units u ) &rarrow; QDataSet
+convertUnitsTo( QDataSet ds, Units u ) &rarr; QDataSet
 
 convert the dataset to the target units
 
@@ -1172,7 +1172,7 @@ QDataSet ???<COMMENT>???
 
 # convertUnitsTo
 
-convertUnitsTo( DatumRange dr, Units u ) &rarrow; DatumRange
+convertUnitsTo( DatumRange dr, Units u ) &rarr; DatumRange
 
 convert the datumRange to the given units, which must be convertible.
 
@@ -1186,7 +1186,7 @@ DatumRange ???<COMMENT>???
 
 # convertUnitsTo
 
-convertUnitsTo( Datum d, Units u ) &rarrow; Datum
+convertUnitsTo( Datum d, Units u ) &rarr; Datum
 
 convert the datum to the given units, which must be convertible.
 
@@ -1200,7 +1200,7 @@ Datum ???<COMMENT>???
 
 # copy
 
-copy( QDataSet src ) &rarrow; WritableDataSet
+copy( QDataSet src ) &rarr; WritableDataSet
 
 copy the dataset to make a new one that is writable.  When a join dataset is copied, a WritableJoinDataSet is used
  to copy each dataset.  This is a deep copy, so for example DEPEND_0 is copied as well.
@@ -1216,7 +1216,7 @@ WritableDataSet ???<COMMENT>???
 
 # copyIndexedProperties
 
-copyIndexedProperties( QDataSet srcds, MutablePropertyDataSet mds ) &rarrow; void
+copyIndexedProperties( QDataSet srcds, MutablePropertyDataSet mds ) &rarr; void
 
 copy over all the indexed properties into the mutable property dataset.
  This was introduced to support DataSetOps.unbundle, but should probably
@@ -1233,7 +1233,7 @@ void ???<COMMENT>???
 
 # copyProperties
 
-copyProperties( QDataSet ds ) &rarrow; java.util.Map
+copyProperties( QDataSet ds ) &rarr; java.util.Map
 
 copies the properties, copying depend datasets as well.  
  TODO: This is not thorough, and this needs to be reviewed.
@@ -1249,7 +1249,7 @@ java.util.Map ???<COMMENT>???
 
 # copysign
 
-copysign( QDataSet magnitude, QDataSet sign ) &rarrow; QDataSet
+copysign( QDataSet magnitude, QDataSet sign ) &rarr; QDataSet
 
 Returns the first floating-point argument with the sign of the
  second floating-point argument.
@@ -1267,7 +1267,7 @@ QDataSet ???<COMMENT>???
 
 # copysign
 
-copysign( java.lang.Object x, java.lang.Object y ) &rarrow; QDataSet
+copysign( java.lang.Object x, java.lang.Object y ) &rarr; QDataSet
 
 
 
@@ -1279,7 +1279,7 @@ QDataSet ???<COMMENT>???
 
 # cos
 
-cos( QDataSet ds ) &rarrow; QDataSet
+cos( QDataSet ds ) &rarr; QDataSet
 
 element-wise cos.
 
@@ -1292,7 +1292,7 @@ QDataSet ???<COMMENT>???
 
 # cos
 
-cos( java.lang.Object ds ) &rarrow; QDataSet
+cos( java.lang.Object ds ) &rarr; QDataSet
 
 
 
@@ -1304,7 +1304,7 @@ QDataSet ???<COMMENT>???
 
 # cosh
 
-cosh( QDataSet ds ) &rarrow; QDataSet
+cosh( QDataSet ds ) &rarr; QDataSet
 
 element-wise cosh.
 
@@ -1317,7 +1317,7 @@ QDataSet ???<COMMENT>???
 
 # cosh
 
-cosh( java.lang.Object ds ) &rarrow; QDataSet
+cosh( java.lang.Object ds ) &rarr; QDataSet
 
 
 
@@ -1329,7 +1329,7 @@ QDataSet ???<COMMENT>???
 
 # createEvent
 
-createEvent( java.lang.String timeRange, int rgbcolor, java.lang.String annotation ) &rarrow; QDataSet
+createEvent( java.lang.String timeRange, int rgbcolor, java.lang.String annotation ) &rarr; QDataSet
 
 tool for creating ad-hoc events datasets.
 
@@ -1344,7 +1344,7 @@ QDataSet ???<COMMENT>???
 
 # createEvent
 
-createEvent( QDataSet append, java.lang.String timeRange, int rgbcolor, java.lang.String annotation ) &rarrow; QDataSet
+createEvent( QDataSet append, java.lang.String timeRange, int rgbcolor, java.lang.String annotation ) &rarr; QDataSet
 
 tool for creating ad-hoc events datasets.
 
@@ -1360,7 +1360,7 @@ QDataSet ???<COMMENT>???
 
 # createEvent
 
-createEvent( QDataSet append, DatumRange dr, int rgbcolor, java.lang.String annotation ) &rarrow; QDataSet
+createEvent( QDataSet append, DatumRange dr, int rgbcolor, java.lang.String annotation ) &rarr; QDataSet
 
 tool for creating ad-hoc events datasets.  For example
 
@@ -1376,7 +1376,7 @@ QDataSet ???<COMMENT>???
 
 # createEvents
 
-createEvents( QDataSet vds ) &rarrow; QDataSet
+createEvents( QDataSet vds ) &rarr; QDataSet
 
 make canonical rank 2 bundle dataset of min,max,color,text
  This was originally part of EventsRenderer, but it became
@@ -1391,7 +1391,7 @@ QDataSet ???<COMMENT>???
 
 # createEvents
 
-createEvents( QDataSet vds, java.awt.Color deftColor ) &rarrow; QDataSet
+createEvents( QDataSet vds, java.awt.Color deftColor ) &rarr; QDataSet
 
 make canonical rank 2 bundle dataset of min,max,color,text
  This was originally part of EventsRenderer, but it became
@@ -1407,7 +1407,7 @@ QDataSet ???<COMMENT>???
 
 # cubicRoot
 
-cubicRoot( QDataSet coefficients ) &rarrow; QDataSet
+cubicRoot( QDataSet coefficients ) &rarr; QDataSet
 
 Solves each of a set of cubic equations of the form:
  a*x^3 + b*x^2 + c*x + d = 0.
@@ -1423,7 +1423,7 @@ QDataSet ???<COMMENT>???
 
 # cubicRoot
 
-cubicRoot( double a, double b, double c, double d ) &rarrow; double[]
+cubicRoot( double a, double b, double c, double d ) &rarr; double[]
 
 Enter the coefficients for a cubic of the form:
  a*x^3 + b*x^2 + c*x + d = 0.
@@ -1441,7 +1441,7 @@ double[] ???<COMMENT>???
 
 # cumulativeMax
 
-cumulativeMax( QDataSet ds ) &rarrow; QDataSet
+cumulativeMax( QDataSet ds ) &rarr; QDataSet
 
 for each element i of ds, set the result[i] to the maximum of ds[0:(i+1)]
 
@@ -1454,7 +1454,7 @@ QDataSet ???<COMMENT>???
 
 # cumulativeMin
 
-cumulativeMin( QDataSet ds ) &rarrow; QDataSet
+cumulativeMin( QDataSet ds ) &rarr; QDataSet
 
 for each element i of ds, set the result[i] to the minimum of ds[0:(i+1)]
 
@@ -1467,7 +1467,7 @@ QDataSet ???<COMMENT>???
 
 # dataIntersection
 
-dataIntersection( int[] itE, int[] itB ) &rarrow; int[]
+dataIntersection( int[] itE, int[] itB ) &rarr; int[]
 
 return the values which occur in both rank 1 datasets.  Each dataset is sorted.
 
@@ -1483,7 +1483,7 @@ int[] ???<COMMENT>???
 
 # dataIntersection
 
-dataIntersection( QDataSet tE, QDataSet tB ) &rarrow; QDataSet
+dataIntersection( QDataSet tE, QDataSet tB ) &rarr; QDataSet
 
 return the values which occur in both rank 1 datasets.  Each dataset is sorted.
 
@@ -1497,7 +1497,7 @@ QDataSet ???<COMMENT>???
 
 # dataset
 
-dataset( java.lang.Object arg0 ) &rarrow; QDataSet
+dataset( java.lang.Object arg0 ) &rarr; QDataSet
 
 coerce Java objects like arrays Lists and scalars into a QDataSet.  
  This is introduced to mirror the useful Jython dataset command.  This is a nasty business that
@@ -1521,7 +1521,7 @@ QDataSet ???<COMMENT>???
 
 # dataset
 
-dataset( java.lang.Object arg0, Units u ) &rarrow; QDataSet
+dataset( java.lang.Object arg0, Units u ) &rarr; QDataSet
 
 coerce Java objects like arrays Lists and scalars into a QDataSet.  
  This is introduced to mirror the useful Jython dataset command.  This is a nasty business that
