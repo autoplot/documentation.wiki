@@ -277,7 +277,7 @@ console also has a useful control for setting log levels.
 |name|description|
 |:----|:----|
 |monitor|progress monitor, which can be ignored or passed to slow function.|
-|DOM|object representing the state of the current application|
+|dom|object representing the state of the current application|
 |PWD|directory containing the script, a URL like http://autoplot.org/data/tools/<br>or file:///home/user/analysis/|
 
 The Autoplot DOM contains the state of the application.  This is a tree-like
@@ -341,7 +341,7 @@ tested using .vap files.  Often scripts are provided by others which demonstrate
 a bug, and these scripts are incorporated into the testing environment to ensure
 the bug doesn't return.
 
-# Relation Between .jy, .jyds, and .vap files.
+# Relation Between .jy, .jyds, and .vap Files
 With two types of Jython scripts running around, it can be confusing as to 
 what is used where.  A .jy script can do everything Java and Autoplot can do,
 and can have references to .vap files.  These extend Autoplot's functionality
