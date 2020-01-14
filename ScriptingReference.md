@@ -1646,3 +1646,1718 @@ QDataSet
 
 ### See Also:
 <a href='JythonOps#dataset(PyObject, org.das2.datum.Units)'>JythonOps#dataset(PyObject, org.das2.datum.Units)</a> <br>
+
+***
+<a name="datum-java.lang.Object-"></a>
+# datum
+datum( java.lang.Object arg0 ) &rarr; Datum
+
+coerce Java objects like numbers and strings into a Datum.
+ This is introduced to mirror the useful Jython dataset command.  This is a nasty business that
+ is surely going to cause all sorts of problems, so we should do it all in one place.
+ See http://jfaden.net:8080/hudson/job/autoplot-test029/
+ This supports:<ul>
+   <li>int, float, double, etc to Rank 0 datasets
+   <li>Strings to rank 0 datasets with units ("5 s" or "2014-01-01T00:00")
+   <li>rank 0 datasets 
+ </ul>
+
+### Parameters:
+arg0 - null,QDataSet,Number,Datum, or String.
+
+### Returns:
+Datum
+
+
+***
+<a name="datumRange-java.lang.Object-"></a>
+# datumRange
+datumRange( java.lang.Object arg0 ) &rarr; DatumRange
+
+coerce Java objects like arrays and strings into a DatumRange.
+ This is introduced to mirror the useful Jython dataset command.  This is a nasty business that
+ is surely going to cause all sorts of problems, so we should do it all in one place.
+ See http://jfaden.net:8080/hudson/job/autoplot-test029/
+ This supports:<ul>
+   <li>2-element rank 1 QDataSet
+   <li>Strings like ("5 to 15 s" or "2014-01-01")
+   <li>2-element arrays and lists
+ </ul>
+
+### Parameters:
+arg0 - null, QDataSet, String, array or List.
+
+### Returns:
+DatumRange
+
+
+***
+<a name="dblarr-int-"></a>
+# dblarr
+dblarr( int len0 ) &rarr; QDataSet
+
+create a rank 1 dataset filled with zeros, stored in 8-byte doubles.
+
+### Parameters:
+len0 - the length of the zeroth dimension.
+
+### Returns:
+rank 1 dataset filled with zeros.
+
+### See Also:
+<a href='#zeros(int)'>#zeros(int)</a> <br>
+<a href='#fltarr(int)'>#fltarr(int)</a> <br>
+<a href='#bytarr(int)'>#bytarr(int)</a> <br>
+<a href='#shortarr(int)'>#shortarr(int)</a> <br>
+<a href='#intarr(int)'>#intarr(int)</a> <br>
+
+***
+<a name="dblarr-int-int-"></a>
+# dblarr
+dblarr( int len0, int len1 ) &rarr; QDataSet
+
+create a rank 2 dataset filled with zeros, stored in 8-byte doubles.
+
+### Parameters:
+len0 - the length of the zeroth dimension.
+<br>len1 - the length of the first dimension.
+
+### Returns:
+rank 2 dataset filled with zeros.
+
+### See Also:
+<a href='#zeros(int)'>#zeros(int)</a> <br>
+<a href='#fltarr(int)'>#fltarr(int)</a> <br>
+
+***
+<a name="dblarr-int-int-int-"></a>
+# dblarr
+dblarr( int len0, int len1, int len2 ) &rarr; QDataSet
+
+create a rank 3 dataset filled with zeros, stored in 8-byte doubles.
+
+### Parameters:
+len0 - the length of the zeroth dimension.
+<br>len1 - the length of the first dimension.
+<br>len2 - the length of the second dimension.
+
+### Returns:
+rank 3 dataset filled with zeros.
+
+### See Also:
+<a href='#zeros(int)'>#zeros(int)</a> <br>
+<a href='#fltarr(int)'>#fltarr(int)</a> <br>
+
+***
+<a name="decimate-org.das2.qds.QDataSet-"></a>
+# decimate
+decimate( QDataSet ds ) &rarr; QDataSet
+
+reduce the size of the data by keeping every 10th measurement.
+
+### Parameters:
+ds - a qube dataset.
+
+### Returns:
+a decimated qube dataset.
+
+### See Also:
+<a href='#decimate(org.das2.qds.QDataSet, int)'>#decimate(org.das2.qds.QDataSet, int)</a> <br>
+
+***
+<a name="decimate-org.das2.qds.QDataSet-int-"></a>
+# decimate
+decimate( QDataSet ds, int m ) &rarr; QDataSet
+
+reduce the size of the data by keeping every nth measurement (subsample).
+
+### Parameters:
+ds - rank 1 or more dataset.
+<br>m - the decimation factor, e.g. 2 is every other measurement.
+
+### Returns:
+QDataSet
+
+
+***
+<a name="decimate-org.das2.qds.QDataSet-int-int-"></a>
+# decimate
+decimate( QDataSet ds, int m, int n ) &rarr; QDataSet
+
+reduce the size of the data by keeping every nth measurement (subsample).
+
+### Parameters:
+ds - rank 1 or more dataset.
+<br>m - the decimation factor for the zeroth index, e.g. 2 is every other measurement.
+<br>n - the decimation factor for the first index, e.g. 2 is every other measurement.
+
+### Returns:
+new dataset which is ds.length()/m by ds.length(0)/n.
+
+
+***
+<a name="dependsOn-org.das2.qds.QDataSet-int-org.das2.qds.QDataSet-"></a>
+# dependsOn
+dependsOn( QDataSet ds, int dim, QDataSet dep ) &rarr; MutablePropertyDataSet
+
+declare that the dataset is a dependent parameter of an independent parameter.
+ This isolates the QDataSet semantics, and verifies correctness.  See also link(x,y).
+
+### Parameters:
+ds - the dataset
+<br>dim - dimension to declare dependence: 0,1,2.
+<br>dep - the independent dataset.
+
+### Returns:
+the dataset, which may be a copy if the data was not mutable.
+
+
+***
+<a name="detrend-org.das2.qds.QDataSet-int-"></a>
+# detrend
+detrend( QDataSet yy, int size ) &rarr; QDataSet
+
+remove D/C and low-frequency components from the data by subtracting
+ out the smoothed data with a boxcar of the given size.  Points on the 
+ end are zero.
+
+### Parameters:
+yy - rank 1 dataset
+<br>size - size of the boxcar
+
+### Returns:
+dataset
+
+
+***
+<a name="detrend-java.lang.Object-int-"></a>
+# detrend
+detrend( java.lang.Object yy, int size ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="diff-org.das2.qds.QDataSet-"></a>
+# diff
+diff( QDataSet ds ) &rarr; QDataSet
+
+return array that is the differences between each successive pair in the dataset.
+ Result[i]= ds[i+1]-ds[i], so that for an array with N elements, an array with
+ N-1 elements is returned.  When the data has a DEPEND_0, the result
+ will have a DEPEND_0 which contains the average of the corresponding points.
+
+### Parameters:
+ds - a rank 1 dataset with N elements.
+
+### Returns:
+a rank 1 dataset with N-1 elements.
+
+### See Also:
+<a href='#accum(org.das2.qds.QDataSet)'>#accum(org.das2.qds.QDataSet)</a> <br>
+
+***
+<a name="diff-java.lang.Object-"></a>
+# diff
+diff( java.lang.Object ds ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="dimensionCount-org.das2.qds.QDataSet-"></a>
+# dimensionCount
+dimensionCount( QDataSet dss ) &rarr; int
+
+returns the number of physical dimensions of a dataset.
+ <ul>
+ <li>JOIN, BINS   do not increase dataset dimensionality.
+ <li>DEPEND       increases dimensionality by dimensionality of DEPEND ds.
+ <li>BUNDLE       increases dimensionality by N, where N is the number of bundled datasets.
+ </ul>
+ Note this includes implicit dimensions taken by the primary dataset:
+ <ul>
+   <li>Z(time,freq)&rarr;3
+   <li>rand(20,20)&rarr;3
+   <li>B_gsm(20,[X,Y,Z])&rarr;4
+ </ul>
+
+### Parameters:
+dss - the dataset
+
+### Returns:
+the number of dimensions occupied by the data.
+
+
+***
+<a name="dindgen-int-"></a>
+# dindgen
+dindgen( int len0 ) &rarr; QDataSet
+
+returns rank 1 dataset with values [0.,1.,2.,...]
+
+### Parameters:
+len0 - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="dindgen-int-int-"></a>
+# dindgen
+dindgen( int len0, int len1 ) &rarr; QDataSet
+
+returns rank 2 dataset with values increasing [ [0.,1.,2.], [ 3.,4.,5.] ]
+
+### Parameters:
+len0 - 
+<br>len1 - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="dindgen-int-int-int-"></a>
+# dindgen
+dindgen( int len0, int len1, int len2 ) &rarr; QDataSet
+
+returns rank 3 dataset with values increasing
+
+### Parameters:
+len0 - 
+<br>len1 - 
+<br>len2 - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="dindgen-int-int-int-int-"></a>
+# dindgen
+dindgen( int len0, int len1, int len2, int len3 ) &rarr; QDataSet
+
+returns rank 4 dataset with values increasing
+
+### Parameters:
+len0 - 
+<br>len1 - 
+<br>len2 - 
+<br>len3 - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="distance-int-double-double-"></a>
+# distance
+distance( int len0, double c0, double r0 ) &rarr; QDataSet
+
+return a table of distances d[len0] to the indeces c0; in units of r0.
+ This is motivated by a need for more interesting datasets for testing.
+
+### Parameters:
+len0 - the length of the dataset
+<br>c0 - the center point 0
+<br>r0 - the units to normalize in the 0 direction
+
+### Returns:
+rank 2 table
+
+
+***
+<a name="distance-int-int-double-double-double-double-"></a>
+# distance
+distance( int len0, int len1, double c0, double c1, double r0, double r1 ) &rarr; QDataSet
+
+return a table of distances d[len0,len1] to the indeces c0,c1; in units of r0, r1.
+ This is motivated by a need for more interesting datasets for testing.
+
+### Parameters:
+len0 - the length of the dataset
+<br>len1 - the length of each row of the dataset
+<br>c0 - the center point 0
+<br>c1 - the center point 1
+<br>r0 - the units to normalize in the 0 direction
+<br>r1 - the units to normalize in the 1 direction
+
+### Returns:
+rank 2 table
+
+
+***
+<a name="div-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# div
+div( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
+
+element-wise div of two datasets with compatible geometry.
+
+### Parameters:
+ds1 - 
+<br>ds2 - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="div-java.lang.Object-java.lang.Object-"></a>
+# div
+div( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="divide-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# divide
+divide( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
+
+element-wise divide of two datasets with compatible geometry.  Either
+ ds1 or ds2 should be dimensionless, or the units be convertible.
+ TODO: units improvements.
+
+### Parameters:
+ds1 - the numerator
+<br>ds2 - the divisor
+
+### Returns:
+the ds1/ds2
+
+
+***
+<a name="divide-java.lang.Object-java.lang.Object-"></a>
+# divide
+divide( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="divp-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# divp
+divp( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
+
+This div goes with modp, where -18 divp 10 = -2 and -18 modp 10 = 8.
+ the div operator always goes towards zero, but divp always goes to
+ the more negative number so the remainder is positive.
+
+### Parameters:
+ds1 - 
+<br>ds2 - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="divp-java.lang.Object-java.lang.Object-"></a>
+# divp
+divp( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="ellipse-double-double-"></a>
+# ellipse
+ellipse( double xwidth, double ywidth ) &rarr; QDataSet
+
+return a dataset with X and Y forming a ellipse, introduced as a convenient way to indicate 
+ planet location of any planet, according to Masafumi.
+
+### Parameters:
+xwidth - 
+<br>ywidth - 
+
+### Returns:
+QDataSet that when plotted is an ellipse.
+
+
+***
+<a name="ensureMonotonic-org.das2.qds.QDataSet-"></a>
+# ensureMonotonic
+ensureMonotonic( QDataSet ds ) &rarr; QDataSet
+
+possibly sort the data where the DEPEND_0 tags are
+ monotonically increasing.  If the data is already monotonic,
+ then nothing is done to the data.
+
+### Parameters:
+ds - the dataset
+
+### Returns:
+the dataset, sorted if necessary.
+
+### See Also:
+<a href='DataSetUtil#isMonotonic'>DataSetUtil#isMonotonic</a> <br>
+
+***
+<a name="ensureMonotonicAndIncreasingWithFill-org.das2.qds.QDataSet-"></a>
+# ensureMonotonicAndIncreasingWithFill
+ensureMonotonicAndIncreasingWithFill( QDataSet ds ) &rarr; QDataSet
+
+Return data where the DEPEND_0 tags are 
+ monotonically increasing and non repeating. Instead of sorting the data, simply replace repeat records with
+ a fill record.
+
+### Parameters:
+ds - the dataset
+
+### Returns:
+the dataset, sorted if necessary.
+ TODO: It's surprising that monotonic doesn't imply non-repeating, and this really needs to be revisited.
+
+### See Also:
+<a href='DataSetUtil#isMonotonicAndIncreasingQuick'>DataSetUtil#isMonotonicAndIncreasingQuick</a> <br>
+
+***
+<a name="eq-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# eq
+eq( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
+
+element-wise equality test.  1.0 is returned where the two datasets are
+ equal.  Fill is returned where either measurement is invalid.
+
+### Parameters:
+ds1 - rank n dataset
+<br>ds2 - rank m dataset with compatible geometry.
+
+### Returns:
+rank n or m dataset.
+
+
+***
+<a name="eq-java.lang.Object-java.lang.Object-"></a>
+# eq
+eq( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
+
+element-wise equality test, converting arguments as necessary to
+ like units.  These datasets can be nominal data as well.
+
+### Parameters:
+ds1 - 
+<br>ds2 - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="equalProperties-java.util.Map-java.util.Map-"></a>
+# equalProperties
+equalProperties( java.util.Map m1, java.util.Map m2 ) &rarr; java.util.HashMap
+
+returns the subset of two groups of properties that are equal, so these
+ may be preserved through operations.
+
+### Parameters:
+m1 - map of dataset properties, including DEPEND properties.
+<br>m2 - map of dataset properties, including DEPEND properties.
+
+### Returns:
+the subset of two groups of properties that are equal
+
+
+***
+<a name="equivalent-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# equivalent
+equivalent( QDataSet ds1, QDataSet ds2 ) &rarr; boolean
+
+returns true iff the dataset values are equivalent.  Note this
+ may promote rank, etc.  If the two datasets have enumerations, then we 
+ create datums and check .equals.  This does not check TITLE, etc,  
+ just that the units and values are equal.
+
+### Parameters:
+ds1 - the first dataset
+<br>ds2 - the second dataset
+
+### Returns:
+true if the dataset values are equivalent.
+
+
+***
+<a name="eventsConjunction-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# eventsConjunction
+eventsConjunction( QDataSet tE, QDataSet tB ) &rarr; QDataSet
+
+return an events list of when events are found in both events lists. 
+ (This might have been better called "eventsIntersection")
+
+### Parameters:
+tE - rank 2 canonical events list
+<br>tB - rank 2 canonical events list
+
+### Returns:
+rank 2 canonical events list
+
+### See Also:
+<a href='Schemes#eventsList()'>Schemes#eventsList()</a> <br>
+<a href='#dataIntersection(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#dataIntersection(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+
+***
+<a name="exp-org.das2.qds.QDataSet-"></a>
+# exp
+exp( QDataSet ds ) &rarr; QDataSet
+
+element-wise exponentiate e**x.
+
+### Parameters:
+ds - the dataset
+
+### Returns:
+dataset of the same geometry
+
+
+***
+<a name="exp-java.lang.Object-"></a>
+# exp
+exp( java.lang.Object ds1 ) &rarr; QDataSet
+
+convert array, list, double, etc to QDataSet and return exp(d)
+
+### Parameters:
+ds1 - requires this be implemented
+
+### Returns:
+exp(ds1)
+
+
+***
+<a name="exp10-org.das2.qds.QDataSet-"></a>
+# exp10
+exp10( QDataSet ds ) &rarr; QDataSet
+
+element-wise exponentiate 10**x.
+
+### Parameters:
+ds - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="exp10-java.lang.Object-"></a>
+# exp10
+exp10( java.lang.Object ds1 ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="expandToFillGaps-org.das2.qds.QDataSet-"></a>
+# expandToFillGaps
+expandToFillGaps( QDataSet ds ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="expandToFillGaps-org.das2.qds.QDataSet-double-"></a>
+# expandToFillGaps
+expandToFillGaps( QDataSet ds, double factor ) &rarr; QDataSet
+
+Special function by the RPW Group at U. Iowa, which reassigns timetags so the small waveform 
+ packets are visible, or bursty spectrograms are more easily viewed.
+
+### Parameters:
+ds - 
+<br>factor - duty cycle factor (0.5=50% duty cycle)
+
+### Returns:
+QDataSet
+
+### See Also:
+<a href='#expandWaveform(org.das2.qds.QDataSet)'>#expandWaveform(org.das2.qds.QDataSet)</a> <br>
+
+***
+<a name="expandWaveform-org.das2.qds.QDataSet-"></a>
+# expandWaveform
+expandWaveform( QDataSet ds ) &rarr; QDataSet
+
+special function needed by the RPW Group at U. Iowa, which reassigns timetags so the small waveform 
+ packets are visible.
+
+### Parameters:
+ds - rank 2 waveform
+
+### Returns:
+QDataSet
+
+### See Also:
+<a href='Schemes#rank2Waveform()'>Schemes#rank2Waveform()</a> <br>
+<a href='#expandToFillGaps(org.das2.qds.QDataSet)'>#expandToFillGaps(org.das2.qds.QDataSet)</a> <br>
+
+***
+<a name="expm1-org.das2.qds.QDataSet-"></a>
+# expm1
+expm1( QDataSet ds ) &rarr; QDataSet
+
+Returns <i>e</i><sup>x</sup>&nbsp;-1.  Note that for values of
+ <i>x</i> near 0, the exact sum of
+ <code>expm1(x)</code>&nbsp;+&nbsp;1 is much closer to the true
+ result of <i>e</i><sup>x</sup> than <code>exp(x)</code>.
+
+### Parameters:
+ds - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="expm1-java.lang.Object-"></a>
+# expm1
+expm1( java.lang.Object ds ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="extent-org.das2.qds.QDataSet-"></a>
+# extent
+extent( QDataSet ds ) &rarr; QDataSet
+
+returns a two element, rank 1 dataset containing the extent of the data.
+ Note this accounts for DELTA_PLUS, DELTA_MINUS properties.
+ Note this accounts for BIN_PLUS, BIN_MINUS properties.
+ The property QDataSet.SCALE_TYPE is set to lin or log.
+ The property count is set to the number of valid measurements.
+ TODO: this could use MONOTONIC, but it doesn't.  DELTA_PLUS, DELTA_MINUS make that more difficult.
+
+### Parameters:
+ds - 
+
+### Returns:
+two element, rank 1 "bins" dataset.
+
+### See Also:
+<a href='DataSetUtil#rangeOfMonotonic(org.das2.qds.QDataSet)'>DataSetUtil#rangeOfMonotonic(org.das2.qds.QDataSet)</a> <br>
+<a href='AutoRangeUtil#simpleRange in Autoplot.'>AutoRangeUtil#simpleRange in Autoplot.</a> in Autoplot.<br>
+
+***
+<a name="extent-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# extent
+extent( QDataSet ds, QDataSet range ) &rarr; QDataSet
+
+returns a two element, rank 1 dataset containing the extent (min to max) of the data.
+ Note this accounts for DELTA_PLUS, DELTA_MINUS properties.  
+ Note this accounts for BIN_PLUS, BIN_MINUS properties.
+ If no valid data is found then [fill,fill] is returned.
+ The property QDataSet.SCALE_TYPE is set to lin or log.
+ The property count is set to the number of valid measurements.
+ 2010-10-14: add branch for monotonic datasets.
+
+### Parameters:
+ds - the dataset to measure the extent
+<br>range - if non-null, return the union of this range and the extent.  This must not contain fill!
+
+### Returns:
+two element, rank 1 "bins" dataset.
+
+
+***
+<a name="extent-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# extent
+extent( QDataSet ds, QDataSet wds, QDataSet range ) &rarr; QDataSet
+
+returns a two element, rank 1 dataset containing the extent (min to max) of the data, allowing an external
+ evaluation of the weightsDataSet.  If no valid data is found then [fill,fill] is returned.
+
+### Parameters:
+ds - the dataset to measure the extent rank 1 or rank 2 bins
+<br>wds - a weights dataset, containing zero where the data is not valid, positive non-zero otherwise.  If null, then all finite data is treated as valid.
+<br>range - if non-null, return the union of this range and the extent.  This must not contain fill!
+
+### Returns:
+two element, rank 1 "bins" dataset.
+
+
+***
+<a name="extent445-org.das2.qds.QDataSet-"></a>
+# extent445
+extent445( QDataSet ds ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="extentSimple-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# extentSimple
+extentSimple( QDataSet ds, QDataSet wds, QDataSet range ) &rarr; QDataSet
+
+like extent, but does not account for DELTA_PLUS, DELTA_MINUS,
+ BIN_PLUS, BIN_MINUS, BIN_MIN or BIN_MAX properties.  This was introduced to provide
+ a fast way to identify constant datasets and the extent that non-constant 
+ datasets vary.
+
+### Parameters:
+ds - the dataset to measure the extent rank 1 or rank 2 bins
+<br>wds - a weights dataset, containing zero where the data is not valid, positive non-zero otherwise.  If null, then all finite data is treated as valid.
+<br>range - if non-null, return the union of this range and the extent.  This must not contain fill!
+
+### Returns:
+two element, rank 1 "bins" dataset.
+
+### See Also:
+<a href='#extent(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#extent(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+
+***
+<a name="extentSimple-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# extentSimple
+extentSimple( QDataSet ds, QDataSet range ) &rarr; QDataSet
+
+This is introduced to study effect of 
+ https://sourceforge.net/p/autoplot/feature-requests/445/
+ Do not use this in scripts!!!
+ This is very interesting:
+
+ Ops.extent: 53ms
+ simpleRange: 77ms
+ study445FastRange: 4ms
+ 
+ Ops.extent: 76ms 
+ simpleRange: 114ms 
+ study445FastRange: 12ms
+ 
+ This is likely showing that DataSetIterator is slow...
+
+### Parameters:
+ds - the dataset
+<br>range - null, or rank 1 bins dataset
+
+### Returns:
+rank 1, two-element range, or when all data is fill result[0] will be Double.POSITIVE_INFINITY.
+
+### See Also:
+<a href='#extentSimple(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#extentSimple(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+
+***
+<a name="fft-org.das2.qds.QDataSet-"></a>
+# fft
+fft( QDataSet ds ) &rarr; QDataSet
+
+Performs an FFT on the provided rank 1 dataset.  A rank 2 dataset of 
+ complex numbers is returned.  The data must not contain fill and
+ must be uniformly spaced.  DEPEND_0 is used to identify frequencies
+ if available.
+
+### Parameters:
+ds - a rank 1 dataset.
+
+### Returns:
+a rank 2 dataset of complex numbers.
+
+### See Also:
+<a href='Schemes#rank2ComplexNumbers()'>Schemes#rank2ComplexNumbers()</a> <br>
+<a href='Ops#ifft(org.das2.qds.QDataSet)'>Ops#ifft(org.das2.qds.QDataSet)</a> <br>
+
+***
+<a name="fft-org.das2.qds.QDataSet-org.das2.qds.QDataSet-int-ProgressMonitor-"></a>
+# fft
+fft( QDataSet ds, QDataSet window, int stepFraction, ProgressMonitor mon ) &rarr; QDataSet
+
+perform ffts on the waveform as we do with fftPower, but keep real and
+ imaginary components.
+
+### Parameters:
+ds - the waveform rank 1,2,or 3 dataset.
+<br>window - the window function, like ones(1024) or windowFunction( FFTFilterType.Hanning, 1024 ).  This is used to infer window size.
+<br>stepFraction - step this fraction of the window size.  1 is no overlap, 2 is 50% overlap, 4 is 75% overlap, etc.
+<br>mon - progress monitor.
+
+### Returns:
+result[ntime,nwindow,2]
+
+
+***
+<a name="fftFilter-org.das2.qds.QDataSet-int-Ops.FFTFilterType-"></a>
+# fftFilter
+fftFilter( QDataSet ds, int len, org.das2.qds.ops.Ops.FFTFilterType filt ) &rarr; QDataSet
+
+Apply windows to the data to prepare for FFT.  The data is reformed into a rank 2 dataset [N,len].
+ The filter is applied to the data to remove noise caused by the discontinuity.
+ This is deprecated, and windowFunction should be used so that the filter
+ is applied to records just before each fft is performed to save space.
+
+### Parameters:
+ds - rank 1, 2, or 3 data
+<br>len - size of the window.
+<br>filt - FFTFilterType.Hanning or FFTFilterType.TenPercentEdgeCosine
+
+### Returns:
+data[N,len] with the window applied.
+
+
+***
+<a name="fftPower-org.das2.qds.QDataSet-int-ProgressMonitor-"></a>
+# fftPower
+fftPower( QDataSet ds, int len, ProgressMonitor mon ) &rarr; QDataSet
+
+create a power spectrum on the dataset by breaking it up and
+ doing FFTs on each segment.  A unity (or "boxcar") window is used.
+
+ data may be rank 1, rank 2, or rank 3.
+
+ Looks for DEPEND_1.USER_PROPERTIES.FFT_Translation, which should
+ be a rank 0 or rank 1 QDataSet.  If it is rank 1, then it should correspond
+ to the DEPEND_0 dimension.
+
+### Parameters:
+ds - rank 2 dataset ds(N,M) with M&gt;len
+<br>len - the number of elements to have in each fft.
+<br>mon - a ProgressMonitor for the process
+
+### Returns:
+rank 2 FFT spectrum
+
+
+***
+<a name="fftPower-org.das2.qds.QDataSet-org.das2.qds.QDataSet-ProgressMonitor-"></a>
+# fftPower
+fftPower( QDataSet ds, QDataSet window, ProgressMonitor mon ) &rarr; QDataSet
+
+perform the fft with the window, using no overlap.
+
+### Parameters:
+ds - rank 1,2 or 3 waveform dataset.
+<br>window - the window
+<br>mon - a ProgressMonitor for the process
+
+### Returns:
+rank 2 fft spectrum
+
+### See Also:
+<a href='#fftPower(org.das2.qds.QDataSet, org.das2.qds.QDataSet, int, org.das2.util.monitor.ProgressMonitor)'>#fftPower(org.das2.qds.QDataSet, org.das2.qds.QDataSet, int, org.das2.util.monitor.ProgressMonitor)</a> <br>
+<a href='#windowFunction(org.das2.qds.ops.Ops.FFTFilterType, int)'>#windowFunction(org.das2.qds.ops.Ops.FFTFilterType, int)</a> <br>
+
+***
+<a name="fftPower-org.das2.qds.QDataSet-int-int-String-ProgressMonitor-"></a>
+# fftPower
+fftPower( QDataSet ds, int windowLen, int stepFraction, java.lang.String windowName, ProgressMonitor mon ) &rarr; QDataSet
+
+fftPower that matches the filter call (|fftPower(ds,len,stepFraction,windowName)).
+
+### Parameters:
+ds - rank 2 dataset ds(N,M) with M&gt;len
+<br>windowLen - the length of the window.
+<br>stepFraction - size, expressed as a fraction of the length (1 for no slide, 2 for half steps, 4 for quarters)
+<br>windowName - name for the window, including "Hanning" "Hann" "TenPercentEdgeCosine", "Unity", "Boxcar"
+<br>mon - a ProgressMonitor for the process
+
+### Returns:
+rank 2 fft spectrum
+
+### See Also:
+<a href='#fftPower(org.das2.qds.QDataSet, org.das2.qds.QDataSet, int, org.das2.util.monitor.ProgressMonitor)'>#fftPower(org.das2.qds.QDataSet, org.das2.qds.QDataSet, int, org.das2.util.monitor.ProgressMonitor)</a> <br>
+
+***
+<a name="fftPower-org.das2.qds.QDataSet-org.das2.qds.QDataSet-int-ProgressMonitor-"></a>
+# fftPower
+fftPower( QDataSet ds, QDataSet window, int stepFraction, ProgressMonitor mon ) &rarr; QDataSet
+
+create a power spectrum on the dataset by breaking it up and
+ doing FFTs on each segment.
+
+ data may be rank 1, rank 2, or rank 3.
+
+ Looks for DEPEND_1.USER_PROPERTIES.FFT_Translation, which should
+ be a rank 0 or rank 1 QDataSet.  If it is rank 1, then it should correspond
+ to the DEPEND_0 dimension.  This is used to indicate that the waveform
+ collected with respect to a carrier tone, and the result should be translated.
+
+ No normalization is done with non-unity windows.  TODO: This probably should be done.  
+ I verified this is not done, see 
+ sftp://jbf@jfaden.net/home/jbf/ct/autoplot/script/bugs/1317/testWindowFunctionNormalization.jy
+
+### Parameters:
+ds - rank 2 dataset ds(N,M) with M&gt;len, rank 3 with the same cadence, or rank 1.
+<br>window - window to apply to the data before performing FFT (Hann,Unity,etc.)
+<br>stepFraction - size, expressed as a fraction of the length (1 for no slide, 2 for half steps, 4 for quarters)
+<br>mon - a ProgressMonitor for the process
+
+### Returns:
+rank 2 FFT spectrum, or rank 3 if the rank 3 input has differing cadences.
+
+
+***
+<a name="fftPower-org.das2.qds.QDataSet-"></a>
+# fftPower
+fftPower( QDataSet ds ) &rarr; QDataSet
+
+returns the power spectrum of the waveform.  Positive frequencies
+ are returned for DEPEND_0, and square of the magnitude is returned for
+ the values.
+
+### Parameters:
+ds - rank 1 waveform or rank 2 array of waveforms
+
+### Returns:
+rank 1 dataset, or rank 2 for rank 2 input.
+
+
+***
+<a name="fftPowerMultiThread-org.das2.qds.QDataSet-int-ProgressMonitor-"></a>
+# fftPowerMultiThread
+fftPowerMultiThread( QDataSet ds, int len, ProgressMonitor mon ) &rarr; QDataSet
+
+Experiment with multi-threaded FFTPower function.  This breaks up the task into four independent tasks
+ that can be run in parallel.
+
+### Parameters:
+ds - rank 2 dataset ds(N,M) with M&gt;len
+<br>len - the number of elements to have in each fft.
+<br>mon - a ProgressMonitor for the process
+
+### Returns:
+rank 2 FFT spectrum
+
+
+***
+<a name="fftWindow-org.das2.qds.QDataSet-int-"></a>
+# fftWindow
+fftWindow( QDataSet ds, int len ) &rarr; QDataSet
+
+perform ffts on the rank 1 dataset to make a rank2 spectrogram.
+
+### Parameters:
+ds - rank 1 dataset
+<br>len - the window length
+
+### Returns:
+rank 2 dataset.
+
+
+***
+<a name="findex-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# findex
+findex( QDataSet uu, QDataSet vv ) &rarr; QDataSet
+
+returns the "floating point index" of each element of vv within the monotonically
+ increasing dataset uu.  This handy number is the index of the lower bound plus the
+ fractional position between the two bounds.  For example, findex([100,110,120],111.2) is
+ 1.12 because it is just after the 1st element (110) and is 12% of the way from 110 to 120.
+ The result dataset will have the same geometry as vv.  The result will be negative
+ when the element of vv is below the smallest element of uu.  The result will be greater
+ than or equal to the length of uu minus one when it is greater than all elements.
+ When the monotonic dataset contains repeat values, the index of the first is returned.
+
+ Paul Ricchiazzi wrote this routine first for IDL as a fast replacement for the interpol routine, but
+ it is useful in other situations as well.
+
+### Parameters:
+uu - rank 1 monotonically increasing dataset, non-repeating, containing no fill values.
+<br>vv - rank N dataset with values in the same physical dimension as uu.  Fill is allowed.
+
+### Returns:
+rank N dataset with the same geometry as vv.  It will have DEPEND_0=vv when vv is rank 1.
+
+
+***
+<a name="findex-java.lang.Object-java.lang.Object-"></a>
+# findex
+findex( java.lang.Object x, java.lang.Object y ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="findgen-int-"></a>
+# findgen
+findgen( int len0 ) &rarr; QDataSet
+
+returns rank 1 dataset with values [0.,1.,2.,...]
+
+### Parameters:
+len0 - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="findgen-int-int-"></a>
+# findgen
+findgen( int len0, int len1 ) &rarr; QDataSet
+
+returns rank 2 dataset with values increasing [ [0.,1.,2.], [ 3.,4.,5.] ]
+
+### Parameters:
+len0 - 
+<br>len1 - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="findgen-int-int-int-"></a>
+# findgen
+findgen( int len0, int len1, int len2 ) &rarr; QDataSet
+
+returns rank 3 dataset with values increasing
+
+### Parameters:
+len0 - 
+<br>len1 - 
+<br>len2 - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="findgen-int-int-int-int-"></a>
+# findgen
+findgen( int len0, int len1, int len2, int len3 ) &rarr; QDataSet
+
+returns rank 4 dataset with values increasing
+
+### Parameters:
+len0 - 
+<br>len1 - 
+<br>len2 - 
+<br>len3 - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="finite-org.das2.qds.QDataSet-"></a>
+# finite
+finite( QDataSet ds ) &rarr; QDataSet
+
+returns 1 where the data is not NaN, Inf, etc  I needed this when I was working with
+ the RBSP polar scatter script.  Note valid should be used to check for valid data, which
+ also checks for NaN.
+
+### Parameters:
+ds - qdataset of any rank.
+
+### Returns:
+1 where the data is not Nan or Inf, 0 otherwise.
+
+
+***
+<a name="flatten-org.das2.qds.QDataSet-"></a>
+# flatten
+flatten( QDataSet ds ) &rarr; QDataSet
+
+flatten a rank N dataset, though currently rank 4 is not supported.
+ The result for rank 2 is an n,3 dataset of [x,y,z], or if there are no tags, just [z].
+ The last index will be the dependent variable, and the first indeces will
+ be the independent variables sorted by dimension.
+
+### Parameters:
+ds - the rank N dataset (note only Rank 2 is supported for now).
+
+### Returns:
+rank 2 dataset bundle
+
+### See Also:
+<a href='org.das2.qds.DataSetOps#flattenRank2(org.das2.qds.QDataSet)'>org.das2.qds.DataSetOps#flattenRank2(org.das2.qds.QDataSet)</a> <br>
+<a href='#grid(org.das2.qds.QDataSet)'>#grid(org.das2.qds.QDataSet)</a> <br>
+<a href='#flattenWaveform(org.das2.qds.QDataSet)'>#flattenWaveform(org.das2.qds.QDataSet)</a> <br>
+
+***
+<a name="flattenWaveform-org.das2.qds.QDataSet-"></a>
+# flattenWaveform
+flattenWaveform( QDataSet ds ) &rarr; QDataSet
+
+flatten a rank 2 dataset where the y depend variable is just an offset from the xtag. 
+ Note the new DEPEND_0 may have different units from ds.property(DEPEND_0).
+
+### Parameters:
+ds - rank 2 waveform with tags for DEPEND_0 and offsets for DEPEND_1
+
+### Returns:
+rank 1 waveform
+
+### See Also:
+<a href='#flatten(org.das2.qds.QDataSet)'>#flatten(org.das2.qds.QDataSet)</a> <br>
+<a href='DataSetOps#flattenWaveform(org.das2.qds.QDataSet)'>DataSetOps#flattenWaveform(org.das2.qds.QDataSet)</a> <br>
+
+***
+<a name="floor-org.das2.qds.QDataSet-"></a>
+# floor
+floor( QDataSet ds1 ) &rarr; QDataSet
+
+element-wise floor function.
+
+### Parameters:
+ds1 - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="floor-java.lang.Object-"></a>
+# floor
+floor( java.lang.Object ds1 ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="fltarr-int-"></a>
+# fltarr
+fltarr( int len0 ) &rarr; QDataSet
+
+create a dataset filled with zeros, stored in 4-byte floats.
+
+### Parameters:
+len0 - the zeroth dimension length
+
+### Returns:
+rank 1 dataset filled with zeros.
+
+### See Also:
+<a href='#zeros(int)'>#zeros(int)</a> <br>
+<a href='#dblarr(int)'>#dblarr(int)</a> <br>
+
+***
+<a name="fltarr-int-int-"></a>
+# fltarr
+fltarr( int len0, int len1 ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="fltarr-int-int-int-"></a>
+# fltarr
+fltarr( int len0, int len1, int len2 ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="gamma-double-"></a>
+# gamma
+gamma( double n ) &rarr; double
+
+return the gamma function for numbers greater than 0.  This will 
+ soon work for any number where gamma has a result (Apache Math v3 is needed for this).
+
+### Parameters:
+n - 
+
+### Returns:
+double
+
+
+***
+<a name="gamma-java.lang.Object-"></a>
+# gamma
+gamma( java.lang.Object n ) &rarr; QDataSet
+
+return the gamma function for numbers greater than 0.  This will 
+ soon work for any number where gamma has a result (Apache Math v3 is needed for this).
+
+### Parameters:
+n - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="ge-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# ge
+ge( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
+
+element-wise function returns 1 where ds1&gt;=ds2.
+
+### Parameters:
+ds1 - 
+<br>ds2 - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="ge-java.lang.Object-java.lang.Object-"></a>
+# ge
+ge( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="getProperty-org.das2.qds.QDataSet-String-"></a>
+# getProperty
+getProperty( QDataSet ds, java.lang.String name ) &rarr; java.lang.Object
+
+retrieve a property from the dataset.  This was introduced for use
+ in the Data Mash Up tool.
+
+### Parameters:
+ds - the dataset
+<br>name - the property name
+
+### Returns:
+the property or null (None) if the dataset doesn't have the property.
+
+
+***
+<a name="getQubeDimsForArray-java.lang.Object-"></a>
+# getQubeDimsForArray
+getQubeDimsForArray( java.lang.Object arg0 ) &rarr; int[]
+
+return the length of each index of a n-D array.  In Java these are
+ arrays of arrays, and no test is made to verify that the array is really
+ a qube.  This was introduced when it appeared that Python/jpype was
+ producing arrays without the getClass method.
+ 
+ For example, if we have an array of 3 arrays, each having 5 elements, 
+ then [ 3,5 ] is returned.
+
+### Parameters:
+arg0 - an array, or array of arrays, or array of array of arrays, etc.
+
+### Returns:
+the n dimensions of each index of the array.
+
+
+***
+<a name="greaterOf-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# greaterOf
+greaterOf( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
+
+element-wise function returns the greater of ds1 and ds2.
+ If an element of ds1 or ds2 is fill, then the result is fill.
+
+### Parameters:
+ds1 - 
+<br>ds2 - 
+
+### Returns:
+the bigger of the two, in the units of ds1.
+
+
+***
+<a name="greaterOf-java.lang.Object-java.lang.Object-"></a>
+# greaterOf
+greaterOf( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="grid-org.das2.qds.QDataSet-"></a>
+# grid
+grid( QDataSet ds ) &rarr; QDataSet
+
+Opposite of the flatten function, takes rank 2 bundle (x,y,z) and 
+ makes a table from it z(x,y). This presumes that the rank 1 X and
+ Y data contain repeating elements for the rows and columns of the grid.
+
+### Parameters:
+ds - rank 2 bundle of X,Y, and Z data.
+
+### Returns:
+rank 2 table.
+
+### See Also:
+<a href='#flatten(org.das2.qds.QDataSet)'>#flatten(org.das2.qds.QDataSet)</a> <br>
+
+***
+<a name="gridIrregularY-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# gridIrregularY
+gridIrregularY( QDataSet t, QDataSet y, QDataSet z, QDataSet ytags ) &rarr; QDataSet
+
+This finds sweeps of Y and interpolates T->Y->Z to make a regular 
+ spectrogram T,yTags->Z[T,yTags] 
+ This function was once known as "LvT" because it was used to create a spectrogram
+ of Flux(Time,Lshell) by interpolating along sweeps.
+
+### Parameters:
+t - the rank 1 x values (often time)
+<br>y - the rank 1 y values (for example, L)
+<br>z - the rank 1 z values at each y.
+<br>ytags - the rank 1 y tags for the result.
+
+### Returns:
+the rank 2 spectrogram.
+
+
+***
+<a name="gt-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# gt
+gt( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
+
+element-wise function returns 1 where ds1&gt;ds2.
+
+### Parameters:
+ds1 - 
+<br>ds2 - 
+
+### Returns:
+QDataSet
+
+
+***
+<a name="gt-java.lang.Object-java.lang.Object-"></a>
+# gt
+gt( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
+
+
+
+### Parameters:
+
+### Returns:
+QDataSet
+
+
+***
+<a name="guessLabel-org.das2.qds.QDataSet-"></a>
+# guessLabel
+guessLabel( QDataSet ds ) &rarr; java.lang.String
+
+get the label, using the NAME when LABEL is not available.
+
+### Parameters:
+ds - the dataset
+
+### Returns:
+the human-readable label.
+
+
+***
+<a name="guessLabel-org.das2.qds.QDataSet-String-"></a>
+# guessLabel
+guessLabel( QDataSet ds, java.lang.String deft ) &rarr; java.lang.String
+
+get the label, using the NAME when LABEL is not available.
+
+### Parameters:
+ds - the dataset
+<br>deft - the default label to use.
+
+### Returns:
+the human-readable label.
+
+
+***
+<a name="guessName-org.das2.qds.QDataSet-"></a>
+# guessName
+guessName( QDataSet ds ) &rarr; java.lang.String
+
+guess a name for the dataset, looking for NAME and then safeName(LABEL).  The
+ result will be a Java-style identifier suitable for the variable.
+
+### Parameters:
+ds - the dataset
+
+### Returns:
+the name or null if there is no NAME or LABEL
+
+
+***
+<a name="guessName-org.das2.qds.QDataSet-String-"></a>
+# guessName
+guessName( QDataSet ds, java.lang.String deft ) &rarr; java.lang.String
+
+guess a name for the dataset, looking for NAME and then safeName(LABEL).  The
+ result will be a Java-style identifier suitable for the variable.
+
+### Parameters:
+ds - the dataset
+<br>deft - the default name to use.
+
+### Returns:
+the name, or deft if there is no NAME or LABEL.
+
+
+***
+<a name="hanning-org.das2.qds.QDataSet-int-"></a>
+# hanning
+hanning( QDataSet ds, int len ) &rarr; QDataSet
+
+Apply Hanning (Hann) windows to the data to prepare for FFT.  The 
+ data is reformed into a rank 2 dataset [N,len].  Hanning windows taper 
+ the ends of the interval to remove noise caused by the discontinuity.
+ This is deprecated, and windowFunction should be used.
+
+### Parameters:
+ds, - rank 1, 2, or 3 data
+<br>len - 
+
+### Returns:
+data[N,len] with the hanning window applied.
+
+### See Also:
+<a href='#windowFunction(org.das2.qds.ops.Ops.FFTFilterType, int)'>#windowFunction(org.das2.qds.ops.Ops.FFTFilterType, int)</a> <br>
+
+***
+<a name="hashcodes-org.das2.qds.QDataSet-"></a>
+# hashcodes
+hashcodes( QDataSet ds ) &rarr; QDataSet
+
+return a rank 1 hashcodes of each record the dataset, with one hashcodes value for each record.  The 
+ value of hashcodes should repeat if the record repeats.  
+ 
+ NOTE: This is under-implemented and should not be used
+ without understanding the code.
+
+### Parameters:
+ds - dataset with rank greater than 0.
+
+### Returns:
+rank 1 dataset.
+
+
+***
+<a name="hilbert-org.das2.qds.QDataSet-"></a>
+# hilbert
+hilbert( QDataSet ds ) &rarr; QDataSet
+
+Perform the Hilbert function on the rank 1 dataset, similar to
+ the hilbert function in IDL and Matlab.
+
+### Parameters:
+ds - rank 1 dataset of length n.
+
+### Returns:
+ds[n,2], complex array
+
+### See Also:
+<a href='#hilbert(org.das2.qds.QDataSet)'>#hilbert(org.das2.qds.QDataSet)</a> <br>
+
+***
+<a name="hilbertSciPy-org.das2.qds.QDataSet-"></a>
+# hilbertSciPy
+hilbertSciPy( QDataSet ds ) &rarr; QDataSet
+
+Perform the Hilbert function on the rank 1 dataset, similar to
+ the scipy.signal.hilbert function in SciPy.  The result is
+ form differently than hilbert.
+
+### Parameters:
+ds - rank 1 dataset of length n.
+
+### Returns:
+ds[n,2], complex array
+
+### See Also:
+<a href='#hilbert(org.das2.qds.QDataSet)'>#hilbert(org.das2.qds.QDataSet)</a> <br>
+
+***
+<a name="histogram-org.das2.qds.QDataSet-double-double-double-"></a>
+# histogram
+histogram( QDataSet ds, double min, double max, double binSize ) &rarr; QDataSet
+
+returns a rank 1 dataset that is a histogram of the data.  Note there
+ will also be in the properties:
+   count, the total number of valid values.
+   nonZeroMin, the smallest non-zero, positive number
+
+### Parameters:
+ds - rank N dataset
+<br>min - the min of the first bin.  If min=-1 and max=-1, then automatically set the min and max.
+<br>max - the max of the last bin.
+<br>binSize - the size of each bin.
+
+### Returns:
+a rank 1 dataset with each bin's count.  DEPEND_0 indicates the bin locations.
+
+
+***
+<a name="histogram-org.das2.qds.QDataSet-Datum-Datum-Datum-"></a>
+# histogram
+histogram( QDataSet ds, Datum min, Datum max, Datum binsize ) &rarr; QDataSet
+
+returns a rank 1 dataset that is a histogram of the data.  Note there
+ will also be in the properties:
+   count, the total number of valid values.
+   nonZeroMin, the smallest non-zero, positive number
+
+### Parameters:
+ds - rank N dataset
+<br>min - the center of the first bin.  If min=-1 and max=-1, then automatically set the min and max.
+<br>max - the center of the last bin.
+<br>binsize - the size of each bin.
+
+### Returns:
+a rank 1 dataset with each bin's count.  DEPEND_0 indicates the bin locations.
+
+
+***
+<a name="histogram-org.das2.qds.QDataSet-String-String-String-"></a>
+# histogram
+histogram( QDataSet ds, java.lang.String min, java.lang.String max, java.lang.String binsize ) &rarr; QDataSet
+
+returns rank 1 dataset that is a histogram of the data.  This will use
+ the units of ds to interpret min, max, and binsize.
+
+### Parameters:
+ds - rank N dataset
+<br>min - the center of the first bin.  If min=-1 and max=-1, then automatically set the min and max.
+<br>max - the center of the last bin.
+<br>binsize - the size of each bin.
+
+### Returns:
+QDataSet
+
+
+***
+<a name="histogram-org.das2.qds.QDataSet-int-"></a>
+# histogram
+histogram( QDataSet ds, int binCount ) &rarr; QDataSet
+
+returns a histogram of the dataset, based on the extent and scaletype of the data.
+
+### Parameters:
+ds - 
+<br>binCount - number of bins
+
+### Returns:
+QDataSet
+
+
+***
+<a name="histogram2d-org.das2.qds.QDataSet-org.das2.qds.QDataSet-int[]-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+# histogram2d
+histogram2d( QDataSet x, QDataSet y, int[] bins, QDataSet xrange, QDataSet yrange ) &rarr; QDataSet
+
+make a 2-D histogram of the data in x and y.  For example
+<blockquote><pre>
+x= randn(10000)+1
+y= randn(10000)+4
+zz= histogram2d( x,y, [30,30], dataset([0,8]), dataset([-2,6]) )
+plot( zz )
+</pre></blockquote>
+ The result will be a rank 2 dataset with DEPEND_0 and DEPEND_1 indicating
+ the bin locations.  If the xrange or yrange is dimensionless, then 
+ use the units of x or y.
+
+### Parameters:
+x - the x values
+<br>y - the y values
+<br>bins - number of bins in x and y
+<br>xrange - a rank 1 2-element bounds dataset, so that Units can be specified.
+<br>yrange - a rank 1 2-element bounds dataset, so that Units can be specified.
+
+### Returns:
+a rank 2 dataset
+
+### See Also:
+<a href='#histogram(org.das2.qds.QDataSet, double, double, double)'>#histogram(org.das2.qds.QDataSet, double, double, double)</a> <br>
+<a href='org.das2.qds.util.Reduction#histogram2D(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>org.das2.qds.util.Reduction#histogram2D(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+
+***
+<a name="ifft-org.das2.qds.QDataSet-"></a>
+# ifft
+ifft( QDataSet ds ) &rarr; QDataSet
+
+Performs an inverse FFT on the provided rank 2 dataset of complex numbers.  
+ A rank 2 dataset of complex numbers is returned.
+
+### Parameters:
+ds - a rank 2 dataset.
+
+### Returns:
+a rank 2 dataset of complex numbers.
+
+### See Also:
+<a href='Ops#fft(org.das2.qds.QDataSet)'>Ops#fft(org.das2.qds.QDataSet)</a> <br>
+
+***
+<a name="ifft-org.das2.qds.QDataSet-org.das2.qds.QDataSet-int-ProgressMonitor-"></a>
+# ifft
+ifft( QDataSet ds, QDataSet window, int stepFraction, ProgressMonitor mon ) &rarr; QDataSet
+
+create the inverse fft of the real and imaginary spec
+
+### Parameters:
+ds - rank 3 dataset of N,FFTLength,2
+<br>window - 
+<br>stepFraction - 
+<br>mon - 
+
+### Returns:
+QDataSet
+
