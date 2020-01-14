@@ -1,4 +1,4 @@
-<a name="abs-org.das2.qds.QDataSet-></a>
+<a name="abs-org.das2.qds.QDataSet-"></a>
 # abs
 abs( QDataSet ds1 ) &rarr; QDataSet
 
@@ -17,7 +17,7 @@ dataset with the same geometry
 ### See Also:
 <a href='Ops#magnitude(org.das2.qds.QDataSet)'>Ops#magnitude(org.das2.qds.QDataSet)</a> magnitude(ds), which preserves the sign.<br>
 
-<a name="abs-java.lang.Object-></a>
+<a name="abs-java.lang.Object-"></a>
 # abs
 abs( java.lang.Object ds1 ) &rarr; QDataSet
 
