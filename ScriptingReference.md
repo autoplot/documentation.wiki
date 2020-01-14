@@ -16,7 +16,7 @@ ds1 - the dataset
 dataset with the same geometry
 
 ### See Also:
-<a href='Ops#magnitude(org.das2.qds.QDataSet)'>Ops#magnitude(org.das2.qds.QDataSet)</a> magnitude(ds), which preserves the sign.<br>
+<a href='Ops#magnitude(org.das2.qds.QDataSet)'>Ops#magnitude(QDataSet)</a> magnitude(ds), which preserves the sign.<br>
 
 <a href="https://github.com/autoplot/dev/search?q=abs&unscoped_q=abs">search for examples</a>
 <a name="abs(java.lang.Object)"></a>
@@ -37,7 +37,7 @@ accumDs - the initial value of the running sum.  Last value of Rank 0 or Rank 1 
 the running of each element in the array.
 
 ### See Also:
-<a href='#diff(org.das2.qds.QDataSet)'>diff(org.das2.qds.QDataSet)</a> <br>
+<a href='#diff(org.das2.qds.QDataSet)'>diff(QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=accum&unscoped_q=accum">search for examples</a>
 <a name="accum(java.lang.Object,java.lang.Object)"></a>
@@ -57,7 +57,7 @@ ds - each element is added to the running sum
 the running of each element in the array.
 
 ### See Also:
-<a href='#diff(org.das2.qds.QDataSet)'>diff(org.das2.qds.QDataSet)</a> <br>
+<a href='#diff(org.das2.qds.QDataSet)'>diff(QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=accum&unscoped_q=accum">search for examples</a>
 <a name="accum(java.lang.Object)"></a>
@@ -99,7 +99,7 @@ ds1 - a rank N dataset
 the element-wise sum of the two datasets.
 
 ### See Also:
-<a href='#addGen(org.das2.qds.QDataSet, org.das2.qds.QDataSet, java.util.Map)'>addGen(org.das2.qds.QDataSet, org.das2.qds.QDataSet, java.util.Map)</a> addGen, which shows how units are resolved.<br>
+<a href='#addGen(org.das2.qds.QDataSet, org.das2.qds.QDataSet, java.util.Map)'>addGen(QDataSet, QDataSet, java.util.Map)</a> addGen, which shows how units are resolved.<br>
 
 <a href="https://github.com/autoplot/dev/search?q=add&unscoped_q=add">search for examples</a>
 <a name="add(java.lang.Object,java.lang.Object)"></a>
@@ -118,7 +118,7 @@ ds1 -
 QDataSet
 
 ### See Also:
-<a href='#bitwiseAnd(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>bitwiseAnd(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+<a href='#bitwiseAnd(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>bitwiseAnd(QDataSet, QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=and&unscoped_q=and">search for examples</a>
 <a name="and(java.lang.Object,java.lang.Object)"></a>
@@ -202,8 +202,8 @@ vv - values to return, a rank 1, N-element dataset.
 data a dataset with the geometry of ds and the units of values.
 
 ### See Also:
-<a href='#subset(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>subset(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> subset, which does the same thing.<br>
-<a href='#applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)'>applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)</a> <br>
+<a href='#subset(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>subset(QDataSet, QDataSet)</a> subset, which does the same thing.<br>
+<a href='#applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)'>applyIndex(QDataSet, int, QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=applyIndex&unscoped_q=applyIndex">search for examples</a>
 ***
@@ -221,8 +221,8 @@ ds - values to return, a rank 1, N-element dataset.
 data a dataset with the geometry of ds and the units of values.
 
 ### See Also:
-<a href='#subset(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>subset(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> subset, which does the same thing.<br>
-<a href='#applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)'>applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)</a> <br>
+<a href='#subset(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>subset(QDataSet, QDataSet)</a> subset, which does the same thing.<br>
+<a href='#applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)'>applyIndex(QDataSet, int, QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=applyIndex&unscoped_q=applyIndex">search for examples</a>
 <a name="applyIndex(java.lang.Object,org.das2.qds.QDataSet)"></a>
@@ -347,7 +347,7 @@ ds - rank 2 bins dataset
 rank 1 dataset containing non-zero where the condition is true.
 
 ### See Also:
-<a href='#within(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>within(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+<a href='#within(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>within(QDataSet, QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=binsWithin&unscoped_q=binsWithin">search for examples</a>
 ***
@@ -365,7 +365,7 @@ ds - rank 2 bins dataset
 rank 1 dataset containing non-zero where the condition is true.
 
 ### See Also:
-<a href='#binsWithin(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>binsWithin(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+<a href='#binsWithin(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>binsWithin(QDataSet, QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=binsWithout&unscoped_q=binsWithout">search for examples</a>
 ***
@@ -498,7 +498,7 @@ ds1 - null, rank N dataset with n records or rank N+1 bundle dataset
 rank N+1 bundle dataset, presently with mutable properties.
 
 ### See Also:
-<a href='#join(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>join(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+<a href='#join(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>join(QDataSet, QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=bundle&unscoped_q=bundle">search for examples</a>
 ***
@@ -520,7 +520,7 @@ ds1 - rank 1 (for now) dataset with n records or rank 2 bundle dataset
 rank 2 [n,3] bundle dataset
 
 ### See Also:
-<a href='#join(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>join(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+<a href='#join(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>join(QDataSet, QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=bundle&unscoped_q=bundle">search for examples</a>
 ***
@@ -542,7 +542,7 @@ ds1 - rank 1 (for now) dataset with n records or rank 2 bundle dataset
 rank 2 [n,4] bundle dataset
 
 ### See Also:
-<a href='#join(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>join(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+<a href='#join(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>join(QDataSet, QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=bundle&unscoped_q=bundle">search for examples</a>
 ***
@@ -814,7 +814,7 @@ ds - rank 4 dataset
 rank 3 dataset
 
 ### See Also:
-<a href='org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)'>org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)</a> <br>
+<a href='org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)'>org.das2.qds.OperationsProcessor#sprocess(java.lang.String, QDataSet, org.das2.util.monitor.ProgressMonitor)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=collapse0R4&unscoped_q=collapse0R4">search for examples</a>
 ***
@@ -848,7 +848,7 @@ ds - rank 4 dataset
 rank 3 dataset
 
 ### See Also:
-<a href='org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)'>org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)</a> <br>
+<a href='org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)'>org.das2.qds.OperationsProcessor#sprocess(java.lang.String, QDataSet, org.das2.util.monitor.ProgressMonitor)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=collapse1R4&unscoped_q=collapse1R4">search for examples</a>
 ***
@@ -882,7 +882,7 @@ ds - rank 4 dataset
 rank 3 dataset
 
 ### See Also:
-<a href='org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)'>org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)</a> <br>
+<a href='org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)'>org.das2.qds.OperationsProcessor#sprocess(java.lang.String, QDataSet, org.das2.util.monitor.ProgressMonitor)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=collapse2R4&unscoped_q=collapse2R4">search for examples</a>
 ***
@@ -916,7 +916,7 @@ ds - rank 4 dataset
 rank 3 dataset
 
 ### See Also:
-<a href='org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)'>org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)</a> <br>
+<a href='org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)'>org.das2.qds.OperationsProcessor#sprocess(java.lang.String, QDataSet, org.das2.util.monitor.ProgressMonitor)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=collapse3R4&unscoped_q=collapse3R4">search for examples</a>
 ***
@@ -952,7 +952,7 @@ ds - ds[2] or ds[n,2]
 ds[2] or ds[n,2]
 
 ### See Also:
-<a href='#complexMultiply(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>complexMultiply(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+<a href='#complexMultiply(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>complexMultiply(QDataSet, QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=complexConj&unscoped_q=complexConj">search for examples</a>
 ***
@@ -989,7 +989,7 @@ ds1 - ds[2] or ds[n,2] or ds[n,m,2]
 ds[2] or ds[n,2] or ds[n,m,2]
 
 ### See Also:
-<a href='#complexConj(org.das2.qds.QDataSet)'>complexConj(org.das2.qds.QDataSet)</a> <br>
+<a href='#complexConj(org.das2.qds.QDataSet)'>complexConj(QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=complexMultiply&unscoped_q=complexMultiply">search for examples</a>
 ***
@@ -1011,8 +1011,8 @@ ds1 - null or a dataset of length m.
 a dataset length m+n.
 
 ### See Also:
-<a href='#merge(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>merge(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> merge(ds1,ds2), which will interleave to preserve monotonic.<br>
-<a href='#append(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>append(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+<a href='#merge(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>merge(QDataSet, QDataSet)</a> merge(ds1,ds2), which will interleave to preserve monotonic.<br>
+<a href='#append(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>append(QDataSet, QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=concatenate&unscoped_q=concatenate">search for examples</a>
 <a name="concatenate(java.lang.Object,java.lang.Object)"></a>
@@ -1155,7 +1155,7 @@ ds - the data from which the properties are extracted.
 a map of the properties.
 
 ### See Also:
-<a href='DataSetUtil#getProperties(org.das2.qds.QDataSet)'>DataSetUtil#getProperties(org.das2.qds.QDataSet)</a> <br>
+<a href='DataSetUtil#getProperties(org.das2.qds.QDataSet)'>DataSetUtil#getProperties(QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=copyProperties&unscoped_q=copyProperties">search for examples</a>
 ***
@@ -1383,7 +1383,7 @@ itE - a bunch of values.
 the set of values found in both.
 
 ### See Also:
-<a href='#eventsConjunction(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>eventsConjunction(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+<a href='#eventsConjunction(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>eventsConjunction(QDataSet, QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=dataIntersection&unscoped_q=dataIntersection">search for examples</a>
 ***
@@ -1577,7 +1577,7 @@ ds - a qube dataset.
 a decimated qube dataset.
 
 ### See Also:
-<a href='#decimate(org.das2.qds.QDataSet, int)'>decimate(org.das2.qds.QDataSet, int)</a> <br>
+<a href='#decimate(org.das2.qds.QDataSet, int)'>decimate(QDataSet, int)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=decimate&unscoped_q=decimate">search for examples</a>
 ***
@@ -1667,7 +1667,7 @@ ds - a rank 1 dataset with N elements.
 a rank 1 dataset with N-1 elements.
 
 ### See Also:
-<a href='#accum(org.das2.qds.QDataSet)'>accum(org.das2.qds.QDataSet)</a> <br>
+<a href='#accum(org.das2.qds.QDataSet)'>accum(QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=diff&unscoped_q=diff">search for examples</a>
 <a name="diff(java.lang.Object)"></a>
@@ -1984,7 +1984,7 @@ rank 2 canonical events list
 
 ### See Also:
 <a href='Schemes#eventsList()'>Schemes#eventsList()</a> <br>
-<a href='#dataIntersection(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>dataIntersection(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+<a href='#dataIntersection(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>dataIntersection(QDataSet, QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=eventsConjunction&unscoped_q=eventsConjunction">search for examples</a>
 ***
@@ -2049,7 +2049,7 @@ ds -
 QDataSet
 
 ### See Also:
-<a href='#expandWaveform(org.das2.qds.QDataSet)'>expandWaveform(org.das2.qds.QDataSet)</a> <br>
+<a href='#expandWaveform(org.das2.qds.QDataSet)'>expandWaveform(QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=expandToFillGaps&unscoped_q=expandToFillGaps">search for examples</a>
 ***
@@ -2068,7 +2068,7 @@ QDataSet
 
 ### See Also:
 <a href='Schemes#rank2Waveform()'>Schemes#rank2Waveform()</a> <br>
-<a href='#expandToFillGaps(org.das2.qds.QDataSet)'>expandToFillGaps(org.das2.qds.QDataSet)</a> <br>
+<a href='#expandToFillGaps(org.das2.qds.QDataSet)'>expandToFillGaps(QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=expandWaveform&unscoped_q=expandWaveform">search for examples</a>
 ***
@@ -2109,7 +2109,7 @@ ds -
 two element, rank 1 "bins" dataset.
 
 ### See Also:
-<a href='DataSetUtil#rangeOfMonotonic(org.das2.qds.QDataSet)'>DataSetUtil#rangeOfMonotonic(org.das2.qds.QDataSet)</a> <br>
+<a href='DataSetUtil#rangeOfMonotonic(org.das2.qds.QDataSet)'>DataSetUtil#rangeOfMonotonic(QDataSet)</a> <br>
 <a href='AutoRangeUtil#simpleRange in Autoplot.'>AutoRangeUtil#simpleRange in Autoplot.</a> in Autoplot.<br>
 
 <a href="https://github.com/autoplot/dev/search?q=extent&unscoped_q=extent">search for examples</a>
@@ -2186,7 +2186,7 @@ ds - the dataset to measure the extent rank 1 or rank 2 bins
 two element, rank 1 "bins" dataset.
 
 ### See Also:
-<a href='#extent(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>extent(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+<a href='#extent(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>extent(QDataSet, QDataSet, QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=extentSimple&unscoped_q=extentSimple">search for examples</a>
 ***
@@ -2217,7 +2217,7 @@ ds - the dataset
 rank 1, two-element range, or when all data is fill result[0] will be Double.POSITIVE_INFINITY.
 
 ### See Also:
-<a href='#extentSimple(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>extentSimple(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+<a href='#extentSimple(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>extentSimple(QDataSet, QDataSet, QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=extentSimple&unscoped_q=extentSimple">search for examples</a>
 ***
@@ -2238,7 +2238,7 @@ a rank 2 dataset of complex numbers.
 
 ### See Also:
 <a href='Schemes#rank2ComplexNumbers()'>Schemes#rank2ComplexNumbers()</a> <br>
-<a href='Ops#ifft(org.das2.qds.QDataSet)'>Ops#ifft(org.das2.qds.QDataSet)</a> <br>
+<a href='Ops#ifft(org.das2.qds.QDataSet)'>Ops#ifft(QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=fft&unscoped_q=fft">search for examples</a>
 ***
@@ -2320,7 +2320,7 @@ ds - rank 1,2 or 3 waveform dataset.
 rank 2 fft spectrum
 
 ### See Also:
-<a href='#fftPower(org.das2.qds.QDataSet, org.das2.qds.QDataSet, int, org.das2.util.monitor.ProgressMonitor)'>fftPower(org.das2.qds.QDataSet, org.das2.qds.QDataSet, int, org.das2.util.monitor.ProgressMonitor)</a> <br>
+<a href='#fftPower(org.das2.qds.QDataSet, org.das2.qds.QDataSet, int, org.das2.util.monitor.ProgressMonitor)'>fftPower(QDataSet, QDataSet, int, org.das2.util.monitor.ProgressMonitor)</a> <br>
 <a href='#windowFunction(org.das2.qds.ops.Ops.FFTFilterType, int)'>windowFunction(org.das2.qds.ops.Ops.FFTFilterType, int)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=fftPower&unscoped_q=fftPower">search for examples</a>
@@ -2342,7 +2342,7 @@ ds - rank 2 dataset ds(N,M) with M&gt;len
 rank 2 fft spectrum
 
 ### See Also:
-<a href='#fftPower(org.das2.qds.QDataSet, org.das2.qds.QDataSet, int, org.das2.util.monitor.ProgressMonitor)'>fftPower(org.das2.qds.QDataSet, org.das2.qds.QDataSet, int, org.das2.util.monitor.ProgressMonitor)</a> <br>
+<a href='#fftPower(org.das2.qds.QDataSet, org.das2.qds.QDataSet, int, org.das2.util.monitor.ProgressMonitor)'>fftPower(QDataSet, QDataSet, int, org.das2.util.monitor.ProgressMonitor)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=fftPower&unscoped_q=fftPower">search for examples</a>
 ***
@@ -2553,9 +2553,9 @@ ds - the rank N dataset (note only Rank 2 is supported for now).
 rank 2 dataset bundle
 
 ### See Also:
-<a href='org.das2.qds.DataSetOps#flattenRank2(org.das2.qds.QDataSet)'>org.das2.qds.DataSetOps#flattenRank2(org.das2.qds.QDataSet)</a> <br>
-<a href='#grid(org.das2.qds.QDataSet)'>grid(org.das2.qds.QDataSet)</a> <br>
-<a href='#flattenWaveform(org.das2.qds.QDataSet)'>flattenWaveform(org.das2.qds.QDataSet)</a> <br>
+<a href='org.das2.qds.DataSetOps#flattenRank2(org.das2.qds.QDataSet)'>org.das2.qds.DataSetOps#flattenRank2(QDataSet)</a> <br>
+<a href='#grid(org.das2.qds.QDataSet)'>grid(QDataSet)</a> <br>
+<a href='#flattenWaveform(org.das2.qds.QDataSet)'>flattenWaveform(QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=flatten&unscoped_q=flatten">search for examples</a>
 ***
@@ -2573,8 +2573,8 @@ ds - rank 2 waveform with tags for DEPEND_0 and offsets for DEPEND_1
 rank 1 waveform
 
 ### See Also:
-<a href='#flatten(org.das2.qds.QDataSet)'>flatten(org.das2.qds.QDataSet)</a> <br>
-<a href='DataSetOps#flattenWaveform(org.das2.qds.QDataSet)'>DataSetOps#flattenWaveform(org.das2.qds.QDataSet)</a> <br>
+<a href='#flatten(org.das2.qds.QDataSet)'>flatten(QDataSet)</a> <br>
+<a href='DataSetOps#flattenWaveform(org.das2.qds.QDataSet)'>DataSetOps#flattenWaveform(QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=flattenWaveform&unscoped_q=flattenWaveform">search for examples</a>
 ***
@@ -2760,7 +2760,7 @@ ds - rank 2 bundle of X,Y, and Z data.
 rank 2 table.
 
 ### See Also:
-<a href='#flatten(org.das2.qds.QDataSet)'>flatten(org.das2.qds.QDataSet)</a> <br>
+<a href='#flatten(org.das2.qds.QDataSet)'>flatten(QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=grid&unscoped_q=grid">search for examples</a>
 ***
@@ -2920,7 +2920,7 @@ ds - rank 1 dataset of length n.
 ds[n,2], complex array
 
 ### See Also:
-<a href='#hilbert(org.das2.qds.QDataSet)'>hilbert(org.das2.qds.QDataSet)</a> <br>
+<a href='#hilbert(org.das2.qds.QDataSet)'>hilbert(QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=hilbert&unscoped_q=hilbert">search for examples</a>
 ***
@@ -2939,7 +2939,7 @@ ds - rank 1 dataset of length n.
 ds[n,2], complex array
 
 ### See Also:
-<a href='#hilbert(org.das2.qds.QDataSet)'>hilbert(org.das2.qds.QDataSet)</a> <br>
+<a href='#hilbert(org.das2.qds.QDataSet)'>hilbert(QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=hilbertSciPy&unscoped_q=hilbertSciPy">search for examples</a>
 ***
@@ -3046,8 +3046,8 @@ x - the x values
 a rank 2 dataset
 
 ### See Also:
-<a href='#histogram(org.das2.qds.QDataSet, double, double, double)'>histogram(org.das2.qds.QDataSet, double, double, double)</a> <br>
-<a href='org.das2.qds.util.Reduction#histogram2D(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>org.das2.qds.util.Reduction#histogram2D(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
+<a href='#histogram(org.das2.qds.QDataSet, double, double, double)'>histogram(QDataSet, double, double, double)</a> <br>
+<a href='org.das2.qds.util.Reduction#histogram2D(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>org.das2.qds.util.Reduction#histogram2D(QDataSet, QDataSet, QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=histogram2d&unscoped_q=histogram2d">search for examples</a>
 ***
@@ -3065,7 +3065,7 @@ ds - a rank 2 dataset.
 a rank 2 dataset of complex numbers.
 
 ### See Also:
-<a href='Ops#fft(org.das2.qds.QDataSet)'>Ops#fft(org.das2.qds.QDataSet)</a> <br>
+<a href='Ops#fft(org.das2.qds.QDataSet)'>Ops#fft(QDataSet)</a> <br>
 
 <a href="https://github.com/autoplot/dev/search?q=ifft&unscoped_q=ifft">search for examples</a>
 ***
