@@ -1,5 +1,5 @@
 ***
-<a name="abs-org.das2.qds.QDataSet-"></a>
+<a name="abs(org.das2.qds.QDataSet)"></a>
 # abs
 abs( QDataSet ds1 ) &rarr; QDataSet
 
@@ -19,7 +19,7 @@ dataset with the same geometry
 <a href='Ops#magnitude(org.das2.qds.QDataSet)'>Ops#magnitude(org.das2.qds.QDataSet)</a> magnitude(ds), which preserves the sign.<br>
 
 ***
-<a name="abs-java.lang.Object-"></a>
+<a name="abs(java.lang.Object)"></a>
 # abs
 abs( java.lang.Object ds1 ) &rarr; QDataSet
 
@@ -33,7 +33,7 @@ the abs in a QDataSet
 
 
 ***
-<a name="accum-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="accum(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # accum
 accum( QDataSet accumDs, QDataSet ds ) &rarr; QDataSet
 
@@ -52,7 +52,7 @@ the running of each element in the array.
 <a href='#diff(org.das2.qds.QDataSet)'>#diff(org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="accum-java.lang.Object-java.lang.Object-"></a>
+<a name="accum(java.lang.Object,java.lang.Object)"></a>
 # accum
 accum( java.lang.Object accumDs, java.lang.Object ds ) &rarr; QDataSet
 
@@ -65,7 +65,7 @@ QDataSet
 
 
 ***
-<a name="accum-org.das2.qds.QDataSet-"></a>
+<a name="accum(org.das2.qds.QDataSet)"></a>
 # accum
 accum( QDataSet ds ) &rarr; QDataSet
 
@@ -83,7 +83,7 @@ the running of each element in the array.
 <a href='#diff(org.das2.qds.QDataSet)'>#diff(org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="accum-java.lang.Object-"></a>
+<a name="accum(java.lang.Object)"></a>
 # accum
 accum( java.lang.Object ds ) &rarr; QDataSet
 
@@ -96,7 +96,7 @@ QDataSet
 
 
 ***
-<a name="acos-org.das2.qds.QDataSet-"></a>
+<a name="acos(org.das2.qds.QDataSet)"></a>
 # acos
 acos( QDataSet ds ) &rarr; QDataSet
 
@@ -110,7 +110,7 @@ QDataSet
 
 
 ***
-<a name="acos-java.lang.Object-"></a>
+<a name="acos(java.lang.Object)"></a>
 # acos
 acos( java.lang.Object ds ) &rarr; QDataSet
 
@@ -123,7 +123,7 @@ QDataSet
 
 
 ***
-<a name="add-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="add(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # add
 add( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -147,7 +147,7 @@ the element-wise sum of the two datasets.
 <a href='#addGen(org.das2.qds.QDataSet, org.das2.qds.QDataSet, java.util.Map)'>#addGen(org.das2.qds.QDataSet, org.das2.qds.QDataSet, java.util.Map)</a> addGen, which shows how units are resolved.<br>
 
 ***
-<a name="add-java.lang.Object-java.lang.Object-"></a>
+<a name="add(java.lang.Object,java.lang.Object)"></a>
 # add
 add( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
@@ -164,7 +164,7 @@ the element-wise sum of the two datasets.
 <a href='#dataset(java.lang.Object)'>#dataset(java.lang.Object)</a> <br>
 
 ***
-<a name="and-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="and(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # and
 and( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -181,7 +181,7 @@ QDataSet
 <a href='#bitwiseAnd(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#bitwiseAnd(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="and-java.lang.Object-java.lang.Object-"></a>
+<a name="and(java.lang.Object,java.lang.Object)"></a>
 # and
 and( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
@@ -194,7 +194,7 @@ QDataSet
 
 
 ***
-<a name="append-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="append(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # append
 append( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -217,7 +217,7 @@ QDataSet
 
 
 ***
-<a name="appendEvents-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="appendEvents(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # appendEvents
 appendEvents( QDataSet ev1, QDataSet ev2 ) &rarr; QDataSet
 
@@ -233,7 +233,7 @@ QDataSet
 
 
 ***
-<a name="applyBinaryOp-org.das2.qds.QDataSet-org.das2.qds.QDataSet-Ops.BinaryOp-"></a>
+<a name="applyBinaryOp(org.das2.qds.QDataSet,org.das2.qds.QDataSet,Ops.BinaryOp)"></a>
 # applyBinaryOp
 applyBinaryOp( QDataSet ds1, QDataSet ds2, org.das2.qds.ops.Ops.BinaryOp op ) &rarr; MutablePropertyDataSet
 
@@ -254,7 +254,7 @@ the result with the same geometry as the pair.
 
 
 ***
-<a name="applyBinaryOp-java.lang.Object-java.lang.Object-Ops.BinaryOp-"></a>
+<a name="applyBinaryOp(java.lang.Object,java.lang.Object,Ops.BinaryOp)"></a>
 # applyBinaryOp
 applyBinaryOp( java.lang.Object ds1, java.lang.Object ds2, org.das2.qds.ops.Ops.BinaryOp op ) &rarr; MutablePropertyDataSet
 
@@ -272,7 +272,7 @@ the result with the same geometry as the pair.
 <a href='#dataset(java.lang.Object)'>#dataset(java.lang.Object)</a> <br>
 
 ***
-<a name="applyIndex-org.das2.qds.QDataSet-org.das2.qds.QDataSet-Number-"></a>
+<a name="applyIndex(org.das2.qds.QDataSet,org.das2.qds.QDataSet,Number)"></a>
 # applyIndex
 applyIndex( QDataSet vv, QDataSet ds, java.lang.Number fillValue ) &rarr; WritableDataSet
 
@@ -291,7 +291,7 @@ data a dataset with the geometry of ds and the units of values.
 <a href='#applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)'>#applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="applyIndex-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="applyIndex(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # applyIndex
 applyIndex( QDataSet ds, QDataSet r ) &rarr; WritableDataSet
 
@@ -309,7 +309,7 @@ data a dataset with the geometry of ds and the units of values.
 <a href='#applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)'>#applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="applyIndex-java.lang.Object-org.das2.qds.QDataSet-"></a>
+<a name="applyIndex(java.lang.Object,org.das2.qds.QDataSet)"></a>
 # applyIndex
 applyIndex( java.lang.Object dso, QDataSet r ) &rarr; WritableDataSet
 
@@ -326,7 +326,7 @@ data a dataset with the geometry of ds and the units of values.
 <a href='#applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)'>#applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="applyIndex-org.das2.qds.QDataSet-int-org.das2.qds.QDataSet-"></a>
+<a name="applyIndex(org.das2.qds.QDataSet,int,org.das2.qds.QDataSet)"></a>
 # applyIndex
 applyIndex( QDataSet ds, int dimension, QDataSet indices ) &rarr; MutablePropertyDataSet
 
@@ -344,7 +344,7 @@ MutablePropertyDataSet
 <a href='SubsetDataSet'>SubsetDataSet</a> <br>
 
 ***
-<a name="applyUnaryOp-org.das2.qds.QDataSet-Ops.UnaryOp-"></a>
+<a name="applyUnaryOp(org.das2.qds.QDataSet,Ops.UnaryOp)"></a>
 # applyUnaryOp
 applyUnaryOp( QDataSet ds1, org.das2.qds.ops.Ops.UnaryOp op ) &rarr; MutablePropertyDataSet
 
@@ -360,7 +360,7 @@ the result the the same geometry.
 
 
 ***
-<a name="applyUnaryOp-java.lang.Object-Ops.UnaryOp-"></a>
+<a name="applyUnaryOp(java.lang.Object,Ops.UnaryOp)"></a>
 # applyUnaryOp
 applyUnaryOp( java.lang.Object ds1, org.das2.qds.ops.Ops.UnaryOp op ) &rarr; MutablePropertyDataSet
 
@@ -376,7 +376,7 @@ the result the the same geometry.
 
 
 ***
-<a name="asin-org.das2.qds.QDataSet-"></a>
+<a name="asin(org.das2.qds.QDataSet)"></a>
 # asin
 asin( QDataSet ds ) &rarr; QDataSet
 
@@ -390,7 +390,7 @@ QDataSet
 
 
 ***
-<a name="asin-java.lang.Object-"></a>
+<a name="asin(java.lang.Object)"></a>
 # asin
 asin( java.lang.Object ds ) &rarr; QDataSet
 
@@ -403,7 +403,7 @@ QDataSet
 
 
 ***
-<a name="atan-org.das2.qds.QDataSet-"></a>
+<a name="atan(org.das2.qds.QDataSet)"></a>
 # atan
 atan( QDataSet ds ) &rarr; QDataSet
 
@@ -417,7 +417,7 @@ QDataSet
 
 
 ***
-<a name="atan-java.lang.Object-"></a>
+<a name="atan(java.lang.Object)"></a>
 # atan
 atan( java.lang.Object ds ) &rarr; QDataSet
 
@@ -430,7 +430,7 @@ QDataSet
 
 
 ***
-<a name="atan2-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="atan2(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # atan2
 atan2( QDataSet y, QDataSet x ) &rarr; QDataSet
 
@@ -447,7 +447,7 @@ angles between -PI and PI
 
 
 ***
-<a name="atan2-java.lang.Object-java.lang.Object-"></a>
+<a name="atan2(java.lang.Object,java.lang.Object)"></a>
 # atan2
 atan2( java.lang.Object dsy, java.lang.Object dsx ) &rarr; QDataSet
 
@@ -460,7 +460,7 @@ QDataSet
 
 
 ***
-<a name="autoHistogram-org.das2.qds.QDataSet-"></a>
+<a name="autoHistogram(org.das2.qds.QDataSet)"></a>
 # autoHistogram
 autoHistogram( QDataSet ds ) &rarr; QDataSet
 
@@ -477,7 +477,7 @@ rank 1 dataset
 
 
 ***
-<a name="binsWithin-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="binsWithin(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # binsWithin
 binsWithin( QDataSet ds, QDataSet bounds ) &rarr; QDataSet
 
@@ -494,7 +494,7 @@ rank 1 dataset containing non-zero where the condition is true.
 <a href='#within(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#within(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="binsWithout-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="binsWithout(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # binsWithout
 binsWithout( QDataSet ds, QDataSet bounds ) &rarr; QDataSet
 
@@ -511,7 +511,7 @@ rank 1 dataset containing non-zero where the condition is true.
 <a href='#binsWithin(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#binsWithin(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="bitwiseAnd-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="bitwiseAnd(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # bitwiseAnd
 bitwiseAnd( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -527,7 +527,7 @@ bit-wise AND.
 
 
 ***
-<a name="bitwiseAnd-java.lang.Object-java.lang.Object-"></a>
+<a name="bitwiseAnd(java.lang.Object,java.lang.Object)"></a>
 # bitwiseAnd
 bitwiseAnd( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
@@ -540,7 +540,7 @@ QDataSet
 
 
 ***
-<a name="bitwiseOr-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="bitwiseOr(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # bitwiseOr
 bitwiseOr( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -556,7 +556,7 @@ bit-wise OR.
 
 
 ***
-<a name="bitwiseOr-java.lang.Object-java.lang.Object-"></a>
+<a name="bitwiseOr(java.lang.Object,java.lang.Object)"></a>
 # bitwiseOr
 bitwiseOr( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
@@ -569,7 +569,7 @@ QDataSet
 
 
 ***
-<a name="bitwiseXor-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="bitwiseXor(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # bitwiseXor
 bitwiseXor( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -587,7 +587,7 @@ bit-wise XOR.
 
 
 ***
-<a name="bitwiseXor-java.lang.Object-java.lang.Object-"></a>
+<a name="bitwiseXor(java.lang.Object,java.lang.Object)"></a>
 # bitwiseXor
 bitwiseXor( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
@@ -600,7 +600,7 @@ QDataSet
 
 
 ***
-<a name="buckshotInterpolate-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="buckshotInterpolate(org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # buckshotInterpolate
 buckshotInterpolate( QDataSet xyz, QDataSet data, QDataSet xinterp, QDataSet yinterp, QDataSet zinterp ) &rarr; QDataSet
 
@@ -620,7 +620,7 @@ the interpolated data.
 
 
 ***
-<a name="buckshotInterpolate-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="buckshotInterpolate(org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # buckshotInterpolate
 buckshotInterpolate( QDataSet xy, QDataSet data, QDataSet xinterp, QDataSet yinterp ) &rarr; QDataSet
 
@@ -639,7 +639,7 @@ the interpolated data.
 
 
 ***
-<a name="bundle-org.das2.qds.QDataSet-"></a>
+<a name="bundle(org.das2.qds.QDataSet)"></a>
 # bundle
 bundle( QDataSet ds ) &rarr; QDataSet
 
@@ -653,7 +653,7 @@ rank N+1 bundle dataset
 
 
 ***
-<a name="bundle-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="bundle(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # bundle
 bundle( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -673,7 +673,7 @@ rank N+1 bundle dataset, presently with mutable properties.
 <a href='#join(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#join(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="bundle-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="bundle(org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # bundle
 bundle( QDataSet ds1, QDataSet ds2, QDataSet ds3 ) &rarr; QDataSet
 
@@ -694,7 +694,7 @@ rank 2 [n,3] bundle dataset
 <a href='#join(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#join(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="bundle-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="bundle(org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # bundle
 bundle( QDataSet ds1, QDataSet ds2, QDataSet ds3, QDataSet ds4 ) &rarr; QDataSet
 
@@ -715,7 +715,7 @@ rank 2 [n,4] bundle dataset
 <a href='#join(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#join(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="butterworth-org.das2.qds.QDataSet-int-Datum-boolean-"></a>
+<a name="butterworth(org.das2.qds.QDataSet,int,Datum,boolean)"></a>
 # butterworth
 butterworth( QDataSet in, int order, Datum f, boolean lowp ) &rarr; QDataSet
 
@@ -732,7 +732,7 @@ the dataset in the same form.
 
 
 ***
-<a name="butterworth-org.das2.qds.QDataSet-int-Datum-Datum-boolean-"></a>
+<a name="butterworth(org.das2.qds.QDataSet,int,Datum,Datum,boolean)"></a>
 # butterworth
 butterworth( QDataSet in, int order, Datum flow, Datum fhigh, boolean pass ) &rarr; QDataSet
 
@@ -750,7 +750,7 @@ the dataset in the same form.
 
 
 ***
-<a name="bytarr-int-"></a>
+<a name="bytarr(int)"></a>
 # bytarr
 bytarr( int len0 ) &rarr; QDataSet
 
@@ -767,7 +767,7 @@ rank 1 dataset filled with zeros.
 <a href='#dblarr(int)'>#dblarr(int)</a> <br>
 
 ***
-<a name="bytarr-int-int-"></a>
+<a name="bytarr(int,int)"></a>
 # bytarr
 bytarr( int len0, int len1 ) &rarr; QDataSet
 
@@ -782,7 +782,7 @@ rank 2 dataset filled with zeros.
 
 
 ***
-<a name="bytarr-int-int-int-"></a>
+<a name="bytarr(int,int,int)"></a>
 # bytarr
 bytarr( int len0, int len1, int len2 ) &rarr; QDataSet
 
@@ -798,7 +798,7 @@ rank 3 dataset filled with zeros.
 
 
 ***
-<a name="ceil-org.das2.qds.QDataSet-"></a>
+<a name="ceil(org.das2.qds.QDataSet)"></a>
 # ceil
 ceil( QDataSet ds1 ) &rarr; QDataSet
 
@@ -812,7 +812,7 @@ QDataSet
 
 
 ***
-<a name="ceil-java.lang.Object-"></a>
+<a name="ceil(java.lang.Object)"></a>
 # ceil
 ceil( java.lang.Object x ) &rarr; QDataSet
 
@@ -825,7 +825,7 @@ QDataSet
 
 
 ***
-<a name="chirp-org.das2.qds.QDataSet-Datum-Datum-Datum-"></a>
+<a name="chirp(org.das2.qds.QDataSet,Datum,Datum,Datum)"></a>
 # chirp
 chirp( QDataSet t, Datum df0, Datum dt1, Datum df1 ) &rarr; QDataSet
 
@@ -842,7 +842,7 @@ QDataSet
 
 
 ***
-<a name="circle-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="circle(org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # circle
 circle( QDataSet radius, QDataSet x, QDataSet y ) &rarr; QDataSet
 
@@ -858,7 +858,7 @@ QDataSet that when plotted is a circle.
 
 
 ***
-<a name="circle-double-double-double-"></a>
+<a name="circle(double,double,double)"></a>
 # circle
 circle( double radius, double x, double y ) &rarr; QDataSet
 
@@ -877,7 +877,7 @@ QDataSet that when plotted is a circle.
 
 
 ***
-<a name="circle-org.das2.qds.QDataSet-"></a>
+<a name="circle(org.das2.qds.QDataSet)"></a>
 # circle
 circle( QDataSet radius ) &rarr; QDataSet
 
@@ -891,7 +891,7 @@ QDataSet that when plotted is a circle.
 
 
 ***
-<a name="circle-double-"></a>
+<a name="circle(double)"></a>
 # circle
 circle( double dradius ) &rarr; QDataSet
 
@@ -905,7 +905,7 @@ QDataSet that when plotted is a circle.
 
 
 ***
-<a name="circle-String-"></a>
+<a name="circle(String)"></a>
 # circle
 circle( java.lang.String sradius ) &rarr; QDataSet
 
@@ -919,7 +919,7 @@ QDataSet that when plotted is a circle.
 
 
 ***
-<a name="clearWritable-WritableDataSet-"></a>
+<a name="clearWritable(WritableDataSet)"></a>
 # clearWritable
 clearWritable( WritableDataSet ds ) &rarr; void
 
@@ -934,7 +934,7 @@ void
 
 
 ***
-<a name="collapse0-org.das2.qds.QDataSet-int-int-"></a>
+<a name="collapse0(org.das2.qds.QDataSet,int,int)"></a>
 # collapse0
 collapse0( QDataSet fillDs, int st, int en ) &rarr; QDataSet
 
@@ -951,7 +951,7 @@ the averaged dataset
 
 
 ***
-<a name="collapse0-org.das2.qds.QDataSet-"></a>
+<a name="collapse0(org.das2.qds.QDataSet)"></a>
 # collapse0
 collapse0( QDataSet fillDs ) &rarr; QDataSet
 
@@ -966,7 +966,7 @@ the averaged dataset
 
 
 ***
-<a name="collapse0R4-org.das2.qds.QDataSet-ProgressMonitor-"></a>
+<a name="collapse0R4(org.das2.qds.QDataSet,ProgressMonitor)"></a>
 # collapse0R4
 collapse0R4( QDataSet ds, ProgressMonitor mon ) &rarr; QDataSet
 
@@ -983,7 +983,7 @@ rank 3 dataset
 <a href='org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)'>org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)</a> <br>
 
 ***
-<a name="collapse1-org.das2.qds.QDataSet-"></a>
+<a name="collapse1(org.das2.qds.QDataSet)"></a>
 # collapse1
 collapse1( QDataSet ds ) &rarr; QDataSet
 
@@ -998,7 +998,7 @@ the averaged dataset
 
 
 ***
-<a name="collapse1R4-org.das2.qds.QDataSet-ProgressMonitor-"></a>
+<a name="collapse1R4(org.das2.qds.QDataSet,ProgressMonitor)"></a>
 # collapse1R4
 collapse1R4( QDataSet ds, ProgressMonitor mon ) &rarr; QDataSet
 
@@ -1015,7 +1015,7 @@ rank 3 dataset
 <a href='org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)'>org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)</a> <br>
 
 ***
-<a name="collapse2-org.das2.qds.QDataSet-"></a>
+<a name="collapse2(org.das2.qds.QDataSet)"></a>
 # collapse2
 collapse2( QDataSet fillDs ) &rarr; QDataSet
 
@@ -1030,7 +1030,7 @@ the averaged dataset
 
 
 ***
-<a name="collapse2R4-org.das2.qds.QDataSet-ProgressMonitor-"></a>
+<a name="collapse2R4(org.das2.qds.QDataSet,ProgressMonitor)"></a>
 # collapse2R4
 collapse2R4( QDataSet ds, ProgressMonitor mon ) &rarr; QDataSet
 
@@ -1047,7 +1047,7 @@ rank 3 dataset
 <a href='org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)'>org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)</a> <br>
 
 ***
-<a name="collapse3-org.das2.qds.QDataSet-"></a>
+<a name="collapse3(org.das2.qds.QDataSet)"></a>
 # collapse3
 collapse3( QDataSet fillDs ) &rarr; QDataSet
 
@@ -1062,7 +1062,7 @@ the averaged dataset
 
 
 ***
-<a name="collapse3R4-org.das2.qds.QDataSet-ProgressMonitor-"></a>
+<a name="collapse3R4(org.das2.qds.QDataSet,ProgressMonitor)"></a>
 # collapse3R4
 collapse3R4( QDataSet ds, ProgressMonitor mon ) &rarr; QDataSet
 
@@ -1079,7 +1079,7 @@ rank 3 dataset
 <a href='org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)'>org.das2.qds.OperationsProcessor#sprocess(java.lang.String, org.das2.qds.QDataSet, org.das2.util.monitor.ProgressMonitor)</a> <br>
 
 ***
-<a name="colorFromString-String-"></a>
+<a name="colorFromString(String)"></a>
 # colorFromString
 colorFromString( java.lang.String sval ) &rarr; java.awt.Color
 
@@ -1097,7 +1097,7 @@ the color
 
 
 ***
-<a name="complexConj-org.das2.qds.QDataSet-"></a>
+<a name="complexConj(org.das2.qds.QDataSet)"></a>
 # complexConj
 complexConj( QDataSet ds ) &rarr; QDataSet
 
@@ -1113,7 +1113,7 @@ ds[2] or ds[n,2]
 <a href='#complexMultiply(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#complexMultiply(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="complexDataset-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="complexDataset(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # complexDataset
 complexDataset( QDataSet realPart, QDataSet imaginaryPart ) &rarr; QDataSet
 
@@ -1130,7 +1130,7 @@ complex dataset
 <a href='org.das2.qds.examples.Schemes#rank2ComplexNumbers()'>org.das2.qds.examples.Schemes#rank2ComplexNumbers()</a> <br>
 
 ***
-<a name="complexMultiply-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="complexMultiply(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # complexMultiply
 complexMultiply( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -1148,7 +1148,7 @@ ds[2] or ds[n,2] or ds[n,m,2]
 <a href='#complexConj(org.das2.qds.QDataSet)'>#complexConj(org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="concatenate-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="concatenate(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # concatenate
 concatenate( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -1170,7 +1170,7 @@ a dataset length m+n.
 <a href='#append(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#append(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="concatenate-java.lang.Object-java.lang.Object-"></a>
+<a name="concatenate(java.lang.Object,java.lang.Object)"></a>
 # concatenate
 concatenate( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
@@ -1183,7 +1183,7 @@ QDataSet
 
 
 ***
-<a name="contour-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="contour(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # contour
 contour( QDataSet tds, QDataSet vv ) &rarr; QDataSet
 
@@ -1201,7 +1201,7 @@ QDataSet
 
 
 ***
-<a name="contour-java.lang.Object-java.lang.Object-"></a>
+<a name="contour(java.lang.Object,java.lang.Object)"></a>
 # contour
 contour( java.lang.Object tds, java.lang.Object vv ) &rarr; QDataSet
 
@@ -1214,7 +1214,7 @@ QDataSet
 
 
 ***
-<a name="convertPropertyValue-org.das2.qds.QDataSet-String-java.lang.Object-"></a>
+<a name="convertPropertyValue(org.das2.qds.QDataSet,String,java.lang.Object)"></a>
 # convertPropertyValue
 convertPropertyValue( QDataSet context, java.lang.String name, java.lang.Object value ) &rarr; java.lang.Object
 
@@ -1232,7 +1232,7 @@ the correct value.
 <a href='org.autoplot.jythonsupport.PyQDataSet#convertPropertyValue'>org.autoplot.jythonsupport.PyQDataSet#convertPropertyValue</a> <br>
 
 ***
-<a name="convertUnitsTo-org.das2.qds.QDataSet-Units-"></a>
+<a name="convertUnitsTo(org.das2.qds.QDataSet,Units)"></a>
 # convertUnitsTo
 convertUnitsTo( QDataSet ds, Units u ) &rarr; QDataSet
 
@@ -1247,7 +1247,7 @@ a new dataset with all the same properties but with the new units.
 
 
 ***
-<a name="convertUnitsTo-DatumRange-Units-"></a>
+<a name="convertUnitsTo(DatumRange,Units)"></a>
 # convertUnitsTo
 convertUnitsTo( DatumRange dr, Units u ) &rarr; DatumRange
 
@@ -1262,7 +1262,7 @@ DatumRange in the new units, e.g. '5000000 to 50000000 Hz'
 
 
 ***
-<a name="convertUnitsTo-Datum-Units-"></a>
+<a name="convertUnitsTo(Datum,Units)"></a>
 # convertUnitsTo
 convertUnitsTo( Datum d, Units u ) &rarr; Datum
 
@@ -1277,7 +1277,7 @@ Datum in the new units, e.g. '5000000 Hz'
 
 
 ***
-<a name="copy-org.das2.qds.QDataSet-"></a>
+<a name="copy(org.das2.qds.QDataSet)"></a>
 # copy
 copy( QDataSet src ) &rarr; WritableDataSet
 
@@ -1294,7 +1294,7 @@ a copy of src.
 
 
 ***
-<a name="copyIndexedProperties-org.das2.qds.QDataSet-MutablePropertyDataSet-"></a>
+<a name="copyIndexedProperties(org.das2.qds.QDataSet,MutablePropertyDataSet)"></a>
 # copyIndexedProperties
 copyIndexedProperties( QDataSet srcds, MutablePropertyDataSet mds ) &rarr; void
 
@@ -1312,7 +1312,7 @@ void
 
 
 ***
-<a name="copyProperties-org.das2.qds.QDataSet-"></a>
+<a name="copyProperties(org.das2.qds.QDataSet)"></a>
 # copyProperties
 copyProperties( QDataSet ds ) &rarr; java.util.Map
 
@@ -1329,7 +1329,7 @@ a map of the properties.
 <a href='DataSetUtil#getProperties(org.das2.qds.QDataSet)'>DataSetUtil#getProperties(org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="copysign-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="copysign(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # copysign
 copysign( QDataSet magnitude, QDataSet sign ) &rarr; QDataSet
 
@@ -1348,7 +1348,7 @@ QDataSet
 <a href='#negate'>#negate</a> <br>
 
 ***
-<a name="copysign-java.lang.Object-java.lang.Object-"></a>
+<a name="copysign(java.lang.Object,java.lang.Object)"></a>
 # copysign
 copysign( java.lang.Object x, java.lang.Object y ) &rarr; QDataSet
 
@@ -1361,7 +1361,7 @@ QDataSet
 
 
 ***
-<a name="cos-org.das2.qds.QDataSet-"></a>
+<a name="cos(org.das2.qds.QDataSet)"></a>
 # cos
 cos( QDataSet ds ) &rarr; QDataSet
 
@@ -1375,7 +1375,7 @@ QDataSet
 
 
 ***
-<a name="cos-java.lang.Object-"></a>
+<a name="cos(java.lang.Object)"></a>
 # cos
 cos( java.lang.Object ds ) &rarr; QDataSet
 
@@ -1388,7 +1388,7 @@ QDataSet
 
 
 ***
-<a name="cosh-org.das2.qds.QDataSet-"></a>
+<a name="cosh(org.das2.qds.QDataSet)"></a>
 # cosh
 cosh( QDataSet ds ) &rarr; QDataSet
 
@@ -1402,7 +1402,7 @@ QDataSet
 
 
 ***
-<a name="cosh-java.lang.Object-"></a>
+<a name="cosh(java.lang.Object)"></a>
 # cosh
 cosh( java.lang.Object ds ) &rarr; QDataSet
 
@@ -1415,7 +1415,7 @@ QDataSet
 
 
 ***
-<a name="createEvent-String-int-String-"></a>
+<a name="createEvent(String,int,String)"></a>
 # createEvent
 createEvent( java.lang.String timeRange, int rgbcolor, java.lang.String annotation ) &rarr; QDataSet
 
@@ -1431,7 +1431,7 @@ a rank 2 QDataSet with [[ startTime, stopTime, rgbColor, annotation  ]]
 
 
 ***
-<a name="createEvent-org.das2.qds.QDataSet-String-int-String-"></a>
+<a name="createEvent(org.das2.qds.QDataSet,String,int,String)"></a>
 # createEvent
 createEvent( QDataSet append, java.lang.String timeRange, int rgbcolor, java.lang.String annotation ) &rarr; QDataSet
 
@@ -1448,7 +1448,7 @@ a rank 2 QDataSet with [[ startTime, stopTime, rgbColor, annotation  ]]
 
 
 ***
-<a name="createEvent-org.das2.qds.QDataSet-DatumRange-int-String-"></a>
+<a name="createEvent(org.das2.qds.QDataSet,DatumRange,int,String)"></a>
 # createEvent
 createEvent( QDataSet append, DatumRange dr, int rgbcolor, java.lang.String annotation ) &rarr; QDataSet
 
@@ -1465,7 +1465,7 @@ a rank 2 QDataSet with [[ startTime, stopTime, rgbColor, annotation  ]]
 
 
 ***
-<a name="createEvents-org.das2.qds.QDataSet-"></a>
+<a name="createEvents(org.das2.qds.QDataSet)"></a>
 # createEvents
 createEvents( QDataSet vds ) &rarr; QDataSet
 
@@ -1481,7 +1481,7 @@ rank 2 QDataSet [ index; 4( time, stopTime, rgbColor, label ) ]
 
 
 ***
-<a name="createEvents-org.das2.qds.QDataSet-Color-"></a>
+<a name="createEvents(org.das2.qds.QDataSet,Color)"></a>
 # createEvents
 createEvents( QDataSet vds, java.awt.Color deftColor ) &rarr; QDataSet
 
@@ -1498,7 +1498,7 @@ rank 2 QDataSet [ index; 4( time, stopTime, rgbColor, label ) ]
 
 
 ***
-<a name="cubicRoot-org.das2.qds.QDataSet-"></a>
+<a name="cubicRoot(org.das2.qds.QDataSet)"></a>
 # cubicRoot
 cubicRoot( QDataSet coefficients ) &rarr; QDataSet
 
@@ -1515,7 +1515,7 @@ Roots of each equation. Double.NaN is returned for complex roots.
 
 
 ***
-<a name="cubicRoot-double-double-double-double-"></a>
+<a name="cubicRoot(double,double,double,double)"></a>
 # cubicRoot
 cubicRoot( double a, double b, double c, double d ) &rarr; double[]
 
@@ -1535,7 +1535,7 @@ Array containing 3 roots. NaN will be returned for imaginary
 
 
 ***
-<a name="cumulativeMax-org.das2.qds.QDataSet-"></a>
+<a name="cumulativeMax(org.das2.qds.QDataSet)"></a>
 # cumulativeMax
 cumulativeMax( QDataSet ds ) &rarr; QDataSet
 
@@ -1549,7 +1549,7 @@ the cumulative maximum
 
 
 ***
-<a name="cumulativeMin-org.das2.qds.QDataSet-"></a>
+<a name="cumulativeMin(org.das2.qds.QDataSet)"></a>
 # cumulativeMin
 cumulativeMin( QDataSet ds ) &rarr; QDataSet
 
@@ -1563,7 +1563,7 @@ the cumulative minimum
 
 
 ***
-<a name="dataIntersection-int[]-int[]-"></a>
+<a name="dataIntersection(int[],int[])"></a>
 # dataIntersection
 dataIntersection( int[] itE, int[] itB ) &rarr; int[]
 
@@ -1580,7 +1580,7 @@ the set of values found in both.
 <a href='#eventsConjunction(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#eventsConjunction(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="dataIntersection-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="dataIntersection(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # dataIntersection
 dataIntersection( QDataSet tE, QDataSet tB ) &rarr; QDataSet
 
@@ -1595,7 +1595,7 @@ the set of values found in both.
 
 
 ***
-<a name="dataset-java.lang.Object-"></a>
+<a name="dataset(java.lang.Object)"></a>
 # dataset
 dataset( java.lang.Object arg0 ) &rarr; QDataSet
 
@@ -1620,7 +1620,7 @@ QDataSet
 
 
 ***
-<a name="dataset-java.lang.Object-Units-"></a>
+<a name="dataset(java.lang.Object,Units)"></a>
 # dataset
 dataset( java.lang.Object arg0, Units u ) &rarr; QDataSet
 
@@ -1648,7 +1648,7 @@ QDataSet
 <a href='JythonOps#dataset(PyObject, org.das2.datum.Units)'>JythonOps#dataset(PyObject, org.das2.datum.Units)</a> <br>
 
 ***
-<a name="datum-java.lang.Object-"></a>
+<a name="datum(java.lang.Object)"></a>
 # datum
 datum( java.lang.Object arg0 ) &rarr; Datum
 
@@ -1670,7 +1670,7 @@ Datum
 
 
 ***
-<a name="datumRange-java.lang.Object-"></a>
+<a name="datumRange(java.lang.Object)"></a>
 # datumRange
 datumRange( java.lang.Object arg0 ) &rarr; DatumRange
 
@@ -1692,7 +1692,7 @@ DatumRange
 
 
 ***
-<a name="dblarr-int-"></a>
+<a name="dblarr(int)"></a>
 # dblarr
 dblarr( int len0 ) &rarr; QDataSet
 
@@ -1712,7 +1712,7 @@ rank 1 dataset filled with zeros.
 <a href='#intarr(int)'>#intarr(int)</a> <br>
 
 ***
-<a name="dblarr-int-int-"></a>
+<a name="dblarr(int,int)"></a>
 # dblarr
 dblarr( int len0, int len1 ) &rarr; QDataSet
 
@@ -1730,7 +1730,7 @@ rank 2 dataset filled with zeros.
 <a href='#fltarr(int)'>#fltarr(int)</a> <br>
 
 ***
-<a name="dblarr-int-int-int-"></a>
+<a name="dblarr(int,int,int)"></a>
 # dblarr
 dblarr( int len0, int len1, int len2 ) &rarr; QDataSet
 
@@ -1749,7 +1749,7 @@ rank 3 dataset filled with zeros.
 <a href='#fltarr(int)'>#fltarr(int)</a> <br>
 
 ***
-<a name="decimate-org.das2.qds.QDataSet-"></a>
+<a name="decimate(org.das2.qds.QDataSet)"></a>
 # decimate
 decimate( QDataSet ds ) &rarr; QDataSet
 
@@ -1765,7 +1765,7 @@ a decimated qube dataset.
 <a href='#decimate(org.das2.qds.QDataSet, int)'>#decimate(org.das2.qds.QDataSet, int)</a> <br>
 
 ***
-<a name="decimate-org.das2.qds.QDataSet-int-"></a>
+<a name="decimate(org.das2.qds.QDataSet,int)"></a>
 # decimate
 decimate( QDataSet ds, int m ) &rarr; QDataSet
 
@@ -1780,7 +1780,7 @@ QDataSet
 
 
 ***
-<a name="decimate-org.das2.qds.QDataSet-int-int-"></a>
+<a name="decimate(org.das2.qds.QDataSet,int,int)"></a>
 # decimate
 decimate( QDataSet ds, int m, int n ) &rarr; QDataSet
 
@@ -1796,7 +1796,7 @@ new dataset which is ds.length()/m by ds.length(0)/n.
 
 
 ***
-<a name="dependsOn-org.das2.qds.QDataSet-int-org.das2.qds.QDataSet-"></a>
+<a name="dependsOn(org.das2.qds.QDataSet,int,org.das2.qds.QDataSet)"></a>
 # dependsOn
 dependsOn( QDataSet ds, int dim, QDataSet dep ) &rarr; MutablePropertyDataSet
 
@@ -1813,7 +1813,7 @@ the dataset, which may be a copy if the data was not mutable.
 
 
 ***
-<a name="detrend-org.das2.qds.QDataSet-int-"></a>
+<a name="detrend(org.das2.qds.QDataSet,int)"></a>
 # detrend
 detrend( QDataSet yy, int size ) &rarr; QDataSet
 
@@ -1830,7 +1830,7 @@ dataset
 
 
 ***
-<a name="detrend-java.lang.Object-int-"></a>
+<a name="detrend(java.lang.Object,int)"></a>
 # detrend
 detrend( java.lang.Object yy, int size ) &rarr; QDataSet
 
@@ -1843,7 +1843,7 @@ QDataSet
 
 
 ***
-<a name="diff-org.das2.qds.QDataSet-"></a>
+<a name="diff(org.das2.qds.QDataSet)"></a>
 # diff
 diff( QDataSet ds ) &rarr; QDataSet
 
@@ -1862,7 +1862,7 @@ a rank 1 dataset with N-1 elements.
 <a href='#accum(org.das2.qds.QDataSet)'>#accum(org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="diff-java.lang.Object-"></a>
+<a name="diff(java.lang.Object)"></a>
 # diff
 diff( java.lang.Object ds ) &rarr; QDataSet
 
@@ -1875,7 +1875,7 @@ QDataSet
 
 
 ***
-<a name="dimensionCount-org.das2.qds.QDataSet-"></a>
+<a name="dimensionCount(org.das2.qds.QDataSet)"></a>
 # dimensionCount
 dimensionCount( QDataSet dss ) &rarr; int
 
@@ -1900,7 +1900,7 @@ the number of dimensions occupied by the data.
 
 
 ***
-<a name="dindgen-int-"></a>
+<a name="dindgen(int)"></a>
 # dindgen
 dindgen( int len0 ) &rarr; QDataSet
 
@@ -1914,7 +1914,7 @@ QDataSet
 
 
 ***
-<a name="dindgen-int-int-"></a>
+<a name="dindgen(int,int)"></a>
 # dindgen
 dindgen( int len0, int len1 ) &rarr; QDataSet
 
@@ -1929,7 +1929,7 @@ QDataSet
 
 
 ***
-<a name="dindgen-int-int-int-"></a>
+<a name="dindgen(int,int,int)"></a>
 # dindgen
 dindgen( int len0, int len1, int len2 ) &rarr; QDataSet
 
@@ -1945,7 +1945,7 @@ QDataSet
 
 
 ***
-<a name="dindgen-int-int-int-int-"></a>
+<a name="dindgen(int,int,int,int)"></a>
 # dindgen
 dindgen( int len0, int len1, int len2, int len3 ) &rarr; QDataSet
 
@@ -1962,7 +1962,7 @@ QDataSet
 
 
 ***
-<a name="distance-int-double-double-"></a>
+<a name="distance(int,double,double)"></a>
 # distance
 distance( int len0, double c0, double r0 ) &rarr; QDataSet
 
@@ -1979,7 +1979,7 @@ rank 2 table
 
 
 ***
-<a name="distance-int-int-double-double-double-double-"></a>
+<a name="distance(int,int,double,double,double,double)"></a>
 # distance
 distance( int len0, int len1, double c0, double c1, double r0, double r1 ) &rarr; QDataSet
 
@@ -1999,7 +1999,7 @@ rank 2 table
 
 
 ***
-<a name="div-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="div(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # div
 div( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -2014,7 +2014,7 @@ QDataSet
 
 
 ***
-<a name="div-java.lang.Object-java.lang.Object-"></a>
+<a name="div(java.lang.Object,java.lang.Object)"></a>
 # div
 div( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
@@ -2027,7 +2027,7 @@ QDataSet
 
 
 ***
-<a name="divide-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="divide(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # divide
 divide( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -2044,7 +2044,7 @@ the ds1/ds2
 
 
 ***
-<a name="divide-java.lang.Object-java.lang.Object-"></a>
+<a name="divide(java.lang.Object,java.lang.Object)"></a>
 # divide
 divide( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
@@ -2057,7 +2057,7 @@ QDataSet
 
 
 ***
-<a name="divp-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="divp(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # divp
 divp( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -2074,7 +2074,7 @@ QDataSet
 
 
 ***
-<a name="divp-java.lang.Object-java.lang.Object-"></a>
+<a name="divp(java.lang.Object,java.lang.Object)"></a>
 # divp
 divp( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
@@ -2087,7 +2087,7 @@ QDataSet
 
 
 ***
-<a name="ellipse-double-double-"></a>
+<a name="ellipse(double,double)"></a>
 # ellipse
 ellipse( double xwidth, double ywidth ) &rarr; QDataSet
 
@@ -2103,7 +2103,7 @@ QDataSet that when plotted is an ellipse.
 
 
 ***
-<a name="ensureMonotonic-org.das2.qds.QDataSet-"></a>
+<a name="ensureMonotonic(org.das2.qds.QDataSet)"></a>
 # ensureMonotonic
 ensureMonotonic( QDataSet ds ) &rarr; QDataSet
 
@@ -2121,7 +2121,7 @@ the dataset, sorted if necessary.
 <a href='DataSetUtil#isMonotonic'>DataSetUtil#isMonotonic</a> <br>
 
 ***
-<a name="ensureMonotonicAndIncreasingWithFill-org.das2.qds.QDataSet-"></a>
+<a name="ensureMonotonicAndIncreasingWithFill(org.das2.qds.QDataSet)"></a>
 # ensureMonotonicAndIncreasingWithFill
 ensureMonotonicAndIncreasingWithFill( QDataSet ds ) &rarr; QDataSet
 
@@ -2140,7 +2140,7 @@ the dataset, sorted if necessary.
 <a href='DataSetUtil#isMonotonicAndIncreasingQuick'>DataSetUtil#isMonotonicAndIncreasingQuick</a> <br>
 
 ***
-<a name="eq-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="eq(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # eq
 eq( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -2156,7 +2156,7 @@ rank n or m dataset.
 
 
 ***
-<a name="eq-java.lang.Object-java.lang.Object-"></a>
+<a name="eq(java.lang.Object,java.lang.Object)"></a>
 # eq
 eq( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
@@ -2172,7 +2172,7 @@ QDataSet
 
 
 ***
-<a name="equalProperties-java.util.Map-java.util.Map-"></a>
+<a name="equalProperties(java.util.Map,java.util.Map)"></a>
 # equalProperties
 equalProperties( java.util.Map m1, java.util.Map m2 ) &rarr; java.util.HashMap
 
@@ -2188,7 +2188,7 @@ the subset of two groups of properties that are equal
 
 
 ***
-<a name="equivalent-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="equivalent(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # equivalent
 equivalent( QDataSet ds1, QDataSet ds2 ) &rarr; boolean
 
@@ -2206,7 +2206,7 @@ true if the dataset values are equivalent.
 
 
 ***
-<a name="eventsConjunction-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="eventsConjunction(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # eventsConjunction
 eventsConjunction( QDataSet tE, QDataSet tB ) &rarr; QDataSet
 
@@ -2225,7 +2225,7 @@ rank 2 canonical events list
 <a href='#dataIntersection(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#dataIntersection(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="exp-org.das2.qds.QDataSet-"></a>
+<a name="exp(org.das2.qds.QDataSet)"></a>
 # exp
 exp( QDataSet ds ) &rarr; QDataSet
 
@@ -2239,7 +2239,7 @@ dataset of the same geometry
 
 
 ***
-<a name="exp-java.lang.Object-"></a>
+<a name="exp(java.lang.Object)"></a>
 # exp
 exp( java.lang.Object ds1 ) &rarr; QDataSet
 
@@ -2253,7 +2253,7 @@ exp(ds1)
 
 
 ***
-<a name="exp10-org.das2.qds.QDataSet-"></a>
+<a name="exp10(org.das2.qds.QDataSet)"></a>
 # exp10
 exp10( QDataSet ds ) &rarr; QDataSet
 
@@ -2267,7 +2267,7 @@ QDataSet
 
 
 ***
-<a name="exp10-java.lang.Object-"></a>
+<a name="exp10(java.lang.Object)"></a>
 # exp10
 exp10( java.lang.Object ds1 ) &rarr; QDataSet
 
@@ -2280,7 +2280,7 @@ QDataSet
 
 
 ***
-<a name="expandToFillGaps-org.das2.qds.QDataSet-"></a>
+<a name="expandToFillGaps(org.das2.qds.QDataSet)"></a>
 # expandToFillGaps
 expandToFillGaps( QDataSet ds ) &rarr; QDataSet
 
@@ -2293,7 +2293,7 @@ QDataSet
 
 
 ***
-<a name="expandToFillGaps-org.das2.qds.QDataSet-double-"></a>
+<a name="expandToFillGaps(org.das2.qds.QDataSet,double)"></a>
 # expandToFillGaps
 expandToFillGaps( QDataSet ds, double factor ) &rarr; QDataSet
 
@@ -2311,7 +2311,7 @@ QDataSet
 <a href='#expandWaveform(org.das2.qds.QDataSet)'>#expandWaveform(org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="expandWaveform-org.das2.qds.QDataSet-"></a>
+<a name="expandWaveform(org.das2.qds.QDataSet)"></a>
 # expandWaveform
 expandWaveform( QDataSet ds ) &rarr; QDataSet
 
@@ -2329,7 +2329,7 @@ QDataSet
 <a href='#expandToFillGaps(org.das2.qds.QDataSet)'>#expandToFillGaps(org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="expm1-org.das2.qds.QDataSet-"></a>
+<a name="expm1(org.das2.qds.QDataSet)"></a>
 # expm1
 expm1( QDataSet ds ) &rarr; QDataSet
 
@@ -2346,7 +2346,7 @@ QDataSet
 
 
 ***
-<a name="expm1-java.lang.Object-"></a>
+<a name="expm1(java.lang.Object)"></a>
 # expm1
 expm1( java.lang.Object ds ) &rarr; QDataSet
 
@@ -2359,7 +2359,7 @@ QDataSet
 
 
 ***
-<a name="extent-org.das2.qds.QDataSet-"></a>
+<a name="extent(org.das2.qds.QDataSet)"></a>
 # extent
 extent( QDataSet ds ) &rarr; QDataSet
 
@@ -2381,7 +2381,7 @@ two element, rank 1 "bins" dataset.
 <a href='AutoRangeUtil#simpleRange in Autoplot.'>AutoRangeUtil#simpleRange in Autoplot.</a> in Autoplot.<br>
 
 ***
-<a name="extent-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="extent(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # extent
 extent( QDataSet ds, QDataSet range ) &rarr; QDataSet
 
@@ -2402,7 +2402,7 @@ two element, rank 1 "bins" dataset.
 
 
 ***
-<a name="extent-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="extent(org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # extent
 extent( QDataSet ds, QDataSet wds, QDataSet range ) &rarr; QDataSet
 
@@ -2419,7 +2419,7 @@ two element, rank 1 "bins" dataset.
 
 
 ***
-<a name="extent445-org.das2.qds.QDataSet-"></a>
+<a name="extent445(org.das2.qds.QDataSet)"></a>
 # extent445
 extent445( QDataSet ds ) &rarr; QDataSet
 
@@ -2432,7 +2432,7 @@ QDataSet
 
 
 ***
-<a name="extentSimple-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="extentSimple(org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # extentSimple
 extentSimple( QDataSet ds, QDataSet wds, QDataSet range ) &rarr; QDataSet
 
@@ -2453,7 +2453,7 @@ two element, rank 1 "bins" dataset.
 <a href='#extent(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#extent(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="extentSimple-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="extentSimple(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # extentSimple
 extentSimple( QDataSet ds, QDataSet range ) &rarr; QDataSet
 
@@ -2483,7 +2483,7 @@ rank 1, two-element range, or when all data is fill result[0] will be Double.POS
 <a href='#extentSimple(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#extentSimple(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="fft-org.das2.qds.QDataSet-"></a>
+<a name="fft(org.das2.qds.QDataSet)"></a>
 # fft
 fft( QDataSet ds ) &rarr; QDataSet
 
@@ -2503,7 +2503,7 @@ a rank 2 dataset of complex numbers.
 <a href='Ops#ifft(org.das2.qds.QDataSet)'>Ops#ifft(org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="fft-org.das2.qds.QDataSet-org.das2.qds.QDataSet-int-ProgressMonitor-"></a>
+<a name="fft(org.das2.qds.QDataSet,org.das2.qds.QDataSet,int,ProgressMonitor)"></a>
 # fft
 fft( QDataSet ds, QDataSet window, int stepFraction, ProgressMonitor mon ) &rarr; QDataSet
 
@@ -2521,7 +2521,7 @@ result[ntime,nwindow,2]
 
 
 ***
-<a name="fftFilter-org.das2.qds.QDataSet-int-Ops.FFTFilterType-"></a>
+<a name="fftFilter(org.das2.qds.QDataSet,int,Ops.FFTFilterType)"></a>
 # fftFilter
 fftFilter( QDataSet ds, int len, org.das2.qds.ops.Ops.FFTFilterType filt ) &rarr; QDataSet
 
@@ -2540,7 +2540,7 @@ data[N,len] with the window applied.
 
 
 ***
-<a name="fftPower-org.das2.qds.QDataSet-int-ProgressMonitor-"></a>
+<a name="fftPower(org.das2.qds.QDataSet,int,ProgressMonitor)"></a>
 # fftPower
 fftPower( QDataSet ds, int len, ProgressMonitor mon ) &rarr; QDataSet
 
@@ -2563,7 +2563,7 @@ rank 2 FFT spectrum
 
 
 ***
-<a name="fftPower-org.das2.qds.QDataSet-org.das2.qds.QDataSet-ProgressMonitor-"></a>
+<a name="fftPower(org.das2.qds.QDataSet,org.das2.qds.QDataSet,ProgressMonitor)"></a>
 # fftPower
 fftPower( QDataSet ds, QDataSet window, ProgressMonitor mon ) &rarr; QDataSet
 
@@ -2582,7 +2582,7 @@ rank 2 fft spectrum
 <a href='#windowFunction(org.das2.qds.ops.Ops.FFTFilterType, int)'>#windowFunction(org.das2.qds.ops.Ops.FFTFilterType, int)</a> <br>
 
 ***
-<a name="fftPower-org.das2.qds.QDataSet-int-int-String-ProgressMonitor-"></a>
+<a name="fftPower(org.das2.qds.QDataSet,int,int,String,ProgressMonitor)"></a>
 # fftPower
 fftPower( QDataSet ds, int windowLen, int stepFraction, java.lang.String windowName, ProgressMonitor mon ) &rarr; QDataSet
 
@@ -2602,7 +2602,7 @@ rank 2 fft spectrum
 <a href='#fftPower(org.das2.qds.QDataSet, org.das2.qds.QDataSet, int, org.das2.util.monitor.ProgressMonitor)'>#fftPower(org.das2.qds.QDataSet, org.das2.qds.QDataSet, int, org.das2.util.monitor.ProgressMonitor)</a> <br>
 
 ***
-<a name="fftPower-org.das2.qds.QDataSet-org.das2.qds.QDataSet-int-ProgressMonitor-"></a>
+<a name="fftPower(org.das2.qds.QDataSet,org.das2.qds.QDataSet,int,ProgressMonitor)"></a>
 # fftPower
 fftPower( QDataSet ds, QDataSet window, int stepFraction, ProgressMonitor mon ) &rarr; QDataSet
 
@@ -2631,7 +2631,7 @@ rank 2 FFT spectrum, or rank 3 if the rank 3 input has differing cadences.
 
 
 ***
-<a name="fftPower-org.das2.qds.QDataSet-"></a>
+<a name="fftPower(org.das2.qds.QDataSet)"></a>
 # fftPower
 fftPower( QDataSet ds ) &rarr; QDataSet
 
@@ -2647,7 +2647,7 @@ rank 1 dataset, or rank 2 for rank 2 input.
 
 
 ***
-<a name="fftPowerMultiThread-org.das2.qds.QDataSet-int-ProgressMonitor-"></a>
+<a name="fftPowerMultiThread(org.das2.qds.QDataSet,int,ProgressMonitor)"></a>
 # fftPowerMultiThread
 fftPowerMultiThread( QDataSet ds, int len, ProgressMonitor mon ) &rarr; QDataSet
 
@@ -2664,7 +2664,7 @@ rank 2 FFT spectrum
 
 
 ***
-<a name="fftWindow-org.das2.qds.QDataSet-int-"></a>
+<a name="fftWindow(org.das2.qds.QDataSet,int)"></a>
 # fftWindow
 fftWindow( QDataSet ds, int len ) &rarr; QDataSet
 
@@ -2679,7 +2679,7 @@ rank 2 dataset.
 
 
 ***
-<a name="findex-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="findex(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # findex
 findex( QDataSet uu, QDataSet vv ) &rarr; QDataSet
 
@@ -2704,7 +2704,7 @@ rank N dataset with the same geometry as vv.  It will have DEPEND_0=vv when vv i
 
 
 ***
-<a name="findex-java.lang.Object-java.lang.Object-"></a>
+<a name="findex(java.lang.Object,java.lang.Object)"></a>
 # findex
 findex( java.lang.Object x, java.lang.Object y ) &rarr; QDataSet
 
@@ -2717,7 +2717,7 @@ QDataSet
 
 
 ***
-<a name="findgen-int-"></a>
+<a name="findgen(int)"></a>
 # findgen
 findgen( int len0 ) &rarr; QDataSet
 
@@ -2731,7 +2731,7 @@ QDataSet
 
 
 ***
-<a name="findgen-int-int-"></a>
+<a name="findgen(int,int)"></a>
 # findgen
 findgen( int len0, int len1 ) &rarr; QDataSet
 
@@ -2746,7 +2746,7 @@ QDataSet
 
 
 ***
-<a name="findgen-int-int-int-"></a>
+<a name="findgen(int,int,int)"></a>
 # findgen
 findgen( int len0, int len1, int len2 ) &rarr; QDataSet
 
@@ -2762,7 +2762,7 @@ QDataSet
 
 
 ***
-<a name="findgen-int-int-int-int-"></a>
+<a name="findgen(int,int,int,int)"></a>
 # findgen
 findgen( int len0, int len1, int len2, int len3 ) &rarr; QDataSet
 
@@ -2779,7 +2779,7 @@ QDataSet
 
 
 ***
-<a name="finite-org.das2.qds.QDataSet-"></a>
+<a name="finite(org.das2.qds.QDataSet)"></a>
 # finite
 finite( QDataSet ds ) &rarr; QDataSet
 
@@ -2795,7 +2795,7 @@ ds - qdataset of any rank.
 
 
 ***
-<a name="flatten-org.das2.qds.QDataSet-"></a>
+<a name="flatten(org.das2.qds.QDataSet)"></a>
 # flatten
 flatten( QDataSet ds ) &rarr; QDataSet
 
@@ -2816,7 +2816,7 @@ rank 2 dataset bundle
 <a href='#flattenWaveform(org.das2.qds.QDataSet)'>#flattenWaveform(org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="flattenWaveform-org.das2.qds.QDataSet-"></a>
+<a name="flattenWaveform(org.das2.qds.QDataSet)"></a>
 # flattenWaveform
 flattenWaveform( QDataSet ds ) &rarr; QDataSet
 
@@ -2834,7 +2834,7 @@ rank 1 waveform
 <a href='DataSetOps#flattenWaveform(org.das2.qds.QDataSet)'>DataSetOps#flattenWaveform(org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="floor-org.das2.qds.QDataSet-"></a>
+<a name="floor(org.das2.qds.QDataSet)"></a>
 # floor
 floor( QDataSet ds1 ) &rarr; QDataSet
 
@@ -2848,7 +2848,7 @@ QDataSet
 
 
 ***
-<a name="floor-java.lang.Object-"></a>
+<a name="floor(java.lang.Object)"></a>
 # floor
 floor( java.lang.Object ds1 ) &rarr; QDataSet
 
@@ -2861,7 +2861,7 @@ QDataSet
 
 
 ***
-<a name="fltarr-int-"></a>
+<a name="fltarr(int)"></a>
 # fltarr
 fltarr( int len0 ) &rarr; QDataSet
 
@@ -2878,7 +2878,7 @@ rank 1 dataset filled with zeros.
 <a href='#dblarr(int)'>#dblarr(int)</a> <br>
 
 ***
-<a name="fltarr-int-int-"></a>
+<a name="fltarr(int,int)"></a>
 # fltarr
 fltarr( int len0, int len1 ) &rarr; QDataSet
 
@@ -2891,7 +2891,7 @@ QDataSet
 
 
 ***
-<a name="fltarr-int-int-int-"></a>
+<a name="fltarr(int,int,int)"></a>
 # fltarr
 fltarr( int len0, int len1, int len2 ) &rarr; QDataSet
 
@@ -2904,7 +2904,7 @@ QDataSet
 
 
 ***
-<a name="gamma-double-"></a>
+<a name="gamma(double)"></a>
 # gamma
 gamma( double n ) &rarr; double
 
@@ -2919,7 +2919,7 @@ double
 
 
 ***
-<a name="gamma-java.lang.Object-"></a>
+<a name="gamma(java.lang.Object)"></a>
 # gamma
 gamma( java.lang.Object n ) &rarr; QDataSet
 
@@ -2934,7 +2934,7 @@ QDataSet
 
 
 ***
-<a name="ge-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="ge(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # ge
 ge( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -2949,7 +2949,7 @@ QDataSet
 
 
 ***
-<a name="ge-java.lang.Object-java.lang.Object-"></a>
+<a name="ge(java.lang.Object,java.lang.Object)"></a>
 # ge
 ge( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
@@ -2962,7 +2962,7 @@ QDataSet
 
 
 ***
-<a name="getProperty-org.das2.qds.QDataSet-String-"></a>
+<a name="getProperty(org.das2.qds.QDataSet,String)"></a>
 # getProperty
 getProperty( QDataSet ds, java.lang.String name ) &rarr; java.lang.Object
 
@@ -2978,7 +2978,7 @@ the property or null (None) if the dataset doesn't have the property.
 
 
 ***
-<a name="getQubeDimsForArray-java.lang.Object-"></a>
+<a name="getQubeDimsForArray(java.lang.Object)"></a>
 # getQubeDimsForArray
 getQubeDimsForArray( java.lang.Object arg0 ) &rarr; int[]
 
@@ -2998,7 +2998,7 @@ the n dimensions of each index of the array.
 
 
 ***
-<a name="greaterOf-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="greaterOf(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # greaterOf
 greaterOf( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -3014,7 +3014,7 @@ the bigger of the two, in the units of ds1.
 
 
 ***
-<a name="greaterOf-java.lang.Object-java.lang.Object-"></a>
+<a name="greaterOf(java.lang.Object,java.lang.Object)"></a>
 # greaterOf
 greaterOf( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
@@ -3027,7 +3027,7 @@ QDataSet
 
 
 ***
-<a name="grid-org.das2.qds.QDataSet-"></a>
+<a name="grid(org.das2.qds.QDataSet)"></a>
 # grid
 grid( QDataSet ds ) &rarr; QDataSet
 
@@ -3045,7 +3045,7 @@ rank 2 table.
 <a href='#flatten(org.das2.qds.QDataSet)'>#flatten(org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="gridIrregularY-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="gridIrregularY(org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # gridIrregularY
 gridIrregularY( QDataSet t, QDataSet y, QDataSet z, QDataSet ytags ) &rarr; QDataSet
 
@@ -3065,7 +3065,7 @@ the rank 2 spectrogram.
 
 
 ***
-<a name="gt-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="gt(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # gt
 gt( QDataSet ds1, QDataSet ds2 ) &rarr; QDataSet
 
@@ -3080,7 +3080,7 @@ QDataSet
 
 
 ***
-<a name="gt-java.lang.Object-java.lang.Object-"></a>
+<a name="gt(java.lang.Object,java.lang.Object)"></a>
 # gt
 gt( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
 
@@ -3093,7 +3093,7 @@ QDataSet
 
 
 ***
-<a name="guessLabel-org.das2.qds.QDataSet-"></a>
+<a name="guessLabel(org.das2.qds.QDataSet)"></a>
 # guessLabel
 guessLabel( QDataSet ds ) &rarr; java.lang.String
 
@@ -3107,7 +3107,7 @@ the human-readable label.
 
 
 ***
-<a name="guessLabel-org.das2.qds.QDataSet-String-"></a>
+<a name="guessLabel(org.das2.qds.QDataSet,String)"></a>
 # guessLabel
 guessLabel( QDataSet ds, java.lang.String deft ) &rarr; java.lang.String
 
@@ -3122,7 +3122,7 @@ the human-readable label.
 
 
 ***
-<a name="guessName-org.das2.qds.QDataSet-"></a>
+<a name="guessName(org.das2.qds.QDataSet)"></a>
 # guessName
 guessName( QDataSet ds ) &rarr; java.lang.String
 
@@ -3137,7 +3137,7 @@ the name or null if there is no NAME or LABEL
 
 
 ***
-<a name="guessName-org.das2.qds.QDataSet-String-"></a>
+<a name="guessName(org.das2.qds.QDataSet,String)"></a>
 # guessName
 guessName( QDataSet ds, java.lang.String deft ) &rarr; java.lang.String
 
@@ -3153,7 +3153,7 @@ the name, or deft if there is no NAME or LABEL.
 
 
 ***
-<a name="hanning-org.das2.qds.QDataSet-int-"></a>
+<a name="hanning(org.das2.qds.QDataSet,int)"></a>
 # hanning
 hanning( QDataSet ds, int len ) &rarr; QDataSet
 
@@ -3173,7 +3173,7 @@ data[N,len] with the hanning window applied.
 <a href='#windowFunction(org.das2.qds.ops.Ops.FFTFilterType, int)'>#windowFunction(org.das2.qds.ops.Ops.FFTFilterType, int)</a> <br>
 
 ***
-<a name="hashcodes-org.das2.qds.QDataSet-"></a>
+<a name="hashcodes(org.das2.qds.QDataSet)"></a>
 # hashcodes
 hashcodes( QDataSet ds ) &rarr; QDataSet
 
@@ -3191,7 +3191,7 @@ rank 1 dataset.
 
 
 ***
-<a name="hilbert-org.das2.qds.QDataSet-"></a>
+<a name="hilbert(org.das2.qds.QDataSet)"></a>
 # hilbert
 hilbert( QDataSet ds ) &rarr; QDataSet
 
@@ -3208,7 +3208,7 @@ ds[n,2], complex array
 <a href='#hilbert(org.das2.qds.QDataSet)'>#hilbert(org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="hilbertSciPy-org.das2.qds.QDataSet-"></a>
+<a name="hilbertSciPy(org.das2.qds.QDataSet)"></a>
 # hilbertSciPy
 hilbertSciPy( QDataSet ds ) &rarr; QDataSet
 
@@ -3226,7 +3226,7 @@ ds[n,2], complex array
 <a href='#hilbert(org.das2.qds.QDataSet)'>#hilbert(org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="histogram-org.das2.qds.QDataSet-double-double-double-"></a>
+<a name="histogram(org.das2.qds.QDataSet,double,double,double)"></a>
 # histogram
 histogram( QDataSet ds, double min, double max, double binSize ) &rarr; QDataSet
 
@@ -3246,7 +3246,7 @@ a rank 1 dataset with each bin's count.  DEPEND_0 indicates the bin locations.
 
 
 ***
-<a name="histogram-org.das2.qds.QDataSet-Datum-Datum-Datum-"></a>
+<a name="histogram(org.das2.qds.QDataSet,Datum,Datum,Datum)"></a>
 # histogram
 histogram( QDataSet ds, Datum min, Datum max, Datum binsize ) &rarr; QDataSet
 
@@ -3266,7 +3266,7 @@ a rank 1 dataset with each bin's count.  DEPEND_0 indicates the bin locations.
 
 
 ***
-<a name="histogram-org.das2.qds.QDataSet-String-String-String-"></a>
+<a name="histogram(org.das2.qds.QDataSet,String,String,String)"></a>
 # histogram
 histogram( QDataSet ds, java.lang.String min, java.lang.String max, java.lang.String binsize ) &rarr; QDataSet
 
@@ -3284,7 +3284,7 @@ QDataSet
 
 
 ***
-<a name="histogram-org.das2.qds.QDataSet-int-"></a>
+<a name="histogram(org.das2.qds.QDataSet,int)"></a>
 # histogram
 histogram( QDataSet ds, int binCount ) &rarr; QDataSet
 
@@ -3299,7 +3299,7 @@ QDataSet
 
 
 ***
-<a name="histogram2d-org.das2.qds.QDataSet-org.das2.qds.QDataSet-int[]-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
+<a name="histogram2d(org.das2.qds.QDataSet,org.das2.qds.QDataSet,int[],org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # histogram2d
 histogram2d( QDataSet x, QDataSet y, int[] bins, QDataSet xrange, QDataSet yrange ) &rarr; QDataSet
 
@@ -3329,7 +3329,7 @@ a rank 2 dataset
 <a href='org.das2.qds.util.Reduction#histogram2D(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>org.das2.qds.util.Reduction#histogram2D(org.das2.qds.QDataSet, org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="ifft-org.das2.qds.QDataSet-"></a>
+<a name="ifft(org.das2.qds.QDataSet)"></a>
 # ifft
 ifft( QDataSet ds ) &rarr; QDataSet
 
@@ -3346,7 +3346,7 @@ a rank 2 dataset of complex numbers.
 <a href='Ops#fft(org.das2.qds.QDataSet)'>Ops#fft(org.das2.qds.QDataSet)</a> <br>
 
 ***
-<a name="ifft-org.das2.qds.QDataSet-org.das2.qds.QDataSet-int-ProgressMonitor-"></a>
+<a name="ifft(org.das2.qds.QDataSet,org.das2.qds.QDataSet,int,ProgressMonitor)"></a>
 # ifft
 ifft( QDataSet ds, QDataSet window, int stepFraction, ProgressMonitor mon ) &rarr; QDataSet
 
