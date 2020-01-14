@@ -1,5 +1,6 @@
 <a name="abs-org.das2.qds.QDataSet-"></a>
 # abs
+***
 abs( QDataSet ds1 ) &rarr; QDataSet
 
 element-wise abs.  For vectors, this returns the length of each element.
@@ -19,6 +20,7 @@ dataset with the same geometry
 
 <a name="abs-java.lang.Object-"></a>
 # abs
+***
 abs( java.lang.Object ds1 ) &rarr; QDataSet
 
 promote the list, double, array etc to QDataSet before taking abs.
@@ -32,6 +34,7 @@ the abs in a QDataSet
 
 <a name="accum-org.das2.qds.QDataSet-org.das2.qds.QDataSet-"></a>
 # accum
+***
 accum( QDataSet accumDs, QDataSet ds ) &rarr; QDataSet
 
 return an array that is the running sum of each element in the array,
