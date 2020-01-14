@@ -18,20 +18,7 @@ dataset with the same geometry
 ### See Also:
 <a href='Ops#magnitude(org.das2.qds.QDataSet)'>Ops#magnitude(org.das2.qds.QDataSet)</a> magnitude(ds), which preserves the sign.<br>
 
-***
 <a name="abs(java.lang.Object)"></a>
-# abs
-abs( java.lang.Object ds1 ) &rarr; QDataSet
-
-promote the list, double, array etc to QDataSet before taking abs.
-
-### Parameters:
-ds1 - list, double, array, etc
-
-### Returns:
-the abs in a QDataSet
-
-
 ***
 <a name="accum(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # accum
@@ -51,19 +38,7 @@ the running of each element in the array.
 ### See Also:
 <a href='#diff(org.das2.qds.QDataSet)'>#diff(org.das2.qds.QDataSet)</a> <br>
 
-***
 <a name="accum(java.lang.Object,java.lang.Object)"></a>
-# accum
-accum( java.lang.Object accumDs, java.lang.Object ds ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="accum(org.das2.qds.QDataSet)"></a>
 # accum
@@ -82,19 +57,7 @@ the running of each element in the array.
 ### See Also:
 <a href='#diff(org.das2.qds.QDataSet)'>#diff(org.das2.qds.QDataSet)</a> <br>
 
-***
 <a name="accum(java.lang.Object)"></a>
-# accum
-accum( java.lang.Object ds ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="acos(org.das2.qds.QDataSet)"></a>
 # acos
@@ -109,19 +72,7 @@ ds -
 QDataSet
 
 
-***
 <a name="acos(java.lang.Object)"></a>
-# acos
-acos( java.lang.Object ds ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="add(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # add
@@ -146,23 +97,7 @@ the element-wise sum of the two datasets.
 ### See Also:
 <a href='#addGen(org.das2.qds.QDataSet, org.das2.qds.QDataSet, java.util.Map)'>#addGen(org.das2.qds.QDataSet, org.das2.qds.QDataSet, java.util.Map)</a> addGen, which shows how units are resolved.<br>
 
-***
 <a name="add(java.lang.Object,java.lang.Object)"></a>
-# add
-add( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
-
-add the two datasets which have the compatible geometry and units.
-
-### Parameters:
-ds1 - QDataSet, array, string, scalar argument
-<br>ds2 - QDataSet, array, string, scalar argument with compatible geometry.
-
-### Returns:
-the element-wise sum of the two datasets.
-
-### See Also:
-<a href='#dataset(java.lang.Object)'>#dataset(java.lang.Object)</a> <br>
-
 ***
 <a name="and(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # and
@@ -180,19 +115,7 @@ QDataSet
 ### See Also:
 <a href='#bitwiseAnd(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#bitwiseAnd(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
 
-***
 <a name="and(java.lang.Object,java.lang.Object)"></a>
-# and
-and( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="append(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # append
@@ -253,24 +176,7 @@ ds1 - the first argument
 the result with the same geometry as the pair.
 
 
-***
 <a name="applyBinaryOp(java.lang.Object,java.lang.Object,Ops.BinaryOp)"></a>
-# applyBinaryOp
-applyBinaryOp( java.lang.Object ds1, java.lang.Object ds2, org.das2.qds.ops.Ops.BinaryOp op ) &rarr; MutablePropertyDataSet
-
-As with applyBinaryOp, but promote compatible objects to QDataSet first.
-
-### Parameters:
-ds1 - the first operand
-<br>ds2 - the second operand
-<br>op - binary operation for each pair of elements
-
-### Returns:
-the result with the same geometry as the pair.
-
-### See Also:
-<a href='#dataset(java.lang.Object)'>#dataset(java.lang.Object)</a> <br>
-
 ***
 <a name="applyIndex(org.das2.qds.QDataSet,org.das2.qds.QDataSet,Number)"></a>
 # applyIndex
@@ -308,23 +214,7 @@ data a dataset with the geometry of ds and the units of values.
 <a href='#subset(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#subset(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> subset, which does the same thing.<br>
 <a href='#applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)'>#applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)</a> <br>
 
-***
 <a name="applyIndex(java.lang.Object,org.das2.qds.QDataSet)"></a>
-# applyIndex
-applyIndex( java.lang.Object dso, QDataSet r ) &rarr; WritableDataSet
-
-apply the indeces
-
-### Parameters:
-dso - values to return, a rank 1, N-element dataset.
-<br>r - the indices.
-
-### Returns:
-data a dataset with the geometry of ds and the units of values.
-
-### See Also:
-<a href='#applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)'>#applyIndex(org.das2.qds.QDataSet, int, org.das2.qds.QDataSet)</a> <br>
-
 ***
 <a name="applyIndex(org.das2.qds.QDataSet,int,org.das2.qds.QDataSet)"></a>
 # applyIndex
@@ -359,22 +249,7 @@ ds1 - the argument
 the result the the same geometry.
 
 
-***
 <a name="applyUnaryOp(java.lang.Object,Ops.UnaryOp)"></a>
-# applyUnaryOp
-applyUnaryOp( java.lang.Object ds1, org.das2.qds.ops.Ops.UnaryOp op ) &rarr; MutablePropertyDataSet
-
-apply the unary operation (such as "cos") to the dataset.
- DEPEND_[0-3] is propagated.
-
-### Parameters:
-ds1 - the argument which can be converted to a dataset.
-<br>op - the operation for each element.
-
-### Returns:
-the result the the same geometry.
-
-
 ***
 <a name="asin(org.das2.qds.QDataSet)"></a>
 # asin
@@ -389,19 +264,7 @@ ds -
 QDataSet
 
 
-***
 <a name="asin(java.lang.Object)"></a>
-# asin
-asin( java.lang.Object ds ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="atan(org.das2.qds.QDataSet)"></a>
 # atan
@@ -416,19 +279,7 @@ ds -
 QDataSet
 
 
-***
 <a name="atan(java.lang.Object)"></a>
-# atan
-atan( java.lang.Object ds ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="atan2(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # atan2
@@ -446,19 +297,7 @@ y - the y values
 angles between -PI and PI
 
 
-***
 <a name="atan2(java.lang.Object,java.lang.Object)"></a>
-# atan2
-atan2( java.lang.Object dsy, java.lang.Object dsx ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="autoHistogram(org.das2.qds.QDataSet)"></a>
 # autoHistogram
@@ -526,19 +365,7 @@ ds1 -
 bit-wise AND.
 
 
-***
 <a name="bitwiseAnd(java.lang.Object,java.lang.Object)"></a>
-# bitwiseAnd
-bitwiseAnd( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="bitwiseOr(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # bitwiseOr
@@ -555,19 +382,7 @@ ds1 -
 bit-wise OR.
 
 
-***
 <a name="bitwiseOr(java.lang.Object,java.lang.Object)"></a>
-# bitwiseOr
-bitwiseOr( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="bitwiseXor(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # bitwiseXor
@@ -586,19 +401,7 @@ ds1 -
 bit-wise XOR.
 
 
-***
 <a name="bitwiseXor(java.lang.Object,java.lang.Object)"></a>
-# bitwiseXor
-bitwiseXor( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="buckshotInterpolate(org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # buckshotInterpolate
@@ -811,19 +614,7 @@ ds1 -
 QDataSet
 
 
-***
 <a name="ceil(java.lang.Object)"></a>
-# ceil
-ceil( java.lang.Object x ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="chirp(org.das2.qds.QDataSet,Datum,Datum,Datum)"></a>
 # chirp
@@ -1169,19 +960,7 @@ a dataset length m+n.
 <a href='#merge(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#merge(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> merge(ds1,ds2), which will interleave to preserve monotonic.<br>
 <a href='#append(org.das2.qds.QDataSet, org.das2.qds.QDataSet)'>#append(org.das2.qds.QDataSet, org.das2.qds.QDataSet)</a> <br>
 
-***
 <a name="concatenate(java.lang.Object,java.lang.Object)"></a>
-# concatenate
-concatenate( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="contour(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # contour
@@ -1200,19 +979,7 @@ tds - rank 2 table
 QDataSet
 
 
-***
 <a name="contour(java.lang.Object,java.lang.Object)"></a>
-# contour
-contour( java.lang.Object tds, java.lang.Object vv ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="convertPropertyValue(org.das2.qds.QDataSet,String,java.lang.Object)"></a>
 # convertPropertyValue
@@ -1347,19 +1114,7 @@ QDataSet
 <a href='#signum'>#signum</a> <br>
 <a href='#negate'>#negate</a> <br>
 
-***
 <a name="copysign(java.lang.Object,java.lang.Object)"></a>
-# copysign
-copysign( java.lang.Object x, java.lang.Object y ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="cos(org.das2.qds.QDataSet)"></a>
 # cos
@@ -1374,19 +1129,7 @@ ds -
 QDataSet
 
 
-***
 <a name="cos(java.lang.Object)"></a>
-# cos
-cos( java.lang.Object ds ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="cosh(org.das2.qds.QDataSet)"></a>
 # cosh
@@ -1401,19 +1144,7 @@ ds -
 QDataSet
 
 
-***
 <a name="cosh(java.lang.Object)"></a>
-# cosh
-cosh( java.lang.Object ds ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="createEvent(String,int,String)"></a>
 # createEvent
@@ -1829,19 +1560,7 @@ yy - rank 1 dataset
 dataset
 
 
-***
 <a name="detrend(java.lang.Object,int)"></a>
-# detrend
-detrend( java.lang.Object yy, int size ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="diff(org.das2.qds.QDataSet)"></a>
 # diff
@@ -1861,19 +1580,7 @@ a rank 1 dataset with N-1 elements.
 ### See Also:
 <a href='#accum(org.das2.qds.QDataSet)'>#accum(org.das2.qds.QDataSet)</a> <br>
 
-***
 <a name="diff(java.lang.Object)"></a>
-# diff
-diff( java.lang.Object ds ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="dimensionCount(org.das2.qds.QDataSet)"></a>
 # dimensionCount
@@ -2013,19 +1720,7 @@ ds1 -
 QDataSet
 
 
-***
 <a name="div(java.lang.Object,java.lang.Object)"></a>
-# div
-div( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="divide(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # divide
@@ -2043,19 +1738,7 @@ ds1 - the numerator
 the ds1/ds2
 
 
-***
 <a name="divide(java.lang.Object,java.lang.Object)"></a>
-# divide
-divide( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="divp(org.das2.qds.QDataSet,org.das2.qds.QDataSet)"></a>
 # divp
@@ -2073,19 +1756,7 @@ ds1 -
 QDataSet
 
 
-***
 <a name="divp(java.lang.Object,java.lang.Object)"></a>
-# divp
-divp( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="ellipse(double,double)"></a>
 # ellipse
@@ -2155,22 +1826,7 @@ ds1 - rank n dataset
 rank n or m dataset.
 
 
-***
 <a name="eq(java.lang.Object,java.lang.Object)"></a>
-# eq
-eq( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
-
-element-wise equality test, converting arguments as necessary to
- like units.  These datasets can be nominal data as well.
-
-### Parameters:
-ds1 - 
-<br>ds2 - 
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="equalProperties(java.util.Map,java.util.Map)"></a>
 # equalProperties
@@ -2238,20 +1894,7 @@ ds - the dataset
 dataset of the same geometry
 
 
-***
 <a name="exp(java.lang.Object)"></a>
-# exp
-exp( java.lang.Object ds1 ) &rarr; QDataSet
-
-convert array, list, double, etc to QDataSet and return exp(d)
-
-### Parameters:
-ds1 - requires this be implemented
-
-### Returns:
-exp(ds1)
-
-
 ***
 <a name="exp10(org.das2.qds.QDataSet)"></a>
 # exp10
@@ -2266,19 +1909,7 @@ ds -
 QDataSet
 
 
-***
 <a name="exp10(java.lang.Object)"></a>
-# exp10
-exp10( java.lang.Object ds1 ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="expandToFillGaps(org.das2.qds.QDataSet)"></a>
 # expandToFillGaps
@@ -2345,19 +1976,7 @@ ds -
 QDataSet
 
 
-***
 <a name="expm1(java.lang.Object)"></a>
-# expm1
-expm1( java.lang.Object ds ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="extent(org.das2.qds.QDataSet)"></a>
 # extent
@@ -2703,19 +2322,7 @@ uu - rank 1 monotonically increasing dataset, non-repeating, containing no fill 
 rank N dataset with the same geometry as vv.  It will have DEPEND_0=vv when vv is rank 1.
 
 
-***
 <a name="findex(java.lang.Object,java.lang.Object)"></a>
-# findex
-findex( java.lang.Object x, java.lang.Object y ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="findgen(int)"></a>
 # findgen
@@ -2847,19 +2454,7 @@ ds1 -
 QDataSet
 
 
-***
 <a name="floor(java.lang.Object)"></a>
-# floor
-floor( java.lang.Object ds1 ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="fltarr(int)"></a>
 # fltarr
@@ -2948,19 +2543,7 @@ ds1 -
 QDataSet
 
 
-***
 <a name="ge(java.lang.Object,java.lang.Object)"></a>
-# ge
-ge( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="getProperty(org.das2.qds.QDataSet,String)"></a>
 # getProperty
@@ -3013,19 +2596,7 @@ ds1 -
 the bigger of the two, in the units of ds1.
 
 
-***
 <a name="greaterOf(java.lang.Object,java.lang.Object)"></a>
-# greaterOf
-greaterOf( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="grid(org.das2.qds.QDataSet)"></a>
 # grid
@@ -3079,19 +2650,7 @@ ds1 -
 QDataSet
 
 
-***
 <a name="gt(java.lang.Object,java.lang.Object)"></a>
-# gt
-gt( java.lang.Object ds1, java.lang.Object ds2 ) &rarr; QDataSet
-
-
-
-### Parameters:
-
-### Returns:
-QDataSet
-
-
 ***
 <a name="guessLabel(org.das2.qds.QDataSet)"></a>
 # guessLabel
