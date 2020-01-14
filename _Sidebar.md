@@ -52,3 +52,4 @@ Table Of Contents
 ## Managing Autoplot's Data Cache
 
 # [Scripting](scripting)
+# [Scripting Reference](ScriptingReference)
