@@ -15,6 +15,6 @@ of these schemes.
 | spectrogram | rank==2 or rank==3<br>not a bundle | spectrogram |
 | complex spectrogram | rank==3<br>not a bundle | spectrogram |
 | vector time series | time series<br>rank==2<br>isQube<br>each component has same units | series by unbundling | color scatter
-| composite image | rank==3<br>isQube<br>DEPEND_0 is missing or uniform<br>DEPEND_1 is missing or uniform | RGBImageRenderer
+| composite image | rank==3<br>isQube<br>DEPEND_0 is missing or uniform<br>DEPEND_1 is missing or uniform<br>isQube<br>length(0,0)=3 or length(0,0)=4 | RGBImageRenderer
 
 
