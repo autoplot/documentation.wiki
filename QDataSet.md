@@ -14,7 +14,9 @@ of these schemes.
 | time series | has DEPEND_0<br>DEPEND_0 units are time locations | many |
 | spectrogram | rank==2 or rank==3<br>not a bundle | spectrogram |
 | complex spectrogram | rank==3<br>not a bundle | spectrogram |
-| vector time series | time series<br>rank==2<br>isQube<br>each component has same units | series by unbundling | color scatter
+| vector time series | time series<br>rank==2<br>isQube<br>each component has same units | series by unbundling | color scatter | rank==2<br>length(0)=3 | color scatter |
+| events list | rank==2<br>bundle<br>length(0)==3 or length(0)==4 | events bar
+| events list with colors | rank==2<br>bundle<br>length(0)==4 | events bar
 | composite image | rank==3<br>isQube<br>DEPEND_0 is missing or uniform<br>DEPEND_1 is missing or uniform<br>isQube<br>length(0,0)=3 or length(0,0)=4 | RGBImageRenderer
 
 
