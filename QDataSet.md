@@ -8,8 +8,11 @@ of these schemes.
 |:--|:--|:--|
 | datum range | rank==1<br>length()==2<br>not a bundle | None
 | bounding box | rank==2<br>length()==2<br>length(1)==2 | None
-| rank 2 waveform | rank==2<br>has depend_0 which is the base time for each waveform<br>has depend_1 which are the offsets | series<br>huge scatter
-
+| rank 2 waveform | rank==2<br>has depend_0 which is the base time for each waveform<br>has depend_1 which are the offsets<br>depend_1 units are offset of depend_0 units | series<br>huge scatter
+| rank 3 waveform | rank==3<br>each slice is rank 2 waveform | series<br>huge scatter
+| rank 2 waveform rank 2 offsets | like rank 2 waveform, but depend_1 is rank 2. | series
+| time series | has DEPEND_0<br>DEPEND_0 units are time locations | many
+| vector time series | time series<br>rank==2<br> | series by unbundling
 
 
 
