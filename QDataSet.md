@@ -12,7 +12,9 @@ of these schemes.
 | rank 3 waveform | rank==3<br>each slice is rank 2 waveform | series<br>huge scatter | 
 | rank 2 waveform rank 2 offsets | like rank 2 waveform, but depend_1 is rank 2. | series |
 | time series | has DEPEND_0<br>DEPEND_0 units are time locations | many |
-| vector time series | time series<br>rank==2<br>isQube<br>each component has same units | series by unbundling |
-| composite image | rank==3<br>isQube<br>DEPEND_0 is missing or uniform<br>DEPEND_1 is missing or uniform | RBGImageRenderer |
+| spectrogram | rank==2 or rank==3<br>not a bundle | spectrogram |
+| complex spectrogram | rank==3<br>not a bundle | spectrogram |
+| vector time series | time series<br>rank==2<br>isQube<br>each component has same units | series by unbundling | color scatter
+| composite image | rank==3<br>isQube<br>DEPEND_0 is missing or uniform<br>DEPEND_1 is missing or uniform | 
 
 
