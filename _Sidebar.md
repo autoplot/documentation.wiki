@@ -8,7 +8,6 @@ Table Of Contents
 # [Getting Started](help#Getting-Started)
 ## [Bookmarks](help#Bookmarks)
 ## [Navigation](help#Navigation)
-
 ### zoom in
 ### undo
 ## URIs that Point to Data Files
@@ -50,6 +49,10 @@ Table Of Contents
 ## Caching
 ## Autoranging
 ## Managing Autoplot's Data Cache
+
+# QDataSet Data Model
+## QDataSet Overview
+## Schemes
 
 # [Scripting](scripting)
 # [Scripting Reference](ScriptingReference)
