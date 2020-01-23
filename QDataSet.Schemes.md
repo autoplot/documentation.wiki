@@ -4,10 +4,18 @@ and the properties they have.  See
 https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/QDataSet/src/org/das2/qds/examples/Schemes.java which has codes demonstrating schemes and tests to see if a QDataSet satisfies a scheme.  This section is a table
 of these schemes.
 
-| **Scheme Name** | Properties | Render Types
-|:--|:--|:--|
-| datum range | rank==1<br>length()==2<br>not a bundle | None | 
-| bounding box | rank==2<br>length()==2<br>length(1)==2 | None |
+### Datum
+rank==0<br>
+<em>No renderers support this form.</em>
+
+### Datum Range
+rank==1<br>length()==2<br>not a bundle 
+<em>No renderers support this form.</em>
+
+### Bounding Box 
+rank==2<br>length()==2<br>length(1)==2 
+<em>No renderers support this form.</em>
+
 | rank 2 waveform | rank==2<br>has depend_0 which is the base time for each waveform<br>has depend_1 which are the offsets<br>depend_1 units are offset of depend_0 units | series<br>huge scatter |
 | rank 3 waveform | rank==3<br>each slice is rank 2 waveform | series<br>huge scatter | 
 | rank 2 waveform rank 2 offsets | like rank 2 waveform, but depend_1 is rank 2. | series |
