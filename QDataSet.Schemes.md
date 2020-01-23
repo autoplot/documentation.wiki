@@ -16,15 +16,57 @@ rank==1<br>length()==2<br>not a bundle
 rank==2<br>length()==2<br>length(1)==2 
 <em>No renderers support this form.</em>
 
-| rank 2 waveform | rank==2<br>has depend_0 which is the base time for each waveform<br>has depend_1 which are the offsets<br>depend_1 units are offset of depend_0 units | series<br>huge scatter |
-| rank 3 waveform | rank==3<br>each slice is rank 2 waveform | series<br>huge scatter | 
-| rank 2 waveform rank 2 offsets | like rank 2 waveform, but depend_1 is rank 2. | series |
-| time series | has DEPEND_0<br>DEPEND_0 units are time locations | many |
-| spectrogram | rank==2 or rank==3<br>not a bundle | spectrogram |
-| complex spectrogram | rank==3<br>not a bundle | spectrogram |
-| vector time series | time series<br>rank==2<br>isQube<br>each component has same units | series by unbundling | color scatter | rank==2<br>length(0)=3 | color scatter |
-| events list | rank==2<br>bundle<br>length(0)==3 or length(0)==4 | events bar
-| events list with colors | rank==2<br>bundle<br>length(0)==4 | events bar
-| composite image | rank==3<br>isQube<br>DEPEND_0 is missing or uniform<br>DEPEND_1 is missing or uniform<br>isQube<br>length(0,0)=3 or length(0,0)=4 | RGBImageRenderer
+### rank 2 waveform 
+rank==2<br>has depend_0 which is the base time for each waveform<br>has depend_1 which are the offsets<br>depend_1 units are offset of depend_0 units
+
+series<br>huge scatter
+
+### rank 3 waveform 
+rank==3<br>each slice is rank 2 waveform 
+
+series<br>huge scatter
+
+### rank 2 waveform rank 2 offsets 
+like rank 2 waveform, but depend_1 is rank 2. 
+
+series
+
+### time series 
+has DEPEND_0<br>DEPEND_0 units are time locations
+
+Almost any render plots this form, exclusions include PitchAngleDistributionRenderer
+
+### spectrogram 
+rank==2 or rank==3<br>not a bundle 
+
+spectrogram 
+
+### complex spectrogram 
+rank==3<br>not a bundle | spectrogram |
+
+### vector time series 
+time series<br>rank==2<br>isQube<br>each component has same units 
+
+series by unbundling 
+
+### color scatter 
+rank==2<br>length(0)=3 
+
+color scatter
+
+### events list 
+rank==2<br>bundle<br>length(0)==3 or length(0)==4 
+events bar
+
+### events list with colors 
+rank==2<br>bundle<br>length(0)==4 
+
+events bar
+
+### composite image 
+rank==3<br>isQube<br>DEPEND_0 is missing or uniform<br>DEPEND_1 is missing or uniform<br>isQube<br>length(0,0)=3 or length(0,0)=4 
+
+RGBImageRenderer
+Spectrogram by slicing
 
 
