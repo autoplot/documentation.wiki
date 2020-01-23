@@ -73,7 +73,11 @@ rank==2<br>bundle<br>length(0)==4
 events bar
 
 ### composite image 
-rank==3<br>isQube<br>DEPEND_0 is missing or uniform<br>DEPEND_1 is missing or uniform<br>isQube<br>length(0,0)=3 or length(0,0)=4 
+rank==3<br>
+isQube<br>
+DEPEND_0 is missing or uniform<br>
+DEPEND_1 is missing or uniform<br>
+length(0,0)=3 or length(0,0)=4 
 
 RGBImageRenderer
 Spectrogram by slicing
