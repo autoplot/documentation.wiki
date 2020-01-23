@@ -38,7 +38,7 @@ series
 ### time series 
 has DEPEND_0<br>DEPEND_0 units are time locations
 
-Almost any render plots this form, exclusions include PitchAngleDistributionRenderer
+Almost any render plots this form, exceptions include PitchAngleDistributionRenderer
 
 ### spectrogram 
 <img src='http://jfaden.net/~jbf/autoplot/renderings/SimpleBinnedData2D.png' align='right'>
