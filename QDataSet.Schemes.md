@@ -7,11 +7,13 @@ https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/QDataSet/src/or
 rank==0<br>
 
 <em>No renderers support this form.</em>
+There is a Java object "Datum" for this type which is typically used.
 
 ### Datum Range
 rank==1<br>length()==2<br>not a bundle 
 
 <em>No renderers support this form.</em>
+There is a Java object "DatumRange" for this type which is typically used.
 
 ### Bounding Box 
 rank==2<br>length()==2<br>length(1)==2 
