@@ -68,8 +68,10 @@ rank==2<br>bundle<br>length(0)==3 or length(0)==4
 events bar
 
 ### events list with colors 
-<img src='https://github.com/autoplot/documentation/blob/master/20200123_191030_sm.png' align='right'>
+<img src='https://github.com/autoplot/documentation/blob/master/20200123_191030_sm.png' align='right' alt='vap+dat:http://autoplot.org/autoplot/data/event/events.dat'>
 rank==2<br>bundle<br>length(0)==4 
+
+Example URI: vap+dat:http://autoplot.org/autoplot/data/event/events.dat
 
 events bar
 
