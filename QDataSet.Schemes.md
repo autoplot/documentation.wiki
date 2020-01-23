@@ -1,8 +1,7 @@
 # QDataSet Schemes
 QDataSet uses "Duck Typing", which is to say if it looks like a duck, it's a duck.  There's no strong typing which asserts that a QDataSet can only be interpreted in some way.  This section attempts to enumerate different types
 and the properties they have.  See 
-https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/QDataSet/src/org/das2/qds/examples/Schemes.java which has codes demonstrating schemes and tests to see if a QDataSet satisfies a scheme.  This section is a table
-of these schemes.
+https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/QDataSet/src/org/das2/qds/examples/Schemes.java which has codes demonstrating schemes and tests to see if a QDataSet satisfies a scheme.  Here is a list of schemes, which can be link targets elsewhere.
 
 ### Datum
 rank==0<br>
