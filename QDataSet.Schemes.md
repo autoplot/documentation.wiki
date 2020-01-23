@@ -6,14 +6,17 @@ of these schemes.
 
 ### Datum
 rank==0<br>
+
 <em>No renderers support this form.</em>
 
 ### Datum Range
 rank==1<br>length()==2<br>not a bundle 
+
 <em>No renderers support this form.</em>
 
 ### Bounding Box 
 rank==2<br>length()==2<br>length(1)==2 
+
 <em>No renderers support this form.</em>
 
 ### rank 2 waveform 
@@ -42,7 +45,9 @@ rank==2 or rank==3<br>not a bundle
 spectrogram 
 
 ### complex spectrogram 
-rank==3<br>not a bundle | spectrogram |
+rank==3<br>not a bundle 
+
+spectrogram
 
 ### vector time series 
 time series<br>rank==2<br>isQube<br>each component has same units 
