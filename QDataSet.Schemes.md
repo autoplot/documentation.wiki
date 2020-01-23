@@ -84,6 +84,6 @@ Spectrogram by slicing
 
 ### rank 2 bundle data set
 BUNDLE_1 is a dataset containing a description of each column.<br>
-suppose BUNDLE_1 is called bds.
-bds.property(QDataSet.TITLE,0) is the title of the first dataset.
+suppose BUNDLE_1 is called bds.<br>
+bds.property(QDataSet.TITLE,0) is the title of the first dataset.<br>
 bds.property(QDataSet.UNITS,0) is the units property.
