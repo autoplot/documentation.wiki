@@ -52,7 +52,7 @@ Table Of Contents
 
 # QDataSet Data Model
 ## QDataSet Overview
-## Schemes
+## [Schemes](QDataSet.Schemes)
 
 # [Scripting](scripting)
 # [Scripting Reference](ScriptingReference)
