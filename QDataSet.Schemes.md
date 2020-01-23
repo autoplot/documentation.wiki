@@ -56,6 +56,8 @@ time series<br>rank==2<br>isQube<br>each component has same units
 series by unbundling 
 
 ### color scatter 
+<img http://jfaden.net/~jbf/autoplot/renderings/XYZData.png align='right'>
+
 rank==2<br>length(0)=3 
 
 color scatter
