@@ -46,8 +46,8 @@ rank==2 or rank==3<br>not a bundle
 
 spectrogram 
 
-<hr>
 ### complex spectrogram 
+
 rank==3<br>
 zeroth index is a "join" which just connects one or more simple spectrograms.
 
