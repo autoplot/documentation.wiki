@@ -41,8 +41,7 @@ has DEPEND_0<br>DEPEND_0 units are time locations
 Almost any render plots this form, exceptions include PitchAngleDistributionRenderer
 
 ### spectrogram 
-![spectrogram](spectrogram.png)
-<img src='http://jfaden.net/~jbf/autoplot/renderings/SimpleBinnedData2D.png' align='right'>
+<img src='https://github.com/autoplot/documentation/blob/master/small_spectrogram.png' align='right'>
 rank==2 or rank==3<br>not a bundle 
 
 spectrogram 
