@@ -43,7 +43,7 @@ Table Of Contents
 
 # Advanced Topics
 ## Granny Strings 
-## Colors
+## [Colors](colors)
 ## [Layout](layout)
 ## TimeSeriesBrowse and other Capabilities
 ## Events Lists
