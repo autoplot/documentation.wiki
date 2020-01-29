@@ -44,6 +44,7 @@ Table Of Contents
 # Advanced Topics
 ## Granny Strings 
 ## Colors
+## [Layout](layout)
 ## TimeSeriesBrowse and other Capabilities
 ## Events Lists
 ## Caching
