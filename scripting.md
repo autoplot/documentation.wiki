@@ -130,11 +130,11 @@ r=where(ds.gt(1e5))
 plot(ds[r],title='My Data')
 ~~~~~
 
-The first line loads the data into the variable "ds" using the monitor.  When a
-script is run, a number of variables are already defined, like monitor which is
-a device for providing progress feedback.  The variable ds is a QDataSet, which
-is like an array in any other language, but can also carry metadata and also
-contains the time tags.
+The first line loads the data into the variable "ds" using the variable monitor
+to provide a way to get progress feedback.  When a script is run, a number of 
+variables are already defined, like monitor.  The variable ds is a QDataSet, 
+which is like an array in any other language, but can also carry metadata and 
+also contains the time tags.
 
 The second line uses the "where" command, which is much like the IDL where 
 command, to return a list of indices showing where the condition is true.  Note
