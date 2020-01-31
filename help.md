@@ -10,7 +10,7 @@ This document is intended to introduce scientists to the software and go over it
 # Installation
 Autoplot can be found at http://autoplot.org/latest/.  It is typically started with Java's WebStart, where clicking on the "Start Autoplot" link will download and start the application after security risk dialogs are confirmed.  Development releases with new features and bug fixes are made about once a week.  Though each release is tested using a suite of automatic tests, these development releases may contain new bugs which could interfere use, and should not be used in production environments. Production-quality releases have been more thoroughly tested, and made monthly.
 
-WebStart has been end-of-lifed by Oracle and other methods are often used.  
+WebStart has been "end-of-life'd" by Oracle and other methods are often used.  
 
 On Macs, a .dmg file which contains the Autoplot release and a bundled version of the Java Runtime Environment is used.  This 70Mb download is signed and should run on macs.
 

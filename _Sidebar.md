@@ -8,7 +8,6 @@ Table Of Contents
 # [Getting Started](help#Getting-Started)
 ## [Bookmarks](help#Bookmarks)
 ## [Navigation](help#Navigation)
-
 ### zoom in
 ### undo
 ## URIs that Point to Data Files
@@ -44,11 +43,17 @@ Table Of Contents
 
 # Advanced Topics
 ## Granny Strings 
-## Colors
+## [Colors](colors)
+## [Layout](layout)
 ## TimeSeriesBrowse and other Capabilities
 ## Events Lists
 ## Caching
 ## Autoranging
 ## Managing Autoplot's Data Cache
 
+# QDataSet Data Model
+## QDataSet Overview
+## [Schemes](QDataSet.Schemes)
+
 # [Scripting](scripting)
+# [Scripting Reference](ScriptingReference)
