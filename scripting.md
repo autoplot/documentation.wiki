@@ -362,9 +362,10 @@ local directory or a web directory, it all looks the same to Autoplot as it
 requests files for plotting.  (Remote files are downloaded and stored in the
 autoplot_data/fscache area, transparently.)  GitLabs instances are appealing for
 this use because they are widely used, easily understood, and can be edited 
-directly.  (Note GitHub is a GitLabs instance.)  Autoplot supports GitLabs 
-instances, knowing for example "raw" must be added to the URL to download the 
-file.  
+directly.  (Note GitHub is a GitLabs instance.)  Two scientists can collaborate
+using the same script, making changes which are trivially seen by both.  
+Autoplot supports GitLabs instances, knowing for example "raw" must be added to 
+the URL to download the file.  
 
 Presently GitLabs instances are not detected automatically, and within the
 code of Autoplot there is a list of the few supported instances.  This will 
