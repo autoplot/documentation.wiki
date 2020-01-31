@@ -350,6 +350,28 @@ create a screenshot.  It can also contain a "getDataSet" call to a .jyds file as
 well.  A .vap file can contain references to a .jyds file (to load data), but it
 will not be able to use a .jy script.  
 
+# Using GitHub (and GitLabs) to Store and Serve Scripts
+Autoplot tries to work "in the web" so that people at different institutions can
+share vap files that grab files from web sites and no one thinks about where to
+download data before getting to analysis.  To facilitate this, special support
+for GitHub and GitLabs instances has been added, and scripts can be served from
+these, along with .vap files.
+
+Autoplot does this by interacting with a FileSystem interface.  Whether it's a
+local directory or a web directory, it all looks the same to Autoplot as it 
+requests files for plotting.  (Remote files are downloaded and stored in the
+autoplot_data/fscache area, transparently.)  GitLabs instances are appealing for
+this use because they are widely used, easily understood, and can be edited 
+directly.  (Note GitHub is a GitLabs instance.)  Autoplot supports GitLabs 
+instances, knowing for example "raw" must be added to the URL to download the 
+file.  
+
+Presently GitLabs instances are not detected automatically, and within the
+code of Autoplot there is a list of the few supported instances.  This will 
+soon be resolved, but for now groups must request by email that a GitLabs 
+instance be added.  Also, only public projects are supported.  This too may 
+change, as groups request the feature.
+
 # Examples of .jy scripts
 Autoplot is able to load resources from GitHub, and one area has been set up to 
 contain hundreds of example scripts.  The GitHub site 
