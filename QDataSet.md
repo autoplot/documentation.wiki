@@ -4,5 +4,4 @@ There should be a section talking about these three data types handled.  Stevens
 * A "simple bundle" is a rank 2 dataset having nominal data for DEPEND_1.  Note there is "bundle data set" which allows for bundling complex data, with metadata attached to each bundled data set.
 
 ### Schemes
-QDataSet uses "Duck Typing", which is to say if it looks like a duck, it's a duck.  There's no strong typing which asserts that a QDataSet can only be interpreted in some way.  This section attempts to enumerate different types
-and the properties they have.  See [QDataSet.Schemes](QDataSet.Schemes) for an enumeration of types.
+QDataSet uses "Duck Typing", which is to say if it looks like a duck, it's a duck.  There's no strong typing which asserts that a QDataSet can only be interpreted in some way.  The page [QDataSet.Schemes](QDataSet.Schemes) attempts to enumerate different types and the properties they have. 
