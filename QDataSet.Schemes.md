@@ -54,6 +54,7 @@ zeroth index is a "join" which just connects one or more simple spectrograms.
 spectrogram
 
 ### vector time series 
+<img src='http://jfaden.net/~jbf/autoplot/renderings/VectorTimeSeriesSm.png' align='right'>
 time series<br>rank==2<br>isQube<br>each component has same units 
 
 series by unbundling 
