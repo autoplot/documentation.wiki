@@ -29,5 +29,16 @@ plot( 3, 'vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=N1800&timerange=Oct+2016', title='Den
 ~~~~~
 Note, reset() returns to the original state, and often scripts start with a reset() command.
 
+### Arbitrary position
+One can directly position plots on the canvas using xpos and ypos keywords.  These are like normalized
+coordinates, but also have offsets allowing room for labels.
+
+~~~~~
+plot( 'vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=Oct+2016', xpos='20%,80%', ypos='0%,40%-2em' )
+plot( 'vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=Oct+2016', xpos='20%,50%-2em', ypos='0%,40%-2em' )
+plot( 'vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=Oct+2016', xpos='50%+2em,80%', ypos='40%+2em,100%' )
+~~~~~
+
+
 ## Keywords (also known as named parameters)
 Jython name/value pairs allow control over how the data is plotted.
