@@ -116,7 +116,7 @@ of commonly used commands to introduce scripting.
 |where|return indeces where the condition is true|`r=where(ds.gt(1e5))`|
 |sum|return the sum of the data|`print(sum(ds[where(ds.gt(1e5))]))`|
 |reduceMax|return the maximum value found in rows of the dataset|`plot(reduceMax(ds,1))`|
-|synchronize|synchronize data to the same timetags by finding nearest neighbors|(ds1,ds2)=synchronize(ds0,(ds1,ds2))|
+|synchronize|synchronize data to the same timetags by finding nearest neighbors|`(ds1,ds2)=synchronize(ds0,(ds1,ds2))`|
 
 You can try each of these commands interactively in the log console at the "AP>"
 prompt, or
