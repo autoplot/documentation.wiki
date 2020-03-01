@@ -70,6 +70,7 @@ For times, one can say, as examples: "+4hr" will place a tick every four hours, 
 special string for the autoranging.  Some examples include:
 * includeZero=T
 * widths=100,1000,10000 to constrain the width to one of the options.
+These can be ampersand-delimited to combine hints, like so: yautoRangeHints='includeZero=T&widths=100,1000'
 ### [xy]scale
 * data-to-pixel ratio.
 ### renderType
