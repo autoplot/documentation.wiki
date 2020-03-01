@@ -45,6 +45,12 @@ Jython name/value pairs allow control over how the data is plotted.
 
 ### color 
 named color, RBG value, or Color enumeration.  Examples include 'DarkRed', '0x00FF00', and Color.GREEN.
+| command | description |
+| ------ | ------ |
+| 'DarkRed' | One of 140 or so <a href='https://en.wikipedia.org/wiki/X11_color_names'>X11 Named Colors</a> |
+| 0x00FF00 | RRGGBB in hexadecimal. | 
+| Color.GREEN | color object |
+
 ### symbolSize 
 the size of the symbols, in pixels roughly, of the symbols.
 ### lineThick 
