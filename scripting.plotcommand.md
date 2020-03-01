@@ -42,3 +42,47 @@ plot( 'vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=Oct+2016', xpos='50%+2
 
 ## Keywords (also known as named parameters)
 Jython name/value pairs allow control over how the data is plotted.
+
+### color 
+named color, RBG value, or Color enumeration.  Examples include 'DarkRed', '0x00FF00', and Color.GREEN.
+### symbolSize 
+the size of the symbols, in pixels roughly, of the symbols.
+### lineThick 
+the thickness of the connecting lines, in pixels.
+### lineStyle 
+enumeration of values, one of: solid,none,dotfine,dashfine
+### symbol 
+the plot symbol, one of: dots triangles cross
+### symbolFill 
+the method for filling or not filling the symbol center, one of 'none', 'solid', or 'outline'. (Note this is not saved in .vap files.)
+### legendLabel 
+label for the legend box.
+### title 
+title for the plot
+### [xyz]title
+axis labels.
+### [xyz]range  
+axis ranges, e.g. '0 to 50' or '2016-01-01'
+### [xyz]tickValues
+values to use for tick positions.  Use array of strings for times.  "+20" will place a tick every twenty units.
+For times, one can say, as examples: "+4hr" will place a tick every four hours, also "+5days" and "5yr"
+### [xyz]autoRangeHints 
+special string for the autoranging.  Some examples include:
+* includeZero=T
+* widths=100,1000,10000 to constrain the width to one of the options.
+### [xy]scale
+* data-to-pixel ratio.
+### renderType
+This explicitly sets the renderType, to one of the values: scatter, colorScatter, series, nnSpectrogram, spectrogram, contour, fillToZero, stairSteps, hugeScatter, polar, bounds, digital, stackedHistogram.  Further,
+and to support custom render types, a greater than symbol can be used to pass a control string to the 
+renderer code.  For example, "spectrogram>colortable=red_white_blue"
+### xpos 
+override horizontal position of plot, eg. '50%+1em,100%-2em'
+### ypos 
+override vertical position of plot, eg. '0%+1em,25%-2em', 0 is top
+### row
+the row or rowId of the row to use.
+### column
+the column or columnId of the column to use.
+### [xy]drawTickLabels 
+False turns off the x or y tick labels for the plot
