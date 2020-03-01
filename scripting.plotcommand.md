@@ -6,9 +6,9 @@ create any of Autoplot's render types, such as spectrograms and lineplots.
 
 ## Basic Usage
 
-| header | header |
+| command | description |
 | ------ | ------ |
-| `plot( uri, title='my plot' )` | plot the URI, just as if it were entered in the address bar.  Title is reset. |
+| `plot( uri, title='my plot' )` | plot the URI, just as if it were entered in the address bar.<br>Title is reset. |
 | `plot( ds, title='my plot' )` | plot the data in the symbol "ds" | 
 
 
