@@ -11,6 +11,23 @@ create any of Autoplot's render types, such as spectrograms and lineplots.
 | `plot( uri, title='my plot' )` | plot the URI held in the string "uri", just <br>as if it were entered in the address bar.<br>Title is reset. |
 | `plot( ds, title='my plot' )` | plot the data in the symbol "ds" | 
 
+### Position by index
+One can quickly create a plot containing multiple plots by including an integer position for the first argument:
+~~~~~
+plot( 0, 'vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=Oct+2016', title='DST' )
+plot( 1, 'vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=KP1800&timerange=Oct+2016', title='KP' )
+~~~~~
+
+If a .vap file is loaded, the index will be the index of the data which is replaced.  Often a .vap is loaded and
+then the script loads particular data.  For example:
+~~~~~
+setLayout(2,2)
+plot( 0, 'vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=Oct+2016', title='DST' )
+plot( 1, 'vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=KP1800&timerange=Oct+2016', title='KP' )
+plot( 2, 'vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=T1800&timerange=Oct+2016', title='Temperature' )
+plot( 3, 'vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=N1800&timerange=Oct+2016', title='Density' )
+~~~~~
+Note, reset() returns to the original state, and often scripts start with a reset() command.
 
 ## Keywords (also known as named parameters)
 Jython name/value pairs allow control over how the data is plotted.
