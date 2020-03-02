@@ -69,8 +69,7 @@ These scripts access the application itself. Take the following:
 ~~~~~
 trs= generateTimeRanges( '$Y-$m-$d', '2010-January' )
 for tr in trs:
-   plot( 'vap+cdaweb:ds=AC_H2_MFI&id=Magnitude&timerange='+tr )
-   dom.timeRange= DatumRangeUtil.parseTimeRange(tr)
+   plot( 'vap+cdaweb:ds=AC_H0_MFI&id=Magnitude&timerange='+tr )
    writeToPng( '/tmp/ap/%s.png' % tr )
 ~~~~~
 
@@ -78,8 +77,7 @@ This script would run the application through each day of the month January
 2010, making images of each day.  All commands are available in this context.
 
 Examples are available at 
-https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/Autoplot/src/scripts/ 
-and http://autoplot/cookbook#Scripting. 
+https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/Autoplot/src/scripts/, http://autoplot/cookbook#Scripting, and https://github.com/autoplot/dev/
 
 This javadoc, https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/autoplot/ScriptContext.html,
 describes the additional commands available in this Jython Application Context. 
