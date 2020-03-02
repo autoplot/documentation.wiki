@@ -35,17 +35,6 @@ Options&rarr;Enable Feature&rarr;Script Panel will reveal a tab named "script"
 where scripts may be entered and executed. The editor provides simple 
 completions for this environment. To see completions, enter TAB or ctrl-space.
 
-Note the completions use a trick to work, and that is to refactor the script to
-an equivalent script which can be executed immediately. This works by reducing
-the script to just imports, constructor calls, and to a number of routines
-which are known to be quick. Of course this doesn't always work, but provides
-pretty good results. However, because of this, some parts of the code can not
-support completions, like callbacks from Java code (def boxSelected). It's also
-possible that a constructor call is very slow, which would hang completions, but
-this assumption has been effective. Last, there may be some side effects that
-occur as well, like GUIs created. The completions are getting more attention
-than before as many more people are using the editor, and this code is maturing.
-
 The editor also has a control for the context where the script will be run.  You
 may know already that there are two kinds of scripts: application context and
 data source context.  Data source context scripts know only what's needed to
@@ -383,3 +372,14 @@ https://github.com/autoplot/dev/rfe/ contain small but complete scripts which
 demonstrate commands.  Note these scripts typically have dates for names, but 
 they are easily searched.  (See the upper-left search box, as of January 2020.)
 
+# Miscellaneous notes
+Note the completions use a trick to work, and that is to refactor the script to
+an equivalent script which can be executed immediately. This works by reducing
+the script to just imports, constructor calls, and to a number of routines
+which are known to be quick. Of course this doesn't always work, but provides
+pretty good results. However, because of this, some parts of the code can not
+support completions, like callbacks from Java code (def boxSelected). It's also
+possible that a constructor call is very slow, which would hang completions, but
+this assumption has been effective. Last, there may be some side effects that
+occur as well, like GUIs created. The completions are getting more attention
+than before as many more people are using the editor, and this code is maturing.
