@@ -67,9 +67,9 @@ can reside on a web site so that anyone can use them from any where.
 These scripts access the application itself. Take the following:
 
 ~~~~~
-plot( 'vap+cdaweb:ds=AC_H2_MFI&id=Magnitude&timerange=2010-01-01' )
 trs= generateTimeRanges( '$Y-$m-$d', '2010-January' )
 for tr in trs:
+   plot( 'vap+cdaweb:ds=AC_H2_MFI&id=Magnitude&timerange='+tr )
    dom.timeRange= DatumRangeUtil.parseTimeRange(tr)
    writeToPng( '/tmp/ap/%s.png' % tr )
 ~~~~~
