@@ -41,6 +41,14 @@ plot( 2, 'vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=Oct+2016', xpos='50
 There's a small problem where this will probably change, where if xpos and ypos are used, then the index will be 
 ignored.
 
+## Result is plot and plot element.
+The plot command returns the plot and plot element.  Scripts can use it if needed:
+~~~~~
+p,pe= plot( 'vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=Oct+2016' )
+p.title='DST'
+pe.style.color= Color.BLUE
+~~~~~
+
 ## Keywords (also known as named parameters)
 Jython name/value pairs allow control over how the data is plotted.
 
