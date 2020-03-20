@@ -21,6 +21,10 @@ Windows machines can use the "single-jar" release.  This is downloaded, and then
 On Linux machines, the single-jar release can be used as well.  We've prepended a bash launch script at its beginning so that if the downloaded jar's executable bit is set, it can be launched like any other executable file.   
 
 # Getting Started
+An easy way to try Autoplot out for the first time is to use a CDF file to look at some data.  (CDF files are used often in Heliospheric Physics, and contain named data arrays and connections between them.)  If you have a CDF file handy, try typing in its name, or try this one on the Autoplot website: http://autoplot.org/data/autoplot.cdf.  This string of characters, "http://autoplot.org/data/autoplot.cdf" is entered in the address bar at the top, just as you would a web browser to open a new web page.  Autoplot will download the file and then, provides a GUI to pick a parameter from the file.
+
+[video showing process]
+
 ## Bookmarks
 ## Navigation
 ### zoom in
