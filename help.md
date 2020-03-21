@@ -26,8 +26,16 @@ An easy way to try Autoplot out for the first time is to use a CDF file to look 
 This video shows how the address bar is used: [URI Address Bar](https://www.youtube.com/watch?v=Q2i5KObE91Y)
 
 ## Bookmarks
+These data URIs can be kept as bookmarks, under the bookmarks menu.  Further, bookmarks are stored in an XML file, and this XML file can be put on a website and loaded as a set of remote bookmarks.  Using this a workgroup
+can easily share commonly used data sets.
+
+Autoplot comes with a set of bookmarks under the "Demos" folder.  These show some of the different types of data which can be loaded.  For example, "Demo 1" shows how DST can be loaded from a server at NASA/Goddard.  This URI is special to this data source, vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=Oct+2016.  It indicates the data source, vap+cdaweb, and then the dataset within that database, OMNI2_H0_MRG1HR, and then an identifier for which parameter to plot, DST1800.  You can try out these different demo URIs to see some of the sources Autoplot can use for loading data.
+
 ## Navigation
+Once the data is loaded, the plot is "live," where you can interactively adjust axes using the mouse.  When you right-click (or cmd-click on a single-button mouse), you see a list of actions which respond to mouse actions.  For example, "Box Zoom" will zoom in on the box dragged, and "Display Data" will show the data within a box.
+
 ### zoom in
+
 ### undo
 ## URIs that Point to Data Files
 ### Download a CDF and Plot it with Autoplot
