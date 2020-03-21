@@ -23,7 +23,7 @@ On Linux machines, the single-jar release can be used as well.  We've prepended 
 # Getting Started
 An easy way to try Autoplot out for the first time is to use a CDF file to look at some data.  (CDF files are used often in Heliospheric Physics, and contain named data arrays and connections between them.)  If you have a CDF file handy, try typing in its name, or try this one on the Autoplot website: http://autoplot.org/data/autoplot.cdf.  This string of characters, "http://autoplot.org/data/autoplot.cdf", is entered in the address bar at the top, just as you would a web browser to open a new web page.  This is an Autoplot URI and is used to identify data.  Autoplot will download the file and then, provides a GUI to pick a parameter from the file.
 
-[URI Address Bar](https://www.youtube.com/watch?v=Q2i5KObE91Y)
+This video shows how the address bar is used: [URI Address Bar](https://www.youtube.com/watch?v=Q2i5KObE91Y)
 
 ## Bookmarks
 ## Navigation
