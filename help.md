@@ -35,8 +35,13 @@ Autoplot comes with a set of bookmarks under the "Demos" folder.  These show som
 Once the data is loaded, the plot is "live," where you can interactively adjust axes using the mouse.  When you right-click (or cmd-click on a single-button mouse), you see a list of actions which respond to mouse actions.  For example, "Box Zoom" will zoom in on the box dragged, and "Display Data" will show the data within a box.
 
 ### zoom in
+Drag a box around a feature to zoom in on the feature.  To zoom in just X or just Y, drag out a range on either axis, and long, narrow boxes will be handled as a zoom in just one direction.  Note the "Drag Renderer" feedback changes from a box to a line for long, narrow boxes.
 
 ### undo
+Control-Z (or Command-Z on a Mac) can be used to undo an operation.  A list of states are kept, and you can undo multiple times.  Control-Y will redo an operation mistakenly undone.
+
+This video shows navigation: [Basic Interation with Autoplot](https://www.youtube.com/watch?v=PcB3feFYb_4)
+
 ## URIs that Point to Data Files
 ### Download a CDF and Plot it with Autoplot
 ### Load a CDF directly from a website
