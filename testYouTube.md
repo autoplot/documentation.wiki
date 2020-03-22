@@ -1,6 +1,4 @@
 I'd like to figure out how to embed You Tube Videos, or at least don't have them play another video when the demo is done.
 
-<p>
 <object width="640" height="385"><param name="movie" value="http://www.youtube.com/v/T6XMrwVuwUU?fs=1&amp;hl=en_US&amp;rel=0"><param name="allowFullScreen" value="true"><param name="allowscriptaccess" value="always"><embed src="http://www.youtube.com/v/T6XMrwVuwUU?fs=1&amp;hl=en_US&amp;rel=0" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="640" height="385"></object>
 
-</p>
