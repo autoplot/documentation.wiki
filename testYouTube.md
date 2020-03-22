@@ -7,4 +7,6 @@ From http://embedyoutube.org/:
 
 [![Image Alt](http://img.youtube.com/vi/UGA8SiDBZX8/0.jpg)](http://www.youtube.com/watch?v=UGA8SiDBZX8 "Test Embed YouTube")
 
+<a href='http://www.youtube.com/watch?v=UGA8SiDBZX8' target='top'>Video</a>
+
 I wonder if that will work.
