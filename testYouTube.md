@@ -5,7 +5,7 @@ I'd like to figure out how to embed You Tube Videos, or at least don't have them
 
 From http://embedyoutube.org/:
 
-[![Image Alt](http://img.youtube.com/vi/UGA8SiDBZX8/0.jpg)](http://www.youtube.com/watch?v=UGA8SiDBZX8&autoplay=0&modestbranding "Test Embed YouTube")
+[![Image Alt](http://img.youtube.com/vi/UGA8SiDBZX8/0.jpg)](http://www.youtube.com/watch?v=UGA8SiDBZX8&autoplay=0&modestbranding&loop=1&version=3 "Test Embed YouTube")
 
 <a href='http://www.youtube.com/watch?v=UGA8SiDBZX8&playsinline' target='_blank'>Video</a>
 
