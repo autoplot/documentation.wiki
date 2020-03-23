@@ -44,6 +44,18 @@ This video shows navigation: [Basic Interation with Autoplot](https://www.youtub
 
 ## URIs that Point to Data Files
 ### Download a CDF and Plot it with Autoplot
+A CDF URI is a web address (URL) of a CDF file, which can be a local file (file:/tmp/autoplot.cdf), question mark, and the name of a parameter to load. For example, enter the URI into Autoplot:
+
+    http://autoplot.org/data/autoplot.cdf?BGSM
+
+Entering this URI will open up the file using the CDF data source, reading the parameter identified by "BGSM." This data is loaded into Autoplot's internal data representation model, QDataSet, and then displayed.
+
+Pressing the inspect button (hourglass/folder) will enter a GUI, called a Data Source Editor, where the parameter is selected. One can also make other selections, such as ignoring CDF ISTP metadata, keyword constraints to help identify parameters, and subsetting the data using another parameter.
+
+Note the URI given above is more formally stated as:
+   vap+cdf:http://autoplot.org/data/autoplot.cdf?BGSM
+and when the vap+cdf prefix (scheme) is missing, the file extension is used to infer the data source to use.
+
 ### Load a CDF directly from a website
 ## URIs that Point to Data Servers
 ### CDAWeb
