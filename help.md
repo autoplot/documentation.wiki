@@ -141,6 +141,43 @@ files.
 Note also that the cache will be used when Autoplot is off-line.  This allows 
 use of Autoplot when the Internet is not available or is slow.
 
+### Aggregation
+Often in our field you will come across web sites containing directories of 
+hundreds of files, systematically named so that the file corresponding to any
+time interval is easily found.  Consider
+
+    https://www.ngdc.noaa.gov/stp/space-weather/satellite-data/satellite-systems/lanl_geo/data/LANL-97A/mpa/20140101_LANL-97A_MPA_MOMENTS_1Cycle_json_v1.1.0.txt?column=SC_POTEN
+
+where 31 files covering the month of January 2014 are found.  
+
+    https://www.ngdc.noaa.gov/stp/space-weather/satellite-data/satellite-systems/lanl_geo/data/LANL-97A/mpa/$Y$m$d_LANL-97A_MPA_MOMENTS_1Cycle_json_v$(v,sep).txt?column=SC_POTEN&timerange=2014-01-02
+
+is an aggregation, where the data files for a specific time will be downloaded
+and each loaded and combined to make one continuous dataset.  The following 
+wildcards can be used:
+
+* $Y four-digit year
+* $y two-digit year
+* $j three-digit day of year
+* $m two-digit month
+* $b three-letter month (English locale only)
+* $d two-digit day of month
+* $H two-digit hour
+* $M two-digit minute
+* $S two-digit second
+* $(milli) three digit milliseconds since second boundary. (please use subsec instead of this)
+* $(micro) three digit microseconds since millisecond boundary. (please use subsec instead of this)
+* $(subsec,places=3) three digits are milliseconds. $(subsec,places=6) means the 6 digits are microseconds.
+* $v version number, decimal sort. $(v,alpha) is for alpha sort, and $(v,sep) for "x.y.z" Note sometimes the filename will contain a V before this, and this should be just the number like so: V$v
+* $o orbit number, arguments like $(o,id=crres) make this useful. see http://www.autoplot.org/developer.orbitTimeSpec#Orbits_in_Time_Ranges
+* $x ignore, match anything but don't interpret the field.
+
+[menubar]&rarr;Tools&rarr;Aggregate... can be used to create aggregations, where
+code will try to guess the aggregation automatically.  Often when tab 
+is pressed to show available files in the directory, if an aggregation is 
+detected, this will also be offered as a completion.
+
+
 ## URIs that Point to Data Servers
 Many URIs configure use of a web service to load data.  HAPI servers are an 
 example of this, where a parameter name and time range is all that's needed to
@@ -195,10 +232,11 @@ datasets. For example, if you know that you were plotting a txt file, set the
 filter to "vap+txt" to see all the matching URIs.  
 
 ### URI uses
-* sent in an email to refer to data.
-* used in scripts to load data.
-* IDL, Matlab, and Python can call Autoplot to get data for a URI.
-* Used in .vap files to refer to data load.
+URIs can be:
+* Sent in an email to refer to data.
+* Used in scripts to load data.
+* In IDL, Matlab, and Python, can call Autoplot to get data for a URI.
+* Used in .vap files to refer to data.
 
 ## Saving Plots to .vap Files
 .vap ("dot vap") files are used to store the layout of the canvas.
@@ -226,6 +264,8 @@ address bar, the .vap file name followed by "?timerange=...", allowing a new
 timerange to be loaded.
 
 # Data Sources
+Now we'll survey different file types handled.
+
 ## ASCII Files
 ## CDF Files
 ## HDF/NetCDF Files
