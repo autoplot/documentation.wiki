@@ -178,15 +178,52 @@ developed by a committee of heliophysics data providers. HAPI URIs look like:
 which says with the HAPI server located at 
 http://datashop.elasticbeanstalk.com/hapi, from the dataset CASSINI_MAG_HI_RES,
 load the parameters SSO_X,SSO_Y,SSO_Z. Any group can set up a HAPI server using
-the documentation at http://hapi-server.org/.
+the documentation at http://hapi-server.org/.  A list of known HAPI servers is
+retrieved from https://github.com/hapi-server/servers/blob/master/all.txt,
+and once a HAPI server is manually entered in the GUI, it will appear in the 
+droplist of available servers.
 
-## URIs 
+## URIs
+URIs are a compact method for referring to data, and are used though out 
+Autoplot.
+
 ### History
+Autoplot keeps track of everything you have plotted in the file 
+HOME/autoplot_data/bookmarks/history.txt. The URI history dialog is a tool that 
+tries to sort out the history and provides a search tool for locating lost 
+datasets. For example, if you know that you were plotting a txt file, set the 
+filter to "vap+txt" to see all the matching URIs.  
+
 ### URI uses
+* sent in an email to refer to data.
+* used in scripts to load data.
+* IDL, Matlab, and Python can call Autoplot to get data for a URI.
+* Used in .vap files to refer to data load.
+
 ## Saving Plots to .vap Files
+.vap ("dot vap") files are used to store the layout of the canvas.
+
 ### Saving to vap files 
+A .vap file is created by simply using menubar&rarr;File&rarr;Save.  Autoplot 
+URIs are used to refer to data, rather than storing the data within the file.
+If the URI references within refer to files on the web, the .vap file can be 
+sent to a colleague who can also load the .vap to look at the same data.
+
+One can also embed data within a .vap file.  In this case, a .vap.zip file is
+created, and this file will contain a .vap file with relative references to the
+data, and the data will also be contained in the .zip file.  Note data from 
+servers and public web sites will not be included in the .zip file.
+
 ### Loading vap files
-(Including new timerange.)
+A .vap file is loaded by entering the .vap file name in the address bar, or 
+using [menubar]&rarr;File&rarr;"Open .vap File".  This .vap file can be on 
+a web site, so like data files you don't necessarily have to download the file
+first.
+
+Note that the open dialog allows a different timerange to be entered, so that
+one vap can be used to look at data at any time during a mission.  At the 
+address bar, the .vap file name followed by "?timerange=...", allowing a new
+timerange to be loaded.
 
 # Data Sources
 ## ASCII Files
