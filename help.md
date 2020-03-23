@@ -1,60 +1,123 @@
 # Introduction
-Autoplot is an interactive browser for data on the web. In the same way that you browse content stored in HTML, JPEG, and PNG files on the web, Autoplot allows you to interactively browse data stored in CDF, netCDF, ASCII, and many more data file formats.
+Autoplot is an interactive browser for data on the web. In the same way that 
+you browse content stored in HTML, JPEG, and PNG files on the web, Autoplot 
+allows you to interactively browse data stored in CDF, netCDF, ASCII, and many 
+more data file formats.
 
-Autoplot tries to create a sensible plot given a URL or a name of a data file on your computer so you can quickly get your data from one or more data files to a presentation- or publication-ready graphic within minutes. Plots are zoomable and annotations are easily adjusted.
+Autoplot tries to create a sensible plot given a URL or a name of a data file 
+on your computer so you can quickly get your data from one or more data files 
+to a presentation- or publication-ready graphic within minutes. Plots are 
+zoomable and annotations are easily adjusted.
 
-Feel free to ask questions on the discussion group autoplot@groups.google.com if you need assistance, or browse the archive there at https://groups.google.com/forum/#!forum/autoplot.
+Feel free to ask questions on the discussion group autoplot@groups.google.com 
+if you need assistance, or browse the archive there at 
+https://groups.google.com/forum/#!forum/autoplot.
 
-This document is intended to introduce scientists to the software and go over its features.  Autoplot is intended to be easy to use for new scientists, but quite capable and suitable for those who wish to use it for most of their science products.  This document tries to be comprehensive, but one needn't understand later sections to use the software productively.
+This document is intended to introduce scientists to the software and go over 
+its features.  Autoplot is intended to be easy to use for new scientists, but 
+quite capable and suitable for those who wish to use it for most of their 
+science products.  This document tries to be comprehensive, but one needn't
+understand later sections to use the software productively.
 
 # Installation
-Autoplot can be found at http://autoplot.org/latest/.  It is typically started with Java's WebStart, where clicking on the "Start Autoplot" link will download and start the application after security risk dialogs are confirmed.  Development releases with new features and bug fixes are made about once a week.  Though each release is tested using a suite of automatic tests, these development releases may contain new bugs which could interfere use, and should not be used in production environments. Production-quality releases have been more thoroughly tested, and made monthly.
+Autoplot can be found at http://autoplot.org/latest/.  It is typically started 
+with Java's WebStart, where clicking on the "Start Autoplot" link will download 
+and start the application after security risk dialogs are confirmed.  
+Development releases with new features and bug fixes are made about once a week.
+Though each release is tested using a suite of automatic tests, these 
+development releases may contain new bugs which could interfere use, and should
+not be used in production environments. Production-quality releases have been
+more thoroughly tested, and made monthly.
 
 WebStart has been "end-of-life'd" by Oracle and other methods are often used.  
 
-On Macs, a .dmg file which contains the Autoplot release and a bundled version of the Java Runtime Environment is used.  This 70Mb download is signed and should run on macs.
+On Macs, a .dmg file which contains the Autoplot release and a bundled version
+of the Java Runtime Environment is used.  This 70Mb download is signed and
+should run on macs.
 
-Windows machines can use the "single-jar" release.  This is downloaded, and then double-clicking on the jar should launch the application.
+Windows machines can use the "single-jar" release.  This is downloaded, and then
+double-clicking on the jar should launch the application.
 
 <img src="http://autoplot.org/data/logos/logo48.png" align="right" alt="autoplot logo">
 
-On Linux machines, the single-jar release can be used as well.  We've prepended a bash launch script at its beginning so that if the downloaded jar's executable bit is set, it can be launched like any other executable file.   
+On Linux machines, the single-jar release can be used as well.  We've prepended
+a bash launch script at its beginning so that if the downloaded jar's executable
+bit is set, it can be launched like any other executable file.   
 
 # Getting Started
-An easy way to try Autoplot out for the first time is to use a CDF file to look at some data.  (CDF files are used often in Heliospheric Physics, and contain named data arrays and connections between them.)  If you have a CDF file handy, try typing in its name, or try this one on the Autoplot website: http://autoplot.org/data/autoplot.cdf.  This string of characters, "http://autoplot.org/data/autoplot.cdf", is entered in the address bar at the top, just as you would a web browser to open a new web page.  This is an Autoplot URI and is used to identify data.  Autoplot will download the file and then, provides a GUI to pick a parameter from the file.
+An easy way to try Autoplot out for the first time is to use a CDF file to look 
+at some data.  (CDF files are used often in Heliospheric Physics, and contain 
+named data arrays and connections between them.)  If you have a CDF file handy, 
+try typing in its name, or try this one on the Autoplot website: 
+http://autoplot.org/data/autoplot.cdf.  This string of characters, 
+"http://autoplot.org/data/autoplot.cdf", is entered in the address bar at the 
+top, just as you would a web browser to open a new web page.  This is an 
+Autoplot URI and is used to identify data.  Autoplot will download the file and 
+then, provides a GUI to pick a parameter from the file.
 
-This video shows how the address bar is used: [URI Address Bar](https://www.youtube.com/watch?v=Q2i5KObE91Y)
+This video shows how the address bar is used: 
+[URI Address Bar](https://www.youtube.com/watch?v=Q2i5KObE91Y)
 
 ## Bookmarks
-These data URIs can be kept as bookmarks, under the bookmarks menu.  Further, bookmarks are stored in an XML file, and this XML file can be put on a website and loaded as a set of remote bookmarks.  Using this a workgroup
+These data URIs can be kept as bookmarks, under the bookmarks menu.  Further, 
+bookmarks are stored in an XML file, and this XML file can be put on a website 
+and loaded as a set of remote bookmarks.  Using this a workgroup
 can easily share commonly used data sets.
 
-Autoplot comes with a set of bookmarks under the "Demos" folder.  These show some of the different types of data which can be loaded.  For example, "Demo 1" shows how DST can be loaded from a server at NASA/Goddard.  This URI is special to this data source, vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=Oct+2016.  It indicates the data source, vap+cdaweb, and then the dataset within that database, OMNI2_H0_MRG1HR, and then an identifier for which parameter to plot, DST1800.  You can try out these different demo URIs to see some of the sources Autoplot can use for loading data.
+Autoplot comes with a set of bookmarks under the "Demos" folder.  These show 
+some of the different types of data which can be loaded.  For example, "Demo 1" 
+shows how DST can be loaded from a server at NASA/Goddard.  This URI is special 
+to this data source, 
+vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=Oct+2016.  
+It indicates the data source, vap+cdaweb, and then the dataset within that 
+database, OMNI2_H0_MRG1HR, and then an identifier for which parameter to plot, 
+DST1800.  You can try out these different demo URIs to see some of the sources 
+Autoplot can use for loading data.
 
 ## Navigation
-Once the data is loaded, the plot is "live," where you can interactively adjust axes using the mouse.  When you right-click (or cmd-click on a single-button mouse), you see a list of actions which respond to mouse actions.  For example, "Box Zoom" will zoom in on the box dragged, and "Display Data" will show the data within a box.
+Once the data is loaded, the plot is "live," where you can interactively adjust 
+axes using the mouse.  When you right-click (or cmd-click on a single-button 
+mouse), you see a list of actions which respond to mouse actions.  For example, 
+"Box Zoom" will zoom in on the box dragged, and "Display Data" will show the 
+data within a box.
 
 ### zoom in
-Drag a box around a feature to zoom in on the feature.  To zoom in just X or just Y, drag out a range on either axis, and long, narrow boxes will be handled as a zoom in just one direction.  Note the "Drag Renderer" feedback changes from a box to a line for long, narrow boxes.
+Drag a box around a feature to zoom in on the feature.  To zoom in just X or 
+just Y, drag out a range on either axis, and long, narrow boxes will be handled 
+as a zoom in just one direction.  Note the "Drag Renderer" feedback changes from
+a box to a line for long, narrow boxes.
 
 ### undo
-Control-Z (or Command-Z on a Mac) can be used to undo an operation.  A list of states are kept, and you can undo multiple times.  Control-Y will redo an operation mistakenly undone.
+Control-Z (or Command-Z on a Mac) can be used to undo an operation.  A list of 
+states are kept, and you can undo multiple times.  Control-Y will redo an 
+operation mistakenly undone.
 
-This video shows navigation: [Basic Interation with Autoplot](https://www.youtube.com/watch?v=PcB3feFYb_4)
+This video shows navigation: 
+[Basic Interation with Autoplot](https://www.youtube.com/watch?v=PcB3feFYb_4)
 
 ## URIs that Point to Data Files
 ### Download a CDF and Plot it with Autoplot
-A CDF URI is a web address (URL) of a CDF file, which can be a local file (file:/tmp/autoplot.cdf), question mark, and the name of a parameter to load. For example, enter the URI into Autoplot:
+A CDF URI is a web address (URL) of a CDF file, which can be a local file 
+(file:/tmp/autoplot.cdf), question mark, and the name of a parameter to load. 
+For example, enter the URI into Autoplot:
 
     http://autoplot.org/data/autoplot.cdf?BGSM
 
-Entering this URI will open up the file using the CDF data source, reading the parameter identified by "BGSM." This data is loaded into Autoplot's internal data representation model, QDataSet, and then displayed.
+Entering this URI will open up the file using the CDF data source, reading the 
+parameter identified by "BGSM." This data is loaded into Autoplot's internal 
+data representation model, QDataSet, and then displayed.
 
-Pressing the inspect button (hourglass/folder) will enter a GUI, called a Data Source Editor, where the parameter is selected. One can also make other selections, such as ignoring CDF ISTP metadata, keyword constraints to help identify parameters, and subsetting the data using another parameter.
+Pressing the inspect button (hourglass/folder) will enter a GUI, called a Data 
+Source Editor, where the parameter is selected. One can also make other 
+selections, such as ignoring CDF ISTP metadata, keyword constraints to help 
+identify parameters, and subsetting the data using another parameter.
 
 Note the URI given above is more formally stated as:
+
    vap+cdf:http://autoplot.org/data/autoplot.cdf?BGSM
-and when the vap+cdf prefix (scheme) is missing, the file extension is used to infer the data source to use.
+
+and when the vap+cdf prefix (scheme) is missing, the file extension is used to 
+infer the data source to use.
 
 ### Load a CDF directly from a website
 ## URIs that Point to Data Servers
