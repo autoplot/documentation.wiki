@@ -7,17 +7,17 @@ more data file formats.
 Autoplot tries to create a sensible plot given a URL or a name of a data file 
 on your computer so you can quickly get your data from one or more data files 
 to a presentation- or publication-ready graphic within minutes. Plots are 
-zoomable and annotations are easily adjusted.
+interactive and annotations are easily added.
 
 Feel free to ask questions on the discussion group autoplot@groups.google.com 
 if you need assistance, or browse the archive there at 
 https://groups.google.com/forum/#!forum/autoplot.
 
 This document is intended to introduce scientists to the software and go over 
-its features.  Autoplot is intended to be easy to use for new scientists, but 
+its features.  Autoplot should be easy to use for new scientists, but it is
 quite capable and suitable for those who wish to use it for most of their 
-science products.  This document tries to be comprehensive, but one needn't
-understand later sections to use the software productively.
+science products.  This document tries to be comprehensive, but one doesn't
+need to understand later sections to use the software productively.
 
 # Installation
 Autoplot can be found at http://autoplot.org/latest/.  It is typically started 
@@ -60,7 +60,7 @@ This video shows how the address bar is used:
 
 ## Bookmarks
 These data URIs can be kept as bookmarks, under the bookmarks menu.  Further, 
-bookmarks are stored in an XML file, and this XML file can be put on a website 
+bookmarks are stored in an XML file, and this XML file can be put on a web site 
 and loaded as a set of remote bookmarks.  Using this a workgroup
 can easily share commonly used data sets.
 
@@ -86,6 +86,10 @@ Drag a box around a feature to zoom in on the feature.  To zoom in just X or
 just Y, drag out a range on either axis, and long, narrow boxes will be handled 
 as a zoom in just one direction.  Note the "Drag Renderer" feedback changes from
 a box to a line for long, narrow boxes.
+
+The mouse wheel, if you have one, will also zoom in and out.  Also the middle
+mouse button when pressed will pan the focus.  The interface is similar to that
+of Google Maps.
 
 ### undo
 Control-Z (or Command-Z on a Mac) can be used to undo an operation.  A list of 
@@ -120,6 +124,22 @@ and when the vap+cdf prefix (scheme) is missing, the file extension is used to
 infer the data source to use.
 
 ### Load a CDF directly from a website
+Most data sources, like CDF, need to have their files local for reading.  When
+a remote URL is used, Autoplot downloads the file to a local cache of files.
+A progress bar is shown as the file is initially downloaded, and once it's 
+downloaded, Autoplot will use it as long as the remote file is unchanged.  
+
+This local cache of files is located in your home directory, under 
+"autoplot_data/fscache".  The menubar can be used to manage this cache, using
+[menubar]&rarr;Tools&rarr;Cache&rarr;"Manage Cached Files".  Note there is no
+mechanism to automatically remove files from the cache, so you might 
+periodically remove unused files if it is using too much space, or simply 
+[menubar]&rarr;Tools&rarr;Cache&rarr;"Clear Cache" to remove all downloaded 
+files.
+
+Note also that the cache will be used when Autoplot is off-line.  This allows 
+use of Autoplot when the Internet is not available or is slow.
+
 ## URIs that Point to Data Servers
 ### CDAWeb
 ### HAPI
