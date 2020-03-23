@@ -124,7 +124,8 @@ and when the vap+cdf prefix (scheme) is missing, the file extension is used to
 infer the data source to use.
 
 ### Load a CDF directly from a website
-Most data sources, like CDF, need to have their files local for reading.  When
+The third-party libraries used to read most data sources, like CDF, 
+need to have their files local for reading.  When
 a remote URL is used, Autoplot downloads the file to a local cache of files.
 A progress bar is shown as the file is initially downloaded, and once it's 
 downloaded, Autoplot will use it as long as the remote file is unchanged.  
@@ -141,8 +142,44 @@ Note also that the cache will be used when Autoplot is off-line.  This allows
 use of Autoplot when the Internet is not available or is slow.
 
 ## URIs that Point to Data Servers
+Many URIs configure use of a web service to load data.  HAPI servers are an 
+example of this, where a parameter name and time range is all that's needed to
+retrieve data.  There are no files, but instead the Data Source will write 
+requests for the server and then interpret the stream of data into a form 
+(QDataSet) which Autoplot can use for plotting and analysis.
+
+Data servers often support "Time Series Browsing", meaning if you browse a long
+time series of data easily.  For example, the Data Source knows that if
+vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=2016-12-10 reads the data
+for 2016-12-10, then 
+vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=2016-12-11 will read the next
+days data and will load this automatically when you advance to the next day.
+
 ### CDAWeb
+The CDAWeb at NASA/Goddard contains roughly 1400 data products from around 40 
+different missions. Each data product corresponds to CDF files spanning a 
+mission, containing many plottable parameters. Instrument teams produce CDF 
+files and provide them to the CDAWeb which makes the data available. An example 
+URI is:
+
+    vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=Oct+2016
+
+which means from the data identified as "OMNI2_H0_MRG1HR" plot the parameter 
+"DST1800", loading data to cover the time range "Oct 2016."
+
 ### HAPI
+
+HAPI is an open interface groups can implement to provide access to their data. 
+What makes HAPI unique is that any group can set up this API, which has been 
+developed by a committee of heliophysics data providers. HAPI URIs look like:
+
+    vap+hapi:http://datashop.elasticbeanstalk.com/hapi?id=CASSINI_MAG_HI_RES&parameters=SSO_X,SSO_Y,SSO_Z&timerange=2004-07-01
+
+which says with the HAPI server located at 
+http://datashop.elasticbeanstalk.com/hapi, from the dataset CASSINI_MAG_HI_RES,
+load the parameters SSO_X,SSO_Y,SSO_Z. Any group can set up a HAPI server using
+the documentation at http://hapi-server.org/.
+
 ## URIs 
 ### History
 ### URI uses
