@@ -336,8 +336,7 @@ script is displayed alongside the controls.  Groups interested in setting up
 such a server should contact Autoplot's developers.
 
 Simple commands can be created as well, using the command-line interface.  For
-example, download the script from 
-https://jfaden.net/AutoplotServlet/ScriptGUIServlet
+example, download the script https://github.com/autoplot/dev/blob/master/demos/2019/20190726/demoParams.jy 
 and then run at the command line:
 ~~~~~
 /usr/bin/java -jar /home/jbf/bin/autoplot.jar --headless --testPngFilename=/tmp/foo.png --script=demoParams.jy nc=4 noise=0.01
