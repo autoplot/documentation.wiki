@@ -53,7 +53,7 @@ http://autoplot.org/data/autoplot.cdf.  This string of characters,
 "http://autoplot.org/data/autoplot.cdf", is entered in the address bar at the 
 top, just as you would a web browser to open a new web page.  This is an 
 Autoplot URI and is used to identify data.  Autoplot will download the file and 
-then, provides a GUI to pick a parameter from the file.
+then provides a GUI to pick a parameter from the file.
 
 This video shows how the address bar is used: 
 [URI Address Bar](https://www.youtube.com/watch?v=Q2i5KObE91Y)
