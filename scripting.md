@@ -375,10 +375,10 @@ local directory or a web directory, it all looks the same to Autoplot as it
 requests files for plotting.  (Remote files are downloaded and stored in the
 autoplot_data/fscache area, transparently.)  GitLabs instances are appealing for
 this use because they are widely used, easily understood, and can be edited 
-directly.  (Note GitHub is a GitLabs instance.)  Two scientists can collaborate
-using the same script, making changes which are trivially seen by both.  
-Autoplot supports GitLabs instances, knowing for example "raw" must be added to 
-the URL to download the file.  
+directly.  (Note GitHub and GitLabs have a similar interface and both are 
+supported.)  Two scientists can collaborate using the same script, making 
+changes which are trivially seen by both.  Autoplot supports GitLabs instances, 
+knowing for example "raw" must be added to the URL to download the file.  
 
 Presently GitLabs instances are not detected automatically, and within the
 code of Autoplot there is a list of the few supported instances.  This will 
@@ -399,7 +399,7 @@ they are easily searched.  (See the upper-left search box, as of January 2020.)
 Note the completions use a trick to work, and that is to refactor the script to
 an equivalent script which can be executed immediately. This works by reducing
 the script to just imports, constructor calls, and to a number of routines
-which are known to be quick. Of course this doesn't always work, but provides
+which are known to be quick. This doesn't always work, but provides
 pretty good results. However, because of this, some parts of the code can not
 support completions, like callbacks from Java code (def boxSelected). It's also
 possible that a constructor call is very slow, which would hang completions, but
