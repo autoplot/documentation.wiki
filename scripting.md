@@ -3,10 +3,10 @@ Purpose: Long awaited refresh of scripting documentation.
 # Introduction to Scripting
 Autoplot uses the programming language Jython to provide scripting.  This is 
 like Python, using the same syntax, but is based on the Java Virtual Machine 
-rather than C-based libraries.  With scripting, the scientist can solve many 
+rather than C or FORTRAN-based libraries.  With scripting, the scientist can solve many 
 common problems.  Some are simple, like we want to see what the ratio of two 
 data sets looks like.  Others are more complex, like creating plots for each 
-day of a ten-year mission.  There is no limit to what can be done with 
+day of a ten-year mission.  There is practically no limit to what can be done with 
 scripting, because all of Java is available along with the libraries available
 in Autoplot.
 
