@@ -138,6 +138,32 @@ using "My Data" for the title of the plot.
 <img src="image/completions.png" width=300><br>
 Tab completions are useful for looking up command documentation.  
 
+## Data Set Operators
+Jython allows operator overloading, so operators like +,-,*, and / are supported.  In Jython,
+** is the "pow" operator (ds**2 squares each element).  Additional "infix" operators go
+in between datasets:
+
+|name|example|description|
+|:----|:----|:----|
+|gt| ds.gt(10.) | returns 1 (True) where ds is greater than 10.|
+|ge| ds.ge(10.) | returns 1 where ds is greater than or equal to 10.|
+|lt| ds.lt(10.) | returns 1 (True) where ds is less that than 10.|
+|le| ds.le(10.) | returns 1 where ds is less than or equal to 10.|
+|eq| ds.eq(10.) | returns 1 where ds is equal to 10.|
+|ne| ds.ne(10.) | returns 1 where ne is equal to 10.| 
+
+Note that all operators propagate fill values.  For example, if ds[10] is a fill value, then
+ dsnew = ds*1.2 
+will also have a fill value at dsnew[10].
+
+
+
+
+
+
+
+
+
 # Building Scripts
 
 ## Use of Progress Monitor
