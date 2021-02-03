@@ -51,7 +51,7 @@ the "data source context" and these are files that can be used as if they were
 datasets. If the above script were saved in the file 
 "http://autoplot.org/data/imageDiff.jyds," then 
 http://autoplot.org/data/imageDiff.jyds?result would refer to this dataset. 
-(Note result is what's plotted by default.)
+(Note "result" is what's plotted by default.)
 This allows scientists to publish operations done to data as well as data 
 itself. Note these scripts are unaware of the Autoplot application, they can 
 load and operate on data, but they cannot plot it. Commands available in this 
@@ -61,7 +61,7 @@ Script examples: https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trun
 and http://autoplot/cookbook#Scripting. 
 
 These scripts are saved with the extension ".jyds" and like all Autoplot data
-can reside on a web site so that anyone can use them from any where.
+can reside on a web site so that anyone can use them from anywhere.
 
 # Application Context
 These scripts access the application itself. Take the following:
@@ -74,18 +74,18 @@ for tr in trs:
 ~~~~~
 
 This script would run the application through each day of the month January 
-2010, making images of each day.  All commands are available in this context.
+2010, making images of each day.  All commands are available in the application context.
 
 Examples are available at 
 https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/Autoplot/src/scripts/, http://autoplot/cookbook#Scripting, and https://github.com/autoplot/dev/.
 
-This javadoc, https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/autoplot/ScriptContext.html,
+This Javadoc, https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/autoplot/ScriptContext.html,
 describes the additional commands available in this Jython Application Context. 
 Note the symbol "dom" is also available in Application Context scripts, and is
 the state of the application canvas.
 
-Application context scripts are saved with the extension ".jy" and scripts need
-not be saved to disk to run.
+Application context scripts are saved with the extension ".jy" and application-context scripts can be run from memory.  That is, they
+can be run from the editor without first saving the script to a file.
 
 # Getting Started
 This document hopes to introduce scripting sufficiently that the scientist will
