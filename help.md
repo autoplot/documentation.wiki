@@ -111,7 +111,8 @@ Entering this URI will open up the file using the CDF data source, reading the
 parameter identified by "BGSM." This data is loaded into Autoplot's internal 
 data representation model, QDataSet, and then displayed.
 
-Pressing the inspect button (hourglass/folder) will enter a GUI, called a Data 
+Pressing the inspect button (hourglass/folder) <img src="image/buttons/inspect.png"> 
+will enter a GUI, called a Data 
 Source Editor, where the parameter is selected. One can also make other 
 selections, such as ignoring CDF ISTP metadata, keyword constraints to help 
 identify parameters, and subsetting the data using another parameter.
