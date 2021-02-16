@@ -27,13 +27,13 @@ Development releases with new features and bug fixes are made about once a week.
 Though each release is tested using a suite of automatic tests, these 
 development releases may contain new bugs which could interfere use, and should
 not be used in production environments. Production-quality releases have been
-more thoroughly tested, and made monthly.
+more thoroughly tested, and have been made monthly.
 
 WebStart has been "end-of-life'd" by Oracle and other methods are often used.  
 
 On Macs, a .dmg file which contains the Autoplot release and a bundled version
 of the Java Runtime Environment is used.  This 70Mb download is signed and
-should run on macs.
+should run on Macs.
 
 Windows machines can use the "single-jar" release.  This is downloaded, and then
 double-clicking on the jar should launch the application.
@@ -52,7 +52,7 @@ try typing in its name, or try this one on the Autoplot website:
 http://autoplot.org/data/autoplot.cdf.  This string of characters, 
 "http://autoplot.org/data/autoplot.cdf", is entered in the address bar at the 
 top, just as you would a web browser to open a new web page.  This is an 
-Autoplot URI and is used to identify data.  Autoplot will download the file and 
+"Autoplot URI" and is used to identify data.  Autoplot will download the file and 
 then provides a GUI to pick a parameter from the file.
 
 This video shows how the address bar is used: 
@@ -61,13 +61,13 @@ This video shows how the address bar is used:
 ## Bookmarks
 These data URIs can be kept as bookmarks, under the bookmarks menu.  Further, 
 bookmarks are stored in an XML file, and this XML file can be put on a web site 
-and loaded as a set of remote bookmarks.  Using this a workgroup
+and loaded as a set of remote bookmarks.  Using this, a workgroup
 can easily share commonly used data sets.
 
-Autoplot comes with a set of bookmarks under the "Demos" folder.  These show 
+Autoplot comes with a set of bookmarked URIs under the "Demos" folder.  These show 
 some of the different types of data which can be loaded.  For example, "Demo 1" 
-shows how DST can be loaded from a server at NASA/Goddard.  This URI is special 
-to this data source, 
+shows how DST can be loaded from a server at NASA/Goddard.  This URI is not a
+filename but instead are controls for the ["CDAWeb Data Source"](a CDAWeb stores data from NASA Earth-orbiting missions):
 vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=Oct+2016.  
 It indicates the data source, vap+cdaweb, and then the dataset within that 
 database, OMNI2_H0_MRG1HR, and then an identifier for which parameter to plot, 
