@@ -131,13 +131,19 @@ a remote URL is used, Autoplot downloads the file to a local cache of files.
 A progress bar is shown as the file is initially downloaded, and once it's 
 downloaded, Autoplot will use it as long as the remote file is unchanged.  
 
+One of the more powerful features of Autoplot is that files can be referred
+to by web addresses.  This means that a URI that works on your desktop will
+also work on your colleague's desktop.  Often an analysis starts with 
+downloading the data and modifying codes for your local storage, but using 
+remote website URIs avoids this and lets Autoplot handle this for you.
+
 This local cache of files is located in your home directory, under 
 "autoplot_data/fscache".  The menubar can be used to manage this cache, using
 [menubar]&rarr;Tools&rarr;Cache&rarr;"Manage Cached Files".  Note there is no
 mechanism to automatically remove files from the cache, so you might 
 periodically remove unused files if it is using too much space, or simply 
 [menubar]&rarr;Tools&rarr;Cache&rarr;"Clear Cache" to remove all downloaded 
-files.
+files.  (Note this will be done sometime!)
 
 Note also that the cache will be used when Autoplot is off-line.  This allows 
 use of Autoplot when the Internet is not available or is slow.
@@ -157,21 +163,33 @@ is an aggregation, where the data files for a specific time will be downloaded
 and each loaded and combined to make one continuous dataset.  The following 
 wildcards can be used:
 
-* $Y four-digit year
-* $y two-digit year
-* $j three-digit day of year
-* $m two-digit month
-* $b three-letter month (English locale only)
-* $d two-digit day of month
-* $H two-digit hour
-* $M two-digit minute
-* $S two-digit second
-* $(milli) three digit milliseconds since second boundary. (please use subsec instead of this)
-* $(micro) three digit microseconds since millisecond boundary. (please use subsec instead of this)
-* $(subsec,places=3) three digits are milliseconds. $(subsec,places=6) means the 6 digits are microseconds.
-* $v version number, decimal sort. $(v,alpha) is for alpha sort, and $(v,sep) for "x.y.z" Note sometimes the filename will contain a V before this, and this should be just the number like so: V$v
-* $o orbit number, arguments like $(o,id=crres) make this useful. see http://www.autoplot.org/developer.orbitTimeSpec#Orbits_in_Time_Ranges
-* $x ignore, match anything but don't interpret the field.
+<table border="0">
+    <tr>
+        <td valign="top">
+            <ul>
+                <li> $Y four-digit year
+                <li> $y two-digit year
+                <li> $j three-digit day of year
+                <li> $m two-digit month
+                <li> $b three-letter month (English locale only)
+                <li> $d two-digit day of month
+                <li> $H two-digit hour
+                <li> $M two-digit minute
+                <li> $S two-digit second   
+            </ul>
+        </td>
+        <td valign="top">
+            <ul>
+                <li> $(milli) three digit milliseconds since second boundary. (please use subsec instead of this)
+                <li> $(micro) three digit microseconds since millisecond boundary. (please use subsec instead of this)
+                <li> $(subsec,places=3) three digits are milliseconds. $(subsec,places=6) means the 6 digits are microseconds.
+                <li> $v version number, decimal sort. $(v,alpha) is for alpha sort, and $(v,sep) for "x.y.z" Note sometimes the filename will contain a V before this, and this should be just the number like so: V$v
+                <li> $o orbit number, arguments like $(o,id=crres) make this useful. see http://www.autoplot.org/developer.orbitTimeSpec#Orbits_in_Time_Ranges
+                <li> $x ignore, match anything but don't interpret the field.
+            </ul>
+        </td>
+    </tr>
+</table>
 
 [menubar]&rarr;Tools&rarr;Aggregate... can be used to create aggregations, where
 code will try to guess the aggregation automatically.  Often when tab 
@@ -180,7 +198,7 @@ detected, this will also be offered as a completion.
 
 
 ## URIs that Point to Data Servers
-Many URIs configure use of a web service to load data.  HAPI servers are an 
+Many URIs configure use of a web service to load data.  [HAPI servers](http://hapi-server.org) are an 
 example of this, where a parameter name and time range is all that's needed to
 retrieve data.  There are no files, but instead the Data Source will write 
 requests for the server and then interpret the stream of data into a form 
@@ -217,7 +235,7 @@ which says with the HAPI server located at
 http://datashop.elasticbeanstalk.com/hapi, from the dataset CASSINI_MAG_HI_RES,
 load the parameters SSO_X,SSO_Y,SSO_Z. Any group can set up a HAPI server using
 the documentation at http://hapi-server.org/.  A list of known HAPI servers is
-retrieved from https://github.com/hapi-server/servers/blob/master/all.txt,
+retrieved from [https://github.com/hapi-server/servers/blob/master/all.txt](https://github.com/hapi-server/servers/blob/master/all.txt),
 and once a HAPI server is manually entered in the GUI, it will appear in the 
 droplist of available servers.
 
