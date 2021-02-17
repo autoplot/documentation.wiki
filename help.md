@@ -283,9 +283,66 @@ address bar, the .vap file name followed by "?timerange=...", allowing a new
 timerange to be loaded.
 
 # Data Sources
-Now we'll survey different file types handled.
+Now we'll survey different file types handled.  Autoplot has "plug-ins" for 
+data sources, meaning when it launches, it checks to see who implements the
+DataSourceFactory interface, and each of these is associated with a file 
+extension.  For example, the ASCIIFileDataSourceFactory is associated with .txt 
+and .dat files.  When a URI is entered, the extension is identified, using a 
+file extension or an explicit identifier for the URI.  So "vap+cdaweb:..." 
+is handled by the plugin that knows how to get data from CDAWeb.  One can 
+explicitly identify a data source to use, for example "vap+bin:/tmp/ap/data.dat"
+will use the binary source even though the file has a .dat extension.
+
+Data Sources can also provide a DataSourceEditor, which is a GUI that knows how
+to construct URIs for a given data source.  For example, when a CDF file is 
+entered and the inspect button (<img src='image/buttons/inspect.png'>)
+pressed, the Data Source Editor for CDF Files loads the CDF file and shows 
+what is inside the file.
+
+For each of the data sources, an image of the Data Sources Editor as well as
+keywords found in the URIs.
 
 ## ASCII Files
+
+The ASCII Table reader reads in a flat ASCII file with one record per line. 
+Each line of the file is identified as a record or non-record. Autoplot URIs 
+are the name of the ascii file and parameters that specify how to parse the 
+file, listed below. A GUI is also provided that allows the URI to be created 
+graphically. This does not provide access to all the available controls, but is 
+easier to use.
+
+### Parameters
+* <b>fixedColumns</b> an optimized parser should be used since each row of the file has a fixed column width. By default the row are split into columns using a delimiter. The value may take several forms:
+  * value contains ",": specify column locations as in "0-10,20-34"
+  * value is int: specify the number of columns in each row. Actual may be less.
+  * value is unspecified: the first row is split to determine the column locations.
+* <b>columnCount</b> override the number of columns.
+* <b>column</b> identifies the field in each record to treat as the dependent variable. By default the columns are named field0, field1, field2, etc.
+* <b>depend0</b> identifies a field as the independent variable.
+* <b>rank2</b> when in the URL indicates that the dataset produced should be a rank 2 dataset, and the number of fixed columns indicates the number of elements per row. When the value contains a colon (:), this indicates a range. The range is <firstColumn>:<lastColumn exclusive> or <firstColumn>-<lastColumn inclusive>.
+  * value may be empty, meaning use all columns
+  * 1: means the second row and up.
+  * -5: means the last five rows.
+  * 20:24 means the four rows starting at the 21st row.
+  * field3:field6 three columns
+  * B_x_gsm-B_z_gsm three columns.
+* <b>depend1Labels</b> indicates the first record contains the labels for the rank 2 dataset. (&lt;firstColumn&gt;:&lt;lastColumn exclusive&gt;)
+* <b>depend1Values</b> indicates the first record contains the values for the rank 2 dataset (so it is displayed as a spectrogram). (&lt;firstColumn&gt;:&lt;lastColumn exclusive&gt;)
+* <b>skip</b> is an integer indicating the number of lines that should be skipped before processing begins.
+* <b>fill</b> is the number that indicates missing or fill data.
+* <b>timeFormat</b> specifies the time format, based on the Unix date command. "ISO8601" means the times are ISO8601 conforment, or use template with fields from #Wildcard_codes.
+* <b>time</b> specifies the field that is the time record. This also sets the independent variable.
+* <b>delim</b> identifies the delimiter character. By default, the first record is inspected for commas, tabs and then whitespace.
+* <b>comment</b> prefix string that indicates records to ignore.
+* <b>fill</b> values to be treated as fill data.
+* <b>where</b> constraint for the records, for example with a timerange or containing a string.
+  * where=field2.lt(100)
+  * where=field2.eg(1)
+  * where=field2.eq(rbspa) ordinal data can be used with eq.
+  * where=field2.within(4+to+40)
+  * where=field2.matches(Heater+Status+(On%7COff)) The plus is turned into a space, and %7C is a pipe character.
+* <b>label</b> concise label for the data
+* <b>title</b> one-line title for the data
 ## CDF Files
 ## HDF/NetCDF Files
 ## Aggregation
