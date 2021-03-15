@@ -3,7 +3,7 @@ the years support for additional controls has been added, namely some support fo
 Color control strings are added which can modify the graphics context.  And beyond that, Java/Jython codes can be plugged in 
 which allows any customization.
 
-Table of control strings and their rendering.
+A table of example control strings and their rendering follows.
 
 
 | Label Text      |      codes used      |  Rendering      |
