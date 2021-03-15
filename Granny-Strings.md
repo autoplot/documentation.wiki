@@ -1,5 +1,5 @@
 "Granny Strings" are from IDL are supported, so !A will move the pen up, and !N will return to its original level.  However over 
-the years support for additional controls has been added, namely some support for html, like <br>, and LaTeX is planned.  
+the years support for additional controls has been added, namely some support for html, like &lt;br&gt;, and LaTeX is planned.  
 Color control strings are added which can modify the graphics context.  And beyond that, Java/Jython codes can be plugged in 
 which allows any customization.
 
