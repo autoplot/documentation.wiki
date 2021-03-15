@@ -7,7 +7,7 @@ Table of control strings and their rendering.
 
 
 | Label Text      |      codes used      |  Rendering      |
-|-----------------|:--------------------:|----------------:|
+|-----------------|:---------------------|:---------------:|
 | cm!A2    |  !A is shift up | <img src='image/granny/cm_A2_.png'> |
 | cm!A2!nSM!BX!n    |  !n is return, !B is shift down | <img src='image/granny/cm_A2_nSM_BX_n.png'> |
 | Bulk!cFlow   |  !c is newline | <img src='image/granny/Bulk_cFlow.png'> |
