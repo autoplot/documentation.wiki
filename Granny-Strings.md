@@ -8,8 +8,8 @@ Table of control strings and their rendering.
 
 | Label Text      |      codes used      |  Rendering      |
 |-----------------|:--------------------:|----------------:|
-| cm!A2    |  !A is shift up | <img src='images/granny/cm_A2_.png'> |
-| cm!A2!nSM!BX!n    |  !n is return, !B is shift down | <img src='images/granny/cm_A2_nSM_BX_n.png'> |
-| Bulk!cFlow   |  !c is newline | <img src='images/granny/Bulk_cFlow.png'> |
-| Flow !(color;blue)Positive!(color) !(color;red)Negative!(color)  | colors, note <br>no argument<br>returns to default color |    <img src='Flow_color_Positive_Negative.png'> |
+| cm!A2    |  !A is shift up | <img src='image/granny/cm_A2_.png'> |
+| cm!A2!nSM!BX!n    |  !n is return, !B is shift down | <img src='image/granny/cm_A2_nSM_BX_n.png'> |
+| Bulk!cFlow   |  !c is newline | <img src='image/granny/Bulk_cFlow.png'> |
+| Flow !(color;blue)Positive!(color) !(color;red)Negative!(color)  | colors, note <br>no argument<br>returns to default color |    <img src='image/granny/Flow_color_Positive_Negative.png'> |
 
