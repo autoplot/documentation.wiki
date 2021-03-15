@@ -1,0 +1,15 @@
+"Granny Strings" are from IDL are supported, so !A will move the pen up, and !N will return to its original level.  However over 
+the years support for additional controls has been added, namely some support for html, like <br>, and LaTeX is planned.  
+Color control strings are added which can modify the graphics context.  And beyond that, Java/Jython codes can be plugged in 
+which allows any customization.
+
+Table of control strings and their rendering.
+
+
+| Label Text      |      codes used      |  Rendering      |
+|-----------------|:--------------------:|----------------:|
+| cm!A2    |  !A is shift up | <img src='images/granny/bangA.png'> |
+| cm!A2!nSM!BX!n    |  !n is return, !B is shift down | <img src='images/granny/bangBN.png'> |
+| Bulk!cFlow   |  !c is newline | <img src='images/granny/bangC.png'> |
+| Flow !(color;blue)Positive!(color) !(color;red)Negative!(color)  | colors, note <br>no argument<br>returns to default color |    <img src='images/granny/color.png'> |
+
