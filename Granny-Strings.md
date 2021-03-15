@@ -12,7 +12,7 @@ A table of example control strings and their rendering follows.
 | cm!A2!nSM!BX!n    |  !n is return, !B is shift down | <img src='image/granny/cm_A2_nSM_BX_n.png'> |
 | Bulk!cFlow   |  !c is newline | <img src='image/granny/Bulk_cFlow.png'> |
 | Bulk&lt;br&gt;Flow | &lt;br&gt; is also newline | <img src='image/granny/BulkltbrgtFlow.png'> |
-| Flow !(color;blue)Positive!(color) !(color;red)Negative!(color)  | colors, note <br>no argument<br>returns to default color |    <img src='image/granny/Flow_color_Positive_Negative.png'> |
+| Flow !(color;blue)Positive!(color) !(color;red)Negative!(color)  | colors, note no argument<br>returns to default color | <img src='image/granny/Flow_color_Positive_Negative.png'> |
 | !(color;SaddleBrown)&amp;#9608;!(color) Brown Points | Unicode block used,<br>to show color | <img src='image/granny/__color_SaddleBrown___9608___color__Brown_Points.png'> |
 | &amp;Delta;M Parameter | HTML Entities <a href='https://unicodelookup.com/#greek/1'>Table</a> | <img src='image/granny/_Delta_M_Parameter.png'> |
 | &amp;#9742; 555-1212 | HTML Entities | <img src='image/granny/__9742__555_1212.png'> |
