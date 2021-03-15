@@ -40,7 +40,7 @@ Table Of Contents
 # Annotations
 
 # Advanced Topics
-## [Granny Strings](granny_strings)
+## [Granny Strings](Granny-Strings)
 ## [Colors](colors)
 ## [Layout](layout)
 ## TimeSeriesBrowse and other Capabilities
