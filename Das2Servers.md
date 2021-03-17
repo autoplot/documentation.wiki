@@ -14,7 +14,7 @@ Autoplot supports Das2Servers, and is central to data analysis in the RPWG and o
 groups.  This data source supports discovery, so when the name of a Das2Server is known
 one can query the server for available data sets.
 
-<img src="" alt="das2server dialog">
+<img src="image/editors/das2serverEditor.png" alt="das2server dialog" width="400">
 
 The "Reader Parameters" area is a text box which can contain special parameters for 
 the server.  The server initializes a "Reader" to access the data and calculate a data
