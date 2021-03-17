@@ -16,4 +16,10 @@ one can query the server for available data sets.
 
 <img src="" alt="das2server dialog">
 
+The "Reader Parameters" area is a text box which can contain special parameters for 
+the server.  The server initializes a "Reader" to access the data and calculate a data
+response, and parameters here are passed into the Reader.  The "View DSDF" button will
+give some information about the parameters the reader accepts.  Note a transaction for
+describing the reader parameters has been planned for a while, and presumably at some
+time this dialog may become a GUI control panel.
 
