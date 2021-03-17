@@ -1,0 +1,19 @@
+A Das2Server is a data server introduced by the Radio and Plasma Wave Group (RPWG) 
+at the University of Iowa in 2002.  The server is still actively used for missions
+there, serving mostly time series parameters and spectrograms, and spectrograms
+that contain sampling mode changes.  This is still unusual, and it uses custom
+"Das2Streams" to communicate data with mode changes.  (QStreams were introduced to
+subsume this functionality, but both are still used.)  Another central feature to
+Das2Servers is their server-side data reduction.  The server typically sends over
+data at near pixel resolution, so the scientist can quickly get an overview of the 
+data and zoom in to a region of interest.  (Note reduction is done in the time 
+dimension, and there have been proposals for how this would be supported in multiple
+dimensions.)
+
+Autoplot supports Das2Servers, and is central to data analysis in the RPWG and other
+groups.  This data source supports discovery, so when the name of a Das2Server is known
+one can query the server for available data sets.
+
+<img src="" alt="das2server dialog">
+
+
