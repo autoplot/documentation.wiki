@@ -16,6 +16,12 @@ one can query the server for available data sets.
 
 <img src="image/editors/das2serverEditor.png" alt="das2server dialog" width="400">
 
+At the top of the dialog is a droplist of known Das2Servers.  Select a server from this
+list and the list below shows the data it contains is shown.  Any Das2Server can be
+accessed here, just enter its URL into the editable droplist.  Once data has been 
+plotted from a server and the URI is in the scientist's history (autoplot_data/bookmarks/history.txt),
+the Das2Server will appear on the list of known servers.
+
 The "Reader Parameters" area is a text box which can contain special parameters for 
 the server.  The server initializes a "Reader" to access the data and calculate a data
 response, and parameters here are passed into the Reader.  The "View DSDF" button will
