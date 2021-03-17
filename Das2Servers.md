@@ -29,3 +29,13 @@ give some information about the parameters the reader accepts.  Note a transacti
 describing the reader parameters has been planned for a while, and presumably at some
 time this dialog may become a GUI control panel.
 
+"Force Intrinsic Resolution" will tell the server to send over all data within the interval,
+and no server-side reduction is done.  "Sampling Interval" is used for some readers which
+can calculate their data at any resolution.  These are typically ephemerides (parameters
+describing position, such as Lat, Long, and L-Shell) which are calculated on the server by
+SPICE kernals.  Typically 60 seconds works fine when the orbits are many hours long.
+"TCA Item" can be used to select one of a set of 
+parameters to access.  For example, for ephemeris (a.k.a. TCAs), a set of useful parameters
+is sent over to annotate each tick of the x-axis.  You can select one of these parameters
+for plotting with this droplist.  When it does not show the names of the parameters, the
+parameter can be selected by index.
