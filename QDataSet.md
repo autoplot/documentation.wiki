@@ -17,10 +17,32 @@ asserting dependencies.  The lengths measured over time provide a nice starting 
 a QDataSet, which can have metadata describing its name and its units:
 
 ~~~~~
-assert isinstance( length, QDataSet )
-print length.property( QDataSet.UNITS )   # 'cm'
-print length.length()                     # 100
-print length[0]                           # '2.54 cm'
+assert isinstance( ll, QDataSet )
+print ll.property( QDataSet.UNITS )   # 'cm'
+print ll.length()                     # 100
+print ll[0]                           # '2.54 cm'
+~~~~~
+
+The times that each measurement is collected are also in a QDataSet:
+~~~~~
+assert isinstance( tt, QDataSet )
+print tt.property( QDataSet.UNITS )   # 'seconds since 2000-01-01T00:00Z'
+print tt.length()                     # 100
+print tt[0]                           # '2021-03-29T14:20:23.343Z'
+~~~~~
+
+These two are connected by the 'DEPEND_0' property.  DEPEND_0 is a QDataSet that
+shows why the data is changing.  
+
+~~~~~
+plot( ll.property( QDataSet.DEPEND_0 ), ll )    # tt is returned
+~~~~~
+
+So here you can see how ll "carries around" the time tags for each measurement.  Not surprisingly, 
+Autoplot will look to see if there is a DEPEND_0, and use it automatically.
+
+~~~~~
+plot( ll )
 ~~~~~
 
 ### Nominal, Interval, and Ratiometric Data
