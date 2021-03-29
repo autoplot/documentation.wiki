@@ -39,10 +39,29 @@ plot( ll.property( QDataSet.DEPEND_0 ), ll )    # tt is returned
 ~~~~~
 
 So here you can see how ll "carries around" the time tags for each measurement.  Not surprisingly, 
-Autoplot will look to see if there is a DEPEND_0, and use it automatically.
+Autoplot will look to see if there is a DEPEND_0, and use it automatically:
 
 ~~~~~
 plot( ll )
+~~~~~
+
+Note that since ll can also carry around units, our routine which takes these length measurements 
+doesn't need to describe to the human using it what the units should be.  It can simply look
+at the data and use the units within.
+
+~~~~~
+if ( ll.property(QDataSet.UNITS)!=Units.lookup('cm') ):
+    raise exception('data must be in cm')
+~~~~~
+
+## Names, Labels, and Titles
+Autoplot lets the scientists discover the data.  QDataSets allow for this by having metadata which 
+describes data.  
+
+~~~~~
+print ll.property( QDataSet.NAME )   # a short name useful for a variable name, like 'length'.  This should be a legal Python identifier.
+print ll.property( QDataSet.LABEL )  # a short human label to display with the data, used for a Y-axis label, for example.
+print ll.property( QDataSet.TITLE )  # a longer label, suitable for an axis title.
 ~~~~~
 
 ### Nominal, Interval, and Ratiometric Data
