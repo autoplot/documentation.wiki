@@ -1,4 +1,3 @@
-# QDataSet
 QDataSet is the name of the data representation within Autoplot.  Every system ends up having to represent its data in
 some format.  For example, suppose you are building an analysis that needs to handle length measurements as a function 
 of time.  You could accept two arrays, one for the times and one for the lengths.  What units is the length in?  Your
