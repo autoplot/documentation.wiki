@@ -1,16 +1,25 @@
-# Introduction to QDataSet
+# QDataSet
 QDataSet is the name of the data representation within Autoplot.  Every system ends up having to represent its data in
 some format.  For example, suppose you are building an analysis that needs to handle length measurements as a function 
-of time.  You could accept two arrays, one for the times and one for the lengths.  What units is the length in?  Your 
+of time.  You could accept two arrays, one for the times and one for the lengths.  What units is the length in?  Your
 documentation would state that the lengths must be expressed in meters.  How is time represented?  The documentation
 could then state that the times need to be integer milliseconds since the midnight of the day they were collected?  You
 can see that with simple arrays, documentation (which is only understood by a human) is needed.  Most systems end up 
 developing a standard data representation model to handle data.  The complexity of this model is often unnecessary, 
-incrementatally developed as new types of data were introduced into the system.  QDataSet was developed as a response to
+incrementally developed as new types of data were introduced into the system.  QDataSet was developed as a response to
 many failed data models, learning from them in hopes to provide a general-purpose system for modeling data.  All
 data in Autoplot is handled with this model, demonstrating its flexibility and extensibility.
 
+## Introduction to QDataSet
+QDataSet is designed to model anything from a scalar number to spacecraft operating in different sampling modes.  QDataSets
+are essentially arrays with metadata properties attached to them.  One can declare that one QDataSet depends on another,
+asserting dependencies.  The lengths measured over time provide a nice starting point.  The length measurements are stored in
+a QDataSet, which can have metadata describing its name and its units:
 
+   assert isinstance( length, QDataSet )
+   print length.property( QDataSet.UNITS )   # 'cm'
+   print length.length()                     # 100
+   print length[0]                           # '2.54 cm'
 
 
 
