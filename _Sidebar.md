@@ -48,6 +48,7 @@ Table Of Contents
 ## Caching
 ## Autoranging
 ## Managing Autoplot's Data Cache
+## [Manual Ticks](tickValues)
 
 # QDataSet Data Model
 ## QDataSet Overview
