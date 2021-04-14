@@ -9,5 +9,6 @@ Here are some examples:
 * +20  major ticks every 20 units.
 * +20/5 major ticks every 20 units, with 5 minor divisions.
 * *100 major ticks every two decades
+* *10/10 normal log ticks, with 10 minor divisions.
 * 20,30,40,50  ticks at these locations.
 * 20,30,40,50/2,4,6 major ticks at the locations, with minor ticks at 22,24,26,32,34,36, etc.
