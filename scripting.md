@@ -35,10 +35,10 @@ Options&rarr;Enable Feature&rarr;Script Panel will reveal a tab named "script"
 where scripts may be entered and executed. The editor provides simple 
 completions for this environment. To see completions, enter TAB or ctrl-space.
 
-The editor also has a control for the context where the script will be run.  You
-may know already that there are two kinds of scripts: application context and
-data source context.  Data source context scripts know only what's needed to
-load data.  These might be called by a server and used to send data to a 
+The editor also has a control for the context where the script will be run.  
+There are two kinds of scripts: application context and data source context.  
+Data source context scripts know only what's needed to load data.  These might 
+be a URI in a .vap file, called by a server, or used to send data to a 
 remote client.  These don't have the command "plot," for example, because the 
 Autoplot application isn't running--just its libraries.  The other context is
 the application context, and this has access to everything, including references
@@ -67,14 +67,15 @@ can reside on a web site so that anyone can use them from anywhere.
 These scripts access the application itself. Take the following:
 
 ~~~~~
-trs= generateTimeRanges( '$Y-$m-$d', '2010-January' )
+trs= generateTimeRanges( '$Y-$m-$d', '2020-January' )
 for tr in trs:
    plot( 'vap+cdaweb:ds=AC_H0_MFI&id=Magnitude&timerange='+tr )
    writeToPng( '/tmp/ap/%s.png' % tr )
 ~~~~~
 
 This script would run the application through each day of the month January 
-2010, making images of each day.  All commands are available in the application context.
+2020, making images of each day.  All commands are available in the application 
+context.
 
 Examples are available at 
 https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/Autoplot/src/scripts/, http://autoplot/cookbook#Scripting, and https://github.com/autoplot/dev/.
@@ -84,8 +85,9 @@ describes the additional commands available in this Jython Application Context.
 Note the symbol "dom" is also available in Application Context scripts, and is
 the state of the application canvas.
 
-Application context scripts are saved with the extension ".jy" and application-context scripts can be run from memory.  That is, they
-can be run from the editor without first saving the script to a file.
+Application context scripts are saved with the extension ".jy" and 
+application-context scripts can be run from memory.  That is, they can be run 
+from the editor without first saving the script to a file.
 
 # Getting Started
 This document hopes to introduce scripting sufficiently that the scientist will
@@ -101,15 +103,14 @@ of commonly used commands to introduce scripting.
 |plot|plot the data set|`plot(ds,ytitle='14MB'`)|
 |trim|trim the data to the indeces or range|`tr='2000-01-19T01:00/2000-01-20T10:00'`<br>`ds=trim(ds,datumRange(tr))`|
 |where|return indeces where the condition is true|`r=where(ds.gt(1e5))`|
-|sum|return the sum of the data|`print(sum(ds[where(ds.gt(1e5))]))`|
+|sum|return the sum of the data|`print(sum(ds[r]))`|
 |reduceMax|return the maximum value found in rows of the dataset|`plot(reduceMax(ds,1))`|
 |synchronize|synchronize data to the same timetags by finding nearest neighbors|`(ds1,ds2)=synchronize(ds0,(ds1,ds2))`|
 
 You can try each of these commands interactively in the log console at the "AP>"
-prompt, or
-in the script panel.  If your console is not enabled, activate it with 
-[menubar]&rarr;Options&rarr;Enable Feature&rarr;Log Console.  You will also want
-to enable the script panel as well.
+prompt, or in the script panel.  If your console is not enabled, activate it 
+with [menubar]&rarr;Options&rarr;Enable Feature&rarr;Log Console.  You will also
+want to enable the script panel as well.
 
 Here is an example script you can try:
 ~~~~~
@@ -118,9 +119,9 @@ r=where(ds.gt(1e5))
 plot(ds[r],title='My Data')
 ~~~~~
 
-The first line loads the data into the variable "ds" using the variable monitor
-to provide a way to get progress feedback.  When a script is run, a number of 
-variables are already defined, like monitor.  The variable ds is a QDataSet, 
+The first line loads the data into the variable "`ds`" using the variable 
+`monitor` to provide progress feedback.  When a script is run, a number of 
+variables are already defined, like `monitor`.  The variable `ds` is a QDataSet, 
 which is like an array in any other language, but can also carry metadata and 
 also contains the time tags.
 
@@ -136,12 +137,14 @@ The third command plots the subset of the data where the condition is true,
 using "My Data" for the title of the plot.
 
 <img src="image/completions.png" width=300><br>
-Tab completions are useful for looking up command documentation.  
+Tab completions are useful for looking up command documentation.  You might have
+spend some time poking around the documentation seeing the hundreds of commands
+which are available.
 
 ## Data Set Operators
-Jython allows operator overloading, so operators like +,-,*, and / are supported.  In Jython,
-** is the "pow" operator (ds**2 squares each element).  Additional "infix" operators go
-in between datasets:
+Jython allows operator overloading, so operators like +,-,*, and / are 
+supported.  In Jython, ** is the "pow" operator (ds**2 squares each element).  
+Additional "infix" operators go in between datasets:
 
 |name|example|description|
 |:----|:----|:----|
@@ -152,17 +155,9 @@ in between datasets:
 |eq| ds.eq(10.) | returns 1 where ds is equal to 10.|
 |ne| ds.ne(10.) | returns 1 where ne is equal to 10.| 
 
-Note that all operators propagate fill values.  For example, if ds[10] is a fill value, then
- dsnew = ds*1.2 
+Note that all operators propagate fill values.  For example, if ds[10] is a fill
+value, then dsnew = ds*1.2 
 will also have a fill value at dsnew[10].
-
-
-
-
-
-
-
-
 
 # Building Scripts
 
@@ -183,9 +178,9 @@ for i in xrange(100):                        # xrange(200) iterates through 0,1,
 monitor.finished()     # indicate the task is complete
 ~~~~~
 A well-written script will use the monitor to effectively convey information to
-the person running it. Imagine the scientist is the CEO of a company, and the script is the
-Manager of a process. The process is implemented by a Worker. All three parties
-use the progress monitor. The Worker calls setProgressMessage and 
+the person running it. Imagine the scientist is the CEO of a company, and the 
+script is the Manager of a process. The process is implemented by a Worker. All 
+three parties use the progress monitor. The Worker calls setProgressMessage and 
 setTaskProgress to convey the state of the task. The Worker checks isCancelled 
 to see if they can abort the process. The Manager calls setLabel to convey the 
 overall goal of the progress. Typically Autoplot will play the role of the 
@@ -196,7 +191,7 @@ descriptive.
 ## Adding Controls
 Controls are added to the script using the "getParam" call.  This call will 
 get numbers, strings, URIs, and other types, using named parameters.  Default 
-values must be specified as well, and a single-line label may be used
+values must be specified as well, and a single-line label is used
 to describe the control.  These controls are usually provided to the scientist
 using the script as a Java GUI control, but using a call like this allows 
 scripts to be called from the command line with command line arguments, or from
@@ -208,6 +203,7 @@ i= getParam( 'i', 100, 'array size' )              # gets an integer parameter.
 f= getParam( 'f', 100.0, 'volume' )                # gets a float parameter. 
 e= getParam( 'e', 'RBSPA', 'spacecraft', [ 'RBSPA', 'RBSPB' ] )   # enumeration with the values given
 b= getParam( 'v', 'F', 'apply correction', [ 'T', 'F' ] )         # booleans are just enumerations with the values 'T' and 'F'
+b= getParam( 'b', False, 'apply correction', [ True, False ] )    # Python booleans can be used as well
 l= getParam( 'l', 0, 'threshold', 
              { 'labels':['all','<20','20-50','>50'], 'values':[0,1,2,3] } ) # labels provided for each value of enumeration.
 ~~~~~
@@ -218,9 +214,9 @@ range from min datum to max datum, often used for time ranges, "URIs" which
 locate data, and "URLs" which locate web resources. Note files are not a type, 
 and URLs can be used for this purpose with the "file:" prefix.
 
-This is mostly used for .jyds scripts that create new datasets, but all script 
-types can use this command. The jyds plugin creates a GUI by simplifying the 
-script to just getParam calls and trivial commands.
+Autoplot simplifies the script to just the getParam calls and code needed
+to run them (range(1,4) returns 1,2,3,4 for example) running the simplified
+script to create the GUI.
 
 Enumerations are supported as well, where a list of possible values is 
 enumerated. For example:
@@ -237,8 +233,8 @@ correct= getParam( 'correct', 'T', 'perform correction on the data', [ 'T', 'F' 
 if correct=='T': doCorrection()
 ~~~~~
 Note you cannot use the result as a boolean in the Jython code. You must 
-compare it to 'T'.  With Autoplot 2020, you can finally use booleans to avoid this
-problem:
+compare it to 'T'.  With Autoplot 2020, you can finally use booleans to avoid 
+this problem:
 ~~~~~
 correct= getParam( 'correct', True, 'perform correction on the data', [ True, False ] )
 if correct: doCorrection()
@@ -252,7 +248,7 @@ java -cp autoplot.jar org.autoplot.AutoplotUI --script /tmp/myscript.jy sensor=r
 ~~~~~
 
 ## Exceptions and Logging
-Often a process will typically execute, but we know exceptional cases may occur 
+Often a when running a process, we know exceptional cases may occur 
 and we want to invoke special code to handle them. For example, we may open a 
 sequence of files, and if one is misformatted, we want to log it to a file and 
 carry on with processing other files.
@@ -354,6 +350,14 @@ tested using .vap files.  Often scripts are provided by others which demonstrate
 a bug, and these scripts are incorporated into the testing environment to ensure
 the bug doesn't return.
 
+# Run Batch
+Another use for scripts is creating batch jobs.  A script is created which 
+takes one or two parameters, and the "Run Batch Tool" at 
+[menubar]->Tools->"Run Batch" will load up a script, and will generate inputs
+for the script.  The job is then run, and blue or red dots show successful and
+failed runs, and the standard output from each run is kept.  Optionally, the
+tool will also capture the canvas image at the end of each run.
+
 # Relation Between .jy, .jyds, and .vap Files
 With two types of Jython scripts running around, it can be confusing as to 
 what is used where.  A .jy script can do everything Java and Autoplot can do,
@@ -396,7 +400,7 @@ demonstrate commands.  Note these scripts typically have dates for names, but
 they are easily searched.  (See the upper-left search box, as of January 2020.)
 
 # Miscellaneous notes
-Note the completions use a trick to work, and that is to refactor the script to
+Note the completions use a trick to work, and that is to rewrite the script to
 an equivalent script which can be executed immediately. This works by reducing
 the script to just imports, constructor calls, and to a number of routines
 which are known to be quick. This doesn't always work, but provides
@@ -406,3 +410,40 @@ possible that a constructor call is very slow, which would hang completions, but
 this assumption has been effective. Last, there may be some side effects that
 occur as well, like GUIs created. The completions are getting more attention
 than before as many more people are using the editor, and this code is maturing.
+
+# Ops
+All scripts import many routines to provide an environment for processing.  
+These are commands like "abs" which return the absolute value of each element in
+the argument, or "fftPower" which performs FFTs on waveform data to create 
+spectrograms.  Here is a list of all commands available, and note this will
+need periodic updating and will often be out-of-date.  
+http://autoplot.org/developer.scripting#Ops
+This may seem like an incomplete and arbitrary list, and it is to some degree.
+Autoplot is used extensively by a number of workgroups, and as new commands are
+needed they are added.  You should feel free to make requests for new commands!
+
+# Importing Libraries
+Often a Java library exists, which contains a code needed for analysis.  For
+example, the Apache Math library was once like this, and is now built-in to
+Autoplot.  Another example application would be importing a library which can
+write mp4 files.  While this may eventually become part of Autoplot as well,
+it can also be imported /at runtime/.  This is a unique feature of Java combined
+with Autoplot's downloading abilities.  The following code can be run in 
+Autoplot:
+
+~~~~~
+d= 'http://central.maven.org/maven2/org/jcodec/'
+import sys
+addToSearchPath( sys.path,d+'jcodec/0.2.2/jcodec-0.2.2.jar',monitor.getSubtaskMonitor('load jar'))
+addToSearchPath( sys.path,d+'jcodec-javase/0.2.2/jcodec-javase-0.2.2.jar',monitor.getSubtaskMonitor('load jar'))
+~~~~~
+
+and the script is now able to import the library to make MP4 files.  See
+https://github.com/autoplot/dev/blob/master/demos/2019/20190302/encodePngwalkMpg.jy 
+which takes each frame from a PNG Walk and encodes it into an MP4 movie file.
+
+Note there are real security concerns with this, and this feature should be used
+carefully.  Any script could delete files on your computer, but ideally you can 
+see that this will happen in the script.  Loading in a remote jar file does not
+have this transparency.  Also coming soon is a new "sandbox mode" which will 
+prevent codes from damaging your computer.
