@@ -412,20 +412,21 @@ occur as well, like GUIs created. The completions are getting more attention
 than before as many more people are using the editor, and this code is maturing.
 
 # Ops
-All scripts import many routines to provide an environment for processing.  
-These are commands like "abs" which return the absolute value of each element in
+All scripts import many routines to provide an environment for processing.  These 
+are commands like "abs" which return the absolute value of each element in
 the argument, or "fftPower" which performs FFTs on waveform data to create 
 spectrograms.  Here is a list of all commands available, and note this will
-need periodic updating and will often be out-of-date.  
-http://autoplot.org/developer.scripting#Ops
-This may seem like an incomplete and arbitrary list, and it is to some degree.
+need periodic updating and will often be 
+out-of-date: [http://autoplot.org/developer.scripting#Ops].
+This may seem like an incomplete and arbitrary list, and it is, to some degree.
 Autoplot is used extensively by a number of workgroups, and as new commands are
 needed they are added.  You should feel free to make requests for new commands!
 
 # Importing Libraries
-Often a Java library exists, which contains a code needed for analysis.  For
-example, the Apache Math library was once like this, and is now built-in to
-Autoplot.  Another example application would be importing a library which can
+Often a Java library exists which contains a code needed for analysis.  For
+example, the Apache Math library was once like this, containing codes for 
+non-linear optimization and .  (It is now built-in to
+Autoplot.)  Another example application would be importing a library which can
 write mp4 files.  While this may eventually become part of Autoplot as well,
 it can also be imported /at runtime/.  This is a unique feature of Java combined
 with Autoplot's downloading abilities.  The following code can be run in 
@@ -442,8 +443,9 @@ and the script is now able to import the library to make MP4 files.  See
 https://github.com/autoplot/dev/blob/master/demos/2019/20190302/encodePngwalkMpg.jy 
 which takes each frame from a PNG Walk and encodes it into an MP4 movie file.
 
-Note there are real security concerns with this, and this feature should be used
-carefully.  Any script could delete files on your computer, but ideally you can 
-see that this will happen in the script.  Loading in a remote jar file does not
-have this transparency.  Also coming soon is a new "sandbox mode" which will 
-prevent codes from damaging your computer.
+Note there are new security concerns with this, and this feature should be used
+carefully, using jars from a trusted source.  A hostile script could delete 
+files on your computer, but you can see the malicious code in the script.  
+Loading in and using a remote jar file does not have this transparency.  Also 
+coming soon is a new "sandbox mode" which will prevent codes from damaging your 
+computer.
