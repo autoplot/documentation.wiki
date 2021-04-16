@@ -417,7 +417,7 @@ are commands like "abs" which return the absolute value of each element in
 the argument, or "fftPower" which performs FFTs on waveform data to create 
 spectrograms.  Here is a list of all commands available, and note this will
 need periodic updating and will often be 
-out-of-date: [http://autoplot.org/developer.scripting#Ops].
+out-of-date: http://autoplot.org/developer.scripting#Ops .
 This may seem like an incomplete and arbitrary list, and it is, to some degree.
 Autoplot is used extensively by a number of workgroups, and as new commands are
 needed they are added.  You should feel free to make requests for new commands!
