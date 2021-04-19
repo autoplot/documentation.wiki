@@ -35,7 +35,11 @@ Table Of Contents
 ## Additional controls
 ## Aggregation
 
-# PNGWalk Tool
+# Tools
+## PNGWalk Tool
+## Data Mash Up
+## Events List
+## Run Batch
 
 # Annotations
 
