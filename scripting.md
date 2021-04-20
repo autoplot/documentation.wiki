@@ -449,3 +449,6 @@ files on your computer, but you can see the malicious code in the script.
 Loading in and using a remote jar file does not have this transparency.  Also 
 coming soon is a new "sandbox mode" which will prevent codes from damaging your 
 computer.
+
+# Notes
+There should be a paragraph on good practices.  These should include: verifying inputs and assumptions (does the directory contain files?).  A script with no parameters should run.  This allows one to verify that the script works as the last time we used it.
