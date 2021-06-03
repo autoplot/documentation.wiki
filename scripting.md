@@ -269,7 +269,7 @@ java -cp autoplot.jar org.autoplot.AutoplotUI --script /tmp/myscript.jy sensor=r
 ~~~~~
 
 ## Exceptions and Logging
-Often a when running a process, we know exceptional cases may occur 
+Often when running a process, we know exceptional cases may occur 
 and we want to invoke special code to handle them. For example, we may open a 
 sequence of files, and if one is misformatted, we want to log it to a file and 
 carry on with processing other files.
