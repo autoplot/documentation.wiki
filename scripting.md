@@ -1,4 +1,4 @@
-Purpose: Long awaited refresh of scripting documentation.
+Purpose: Long-awaited refresh of scripting documentation.
 
 # Introduction to Scripting
 Autoplot uses the programming language Jython to provide scripting.  This is 
@@ -27,6 +27,21 @@ views of images, and then assigns the absolute difference to the variable
 "result."  This variable could then be plotted, for example, or we might look
 for the greatest difference. 
 
+# Autoplot Jython scripts are Jython plus other stuff
+Autoplot scripts have useful symbols and objects imported automatically.
+We made a decision early on to make scripts easy to write instead of more
+portable Jython scripts, because the goal was to provide a scripting environment
+and that this was done with Jython or Python wasn't seen as important.  Since
+this decision was made, Python has become quite popular in the space physics
+community, and those familiar with Python might find the automatic imports
+offensive.  Because of this, Autoplot Jython scripts are given the extension
+.jy or .jyds instead of .py.  
+
+Some 200-300 commands are imported automatically, including "getDataSet" and 
+"abs".  A number of useful objects are also brought into the environment,
+such as "dom" which is the state of the application, and "monitor" which can 
+report the progress when a task takes a while to perform.
+
 # Script Editor
 <img align="right" src="image/ScriptEditor.png" width="200">
 
@@ -35,23 +50,23 @@ Options&rarr;Enable Feature&rarr;Script Panel will reveal a tab named "script"
 where scripts may be entered and executed. The editor provides simple 
 completions for this environment. To see completions, enter TAB or ctrl-space.
 
-The editor also has a control for the context where the script will be run.  
-There are two kinds of scripts: application context and data source context.  
-Data source context scripts know only what's needed to load data.  These might 
-be a URI in a .vap file, called by a server, or used to send data to a 
-remote client.  These don't have the command "plot," for example, because the 
-Autoplot application isn't running--just its libraries.  The other context is
-the application context, and this has access to everything, including references
-to the running application.  These can load dataset URIs making plots, respond
-to mouse events, and create new plot rendering types.
+The editor also has a control for the context where the script will be 
+run.  There are two kinds of scripts: application context and data source 
+context.  Data source context scripts know only what's needed to load 
+data.  These might be a URI in a .vap file, called by a server, or used to send 
+data to a remote client.  These don't have the command "plot," for example, 
+because the Autoplot application isn't running&ndash;just its libraries.  The other 
+context is the application context, and this has access to everything, including 
+references to the running application.  These can load dataset URIs making 
+plots, respond to mouse events, and create new plot rendering types.
 
 # Data Source Context
-Here scripts can load in data and return a new dataset (or datasets). This is 
-the "data source context" and these are files that can be used as if they were 
-datasets. If the above script were saved in the file 
+Data Source Context scripts can load in data and return a new dataset 
+(or datasets). These are files that can 
+be used as if they were datasets. If the above script were saved in the file 
 "http://autoplot.org/data/imageDiff.jyds," then 
-http://autoplot.org/data/imageDiff.jyds?result would refer to this dataset. 
-(Note "result" is what's plotted by default.)
+http://autoplot.org/data/imageDiff.jyds?result would refer to this 
+dataset.  (Note "result" is what's plotted by default.)
 This allows scientists to publish operations done to data as well as data 
 itself. Note these scripts are unaware of the Autoplot application, they can 
 load and operate on data, but they cannot plot it. Commands available in this 
@@ -119,19 +134,20 @@ r=where(ds.gt(1e5))
 plot(ds[r],title='My Data')
 ~~~~~
 
-The first line loads the data into the variable "`ds`" using the variable 
+The first line loads the data into the variable `ds` using the variable 
 `monitor` to provide progress feedback.  When a script is run, a number of 
 variables are already defined, like `monitor`.  The variable `ds` is a QDataSet, 
 which is like an array in any other language, but can also carry metadata and 
 also contains the time tags.
 
-The second line uses the "where" command, which is much like the IDL where 
+The second line uses the "where" command, which is much like the IDL "where"
 command, to return a list of indices showing where the condition is true.  Note
 that ds is a two-index dataset, or "rank 2" dataset, containing measurements
-for each time and energy of the dataset.  The variable "r" is also rank 2, but
-the first index is for the count of true positions, and the second index is for
-the number of indices.  So ds[r[0,0],r[0,1]] is the first value where the 
-condition is true, and ds[r[-1,0],r[-1,1]] is the last.
+for each time and energy of the dataset.  The result `r` is also rank 2, but
+the first index has a value for each position where the condition is true, and 
+the second index is for the position within each record.  So ds[r[0,0],r[0,1]] 
+is the first value where the condition is true, and ds[r[-1,0],r[-1,1]] is the 
+last.
 
 The third command plots the subset of the data where the condition is true, 
 using "My Data" for the title of the plot.
@@ -143,27 +159,32 @@ which are available.
 
 ## Data Set Operators
 Jython allows operator overloading, so operators like +,-,*, and / are 
-supported.  In Jython, ** is the "pow" operator (ds**2 squares each element).  
+supported.  So if `A` and `B` are datasets, then `C=A*B` will perform `C[i]=A[i]*B[i]`
+for each value of `i`.  This is similar to Matlab and IDL.  Note if A is 
+rank 1 and B is rank 2, Autoplot will perform `C[i,j]=A[i]*B[i,j]`.
+In Jython, `**` ("star star") is the "pow" operator (`ds**2` squares each element), 
+not `^` ("caret").
+
 Additional "infix" operators go in between datasets:
 
 |name|example|description|
 |:----|:----|:----|
-|gt| ds.gt(10.) | returns 1 (True) where ds is greater than 10.|
-|ge| ds.ge(10.) | returns 1 where ds is greater than or equal to 10.|
-|lt| ds.lt(10.) | returns 1 (True) where ds is less that than 10.|
-|le| ds.le(10.) | returns 1 where ds is less than or equal to 10.|
-|eq| ds.eq(10.) | returns 1 where ds is equal to 10.|
-|ne| ds.ne(10.) | returns 1 where ne is equal to 10.| 
+|gt| `A.gt(10.)` | returns 1 (True) where `A` is greater than 10.|
+|ge| `A.ge(10.)` | returns 1 where `A` is greater than or equal to 10.|
+|lt| `A.lt(10.)` | returns 1 (True) where `A` is less that than 10.|
+|le| `A.le(10.)` | returns 1 where `A` is less than or equal to 10.|
+|eq| `A.eq(10.)` | returns 1 where `A` is equal to 10.|
+|ne| `A.ne(10.)` | returns 1 where `A` is not equal to 10.| 
 
-Note that all operators propagate fill values.  For example, if ds[10] is a fill
-value, then dsnew = ds*1.2 
-will also have a fill value at dsnew[10].
+Note that all operators propagate fill values.  For example, if `A[10]` is a fill
+value, then `C = A*1.2`
+will also have a fill value at `C[10]`.
 
 # Building Scripts
 
 ## Use of Progress Monitor
 All scripts have a progress monitor that can be used to provide feedback to 
-the script's invoker.  This is the variable 'monitor' and is used like so:
+the script's invoker.  This is the variable `monitor` and is used like so:
 ~~~~~
 monitor.setTaskSize(200)                     # the number of steps (arbitrary units)
 monitor.started()                            # the task is started  
@@ -178,11 +199,11 @@ for i in xrange(100):                        # xrange(200) iterates through 0,1,
 monitor.finished()     # indicate the task is complete
 ~~~~~
 A well-written script will use the monitor to effectively convey information to
-the person running it. Imagine the scientist is the CEO of a company, and the 
+the person running it. Imagine the scientist is the head of a company, and the 
 script is the Manager of a process. The process is implemented by a Worker. All 
 three parties use the progress monitor. The Worker calls setProgressMessage and 
 setTaskProgress to convey the state of the task. The Worker checks isCancelled 
-to see if they can abort the process. The Manager calls setLabel to convey the 
+to see if they should quit the process. The Manager calls setLabel to convey the 
 overall goal of the progress. Typically Autoplot will play the role of the 
 Manager, setting the label "loading data" or "executing script", but it is 
 acceptable for the script to take on this role as well, since it can be more 
@@ -191,16 +212,16 @@ descriptive.
 ## Adding Controls
 Controls are added to the script using the "getParam" call.  This call will 
 get numbers, strings, URIs, and other types, using named parameters.  Default 
-values must be specified as well, and a single-line label is used
+values must be specified as well, and a single-line text label is used
 to describe the control.  These controls are usually provided to the scientist
 using the script as a Java GUI control, but using a call like this allows 
 scripts to be called from the command line with command line arguments, or from
 a web server where HTML is used to create the controls.
 ~~~~~
-s= getParam( 's', 'deflt', 'label to describe' )   # gets a string parameter, with default value "deflt"
-f= getParam( 'f', 2.34, 'label to describe' )      # gets a float parameter, with default value 2.34
-i= getParam( 'i', 100, 'array size' )              # gets an integer parameter.  
-f= getParam( 'f', 100.0, 'volume' )                # gets a float parameter. 
+s= getParam( 's', 'deflt', 'string parameter' )                   # gets a string parameter, with default value "deflt"
+f= getParam( 'f', 2.34, 'floating point parameter' )              # gets a float parameter, with default value 2.34
+i= getParam( 'i', 100, 'array size' )                             # gets an integer parameter.  
+f= getParam( 'f', 100.0, 'volume' )                               # gets a float parameter. 
 e= getParam( 'e', 'RBSPA', 'spacecraft', [ 'RBSPA', 'RBSPB' ] )   # enumeration with the values given
 b= getParam( 'v', 'F', 'apply correction', [ 'T', 'F' ] )         # booleans are just enumerations with the values 'T' and 'F'
 b= getParam( 'b', False, 'apply correction', [ True, False ] )    # Python booleans can be used as well
@@ -215,7 +236,7 @@ locate data, and "URLs" which locate web resources. Note files are not a type,
 and URLs can be used for this purpose with the "file:" prefix.
 
 Autoplot simplifies the script to just the getParam calls and code needed
-to run them (range(1,4) returns 1,2,3,4 for example) running the simplified
+to run them (range(1,4) returns 1,2,3 for example) running the simplified
 script to create the GUI.
 
 Enumerations are supported as well, where a list of possible values is 
@@ -301,7 +322,7 @@ containing "controller" like in dom.plots[0].controller.isPendingChanges().  The
 plot's controller node is added to manage the run-time data needed for managing 
 the plot.  This also provides access to the Das2 objects which are used to 
 implement the plot, and additional functionality is provided by these.  (Das2 is
-the graphics library used to create Autoplot.)  Last the controller node may
+the graphics library used to create Autoplot.)  Last, the controller node may
 provide functions useful in scripts like 
 dom.controller.addConnector(dom.plots[0],dom.plots[1]).
 
@@ -309,7 +330,7 @@ PWD is allowed in scripts to refer to folder containing the script. This is a
 string containing the URI location of the script, be it on a local hard drive or
 a remote web folder. This will always end with a slash, and will often start 
 with "http://" or "file://". The script editor tab allows a script to be 
-composed without saving it to a file.  In this case, PWD is not defined.
+composed and run without saving it to a file.  In this case, PWD is not defined.
 
 # More Utility
 Scripts have a central role in Autoplot.  While Autoplot makes it easy to plot
@@ -451,4 +472,13 @@ coming soon is a new "sandbox mode" which will prevent codes from damaging your
 computer.
 
 # Notes
-There should be a paragraph on good practices.  These should include: verifying inputs and assumptions (does the directory contain files?).  A script with no parameters should run.  This allows one to verify that the script works as the last time we used it.
+There should be a paragraph on good practices.  These should include: verifying 
+inputs and assumptions (does the directory contain files?).  A script with no 
+parameters should run.  This allows one to verify that the script works as the 
+last time we used it.
+
+In 2020, we tried to identify "skill levels" for a script.  This would separate
+scripts into beginner, intermediate, and expert scripts, and might provide a 
+newbie some solace when a script has strange parts they haven't seen.  For
+example, a beginner script would not have any imports.  I'm not
+sure where this was documented, but this should be recovered or recreated.
