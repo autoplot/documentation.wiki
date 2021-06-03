@@ -274,7 +274,7 @@ and we want to invoke special code to handle them. For example, we may open a
 sequence of files, and if one is misformatted, we want to log it to a file and 
 carry on with processing other files.
 
-In Jython we use try/exception blocks, something like:
+In Jython we use try/except blocks, something like:
 ~~~~~
 try: 
     plot( uri )
