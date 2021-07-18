@@ -70,7 +70,7 @@ can easily share commonly used data sets.
 Autoplot comes with a set of bookmarked URIs under the "Demos" folder.  These show 
 some of the different types of data that can be loaded.  For example, "Demo 1" 
 shows how DST can be loaded from a server at NASA/Goddard.  This URI is not a
-filename but instead are controls for the ["CDAWeb Data Source"](a#CDAWeb "CDAWeb stores data from NASA Earth-orbiting missions"):
+filename but instead are controls for the ["CDAWeb Data Source"](a#cdaweb-data-source "CDAWeb stores data from NASA Earth-orbiting missions"):
 vap+cdaweb:ds=OMNI2_H0_MRG1HR&id=DST1800&timerange=Oct+2016.  
 It indicates the data source, vap+cdaweb, and then the dataset within that 
 database, OMNI2_H0_MRG1HR, and then an identifier for which parameter to plot, 
