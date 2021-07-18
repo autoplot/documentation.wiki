@@ -1,8 +1,8 @@
 QDataSet is the name of the data representation within Autoplot.  Every system ends up having to represent its data in
 some format.  For example, suppose you are building an analysis that needs to handle length measurements as a function 
-of time.  You could accept two arrays, one for the times and one for the lengths.  What units is the length in?  Your
+of time.  You could accept two arrays, one for the times and one for the lengths.  What units are the length in?  Your
 documentation would state that the lengths must be expressed in meters.  How is time represented?  The documentation
-could then state that the times need to be integer milliseconds since the midnight of the day they were collected?  You
+could then state that the times need to be integer milliseconds since the midnight of the day they were collected.  You
 can see that with simple arrays, documentation (which is only understood by a human) is needed.  Most systems end up 
 developing a standard data representation model to handle data.  The complexity of this model is often unnecessary, 
 incrementally developed as new types of data were introduced into the system.  QDataSet was developed as a response to
