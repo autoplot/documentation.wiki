@@ -5,9 +5,10 @@
 The CDAWeb is a center at NASA/Goddard which stores data from Earth-orbiting missions.
 
 <a name="Data_Representation"></a><h2> <span class="mw-headline">1.1.  Data Representation </span></h2>
+
 <b>dataset</b> Structured set of numbers having scientific meaning.  This contains both dependent and independent parameters, such an array Density values which are a function of Time: Density[Time]
 
-<b>metadata</b> Data about the data. For example, the data are numbers representing Density which is a function of Time; and but metadata might include the labels "Density" and "Time" and which spacecraft collected it.  Metadata is often split into "use" and "discovery" metadata, where use would be things you need to know to use the data, such as the units and axis labels; while discovery is what was used to find the data, such as the spacecraft and instrument name.
+<b>metadata</b> Data describing the data. For example, the data are numbers representing Density which is a function of Time; and but metadata might include the labels "Density" and "Time" and which spacecraft collected it.  Metadata is often split into "use" and "discovery" metadata, where use would be things you need to know to use the data, such as the units and axis labels; while discovery is what was used to find the data, such as the spacecraft and instrument name.
 
 <b>QDataSet</b> Autoplot's method for representing a dataset, or data model.  It allows representing trivial data such as the scalar "6.2", Density tabulated as a function of time, spectrograms, or complex joins of tables.  See <a href="/QDataSet" title="QDataSet">QDataSet</a>.
 
