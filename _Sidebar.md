@@ -12,8 +12,8 @@ Table Of Contents
 ### Download a CDF and Plot it with Autoplot
 ### Load a CDF directly from a website
 ## URIs that Point to Data Servers
-### CDAWeb
-### HAPI
+### [CDAWeb](https://github.com/autoplot/documentation/blob/master/datasources/CDAWeb.md)
+### [HAPI](https://github.com/autoplot/documentation/blob/master/datasources/HAPI.md)
 ## URIs 
 ### History
 ### URI uses
