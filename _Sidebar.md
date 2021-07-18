@@ -14,9 +14,9 @@ Table Of Contents
 ## URIs that Point to Data Servers
 ### [CDAWeb](https://github.com/autoplot/documentation/blob/master/datasources/CDAWeb.md)
 ### [HAPI](https://github.com/autoplot/documentation/blob/master/datasources/HAPI.md)
-## URIs 
-### History
-### URI uses
+## [URIs](https://github.com/autoplot/documentation/blob/master/docs/uris.md)
+### [History](https://github.com/autoplot/documentation/blob/master/docs/uris.md)
+### [URI uses](https://github.com/autoplot/documentation/blob/master/docs/uris.md)
 ## Saving Plots to .vap Files
 ### Saving to vap files 
 ### Loading vap files
