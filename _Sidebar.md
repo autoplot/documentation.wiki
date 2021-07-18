@@ -29,7 +29,7 @@ Table Of Contents
 ## CDAWeb
 ## [Das2Servers](Das2Servers)
 ## HAPI Servers
-## ([inline](https://github.com/autoplot/documentation/blob/master/datasources/inline.md)
+## [inline](https://github.com/autoplot/documentation/blob/master/datasources/inline.md)
 
 # Exporting Data
 ## Export Types
