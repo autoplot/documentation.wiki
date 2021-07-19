@@ -17,7 +17,7 @@ Table Of Contents
 ## [URIs](https://github.com/autoplot/documentation/blob/master/docs/uris.md)
 ### [History](https://github.com/autoplot/documentation/blob/master/docs/uris.md)
 ### [URI uses](https://github.com/autoplot/documentation/blob/master/docs/uris.md)
-## Saving Plots to .vap Files
+## [Saving Plots to .vap Files](https://github.com/autoplot/documentation/blob/master/docs/vap_files.md)
 ### Saving to vap files 
 ### Loading vap files
 
