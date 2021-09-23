@@ -460,6 +460,7 @@ import sys
 d= 'https://repo1.maven.org/maven2/org/jcodec/'
 addToSearchPath( sys.path,d+'jcodec/0.2.5/jcodec-0.2.5.jar',monitor.getSubtaskMonitor('load jar'))
 addToSearchPath( sys.path,d+'jcodec-javase/0.2.2/jcodec-javase-0.2.2.jar',monitor.getSubtaskMonitor('load jar'))
+from org.jcodec.api.awt import AWTSequenceEncoder
 ~~~~~
 
 and the script is now able to import the library to make MP4 files.  See
