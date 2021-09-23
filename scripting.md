@@ -456,9 +456,9 @@ with Autoplot's downloading abilities.  The following code can be run in
 Autoplot:
 
 ~~~~~
-d= 'http://central.maven.org/maven2/org/jcodec/'
 import sys
-addToSearchPath( sys.path,d+'jcodec/0.2.2/jcodec-0.2.2.jar',monitor.getSubtaskMonitor('load jar'))
+d= 'https://repo1.maven.org/maven2/org/jcodec/'
+addToSearchPath( sys.path,d+'jcodec/0.2.5/jcodec-0.2.5.jar',monitor.getSubtaskMonitor('load jar'))
 addToSearchPath( sys.path,d+'jcodec-javase/0.2.2/jcodec-javase-0.2.2.jar',monitor.getSubtaskMonitor('load jar'))
 ~~~~~
 
