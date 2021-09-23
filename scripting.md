@@ -448,10 +448,10 @@ needed they are added.  You should feel free to make requests for new commands!
 # Importing Libraries
 Often a Java library exists which contains a code needed for analysis.  For
 example, the Apache Math library was once like this, containing codes for 
-non-linear optimization and .  (It is now built-in to
-Autoplot.)  Another example application would be importing a library which can
+non-linear optimization and other math methods.  (It is now built-in to
+Autoplot.)  Another example application would be importing a library that can
 write mp4 files.  While this may eventually become part of Autoplot as well,
-it can also be imported /at runtime/.  This is a unique feature of Java combined
+it can also be imported <i>at runtime</i>.  This is a unique feature of Java combined
 with Autoplot's downloading abilities.  The following code can be run in 
 Autoplot:
 
