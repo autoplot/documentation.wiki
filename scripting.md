@@ -146,7 +146,7 @@ that ds is a two-index dataset, or "rank 2" dataset, containing measurements
 for each time and energy of the dataset.  The result `r` is also rank 2, but
 the first index has a value for each position where the condition is true, and 
 the second index is for the position within each record.  So ds[r[0,0],r[0,1]] 
-is the first value where the condition is true, and ds[r[-1,0],r[-1,1]] is the 
+is the first value where the condition is true, and ds[r[-1]] is the 
 last.
 
 The third command plots the subset of the data where the condition is true, 
@@ -239,13 +239,13 @@ Autoplot simplifies the script to just the getParam calls and code needed
 to run them (range(1,4) returns 1,2,3 for example) running the simplified
 script to create the GUI.
 
-Enumerations are supported as well, where a list of possible values is 
+Enumerations are supported as well, where a list of possible values is
 enumerated. For example:
 ~~~~~
 sensor= getParam( 'sensor', 'left', 'sensor antenna', ['left','right'] )
 ~~~~~
-will get the parameter sensor, which can be either left or right (with left as 
-the default). When a GUI is created, a droplist of possible values is used 
+will get the parameter sensor, which can be either left or right (with left as
+the default). When a GUI is created, a droplist of possible values is used
 instead of a text entry field.
 
 Last, booleans are allowed, and a checkbox is used when a GUI is produced:
@@ -253,14 +253,14 @@ Last, booleans are allowed, and a checkbox is used when a GUI is produced:
 correct= getParam( 'correct', 'T', 'perform correction on the data', [ 'T', 'F' ] )
 if correct=='T': doCorrection()
 ~~~~~
-Note you cannot use the result as a boolean in the Jython code. You must 
+Note you cannot use the result as a boolean in the Jython code. You must
 compare it to 'T'.  With Autoplot 2020, you can finally use booleans to avoid 
 this problem:
 ~~~~~
 correct= getParam( 'correct', True, 'perform correction on the data', [ True, False ] )
 if correct: doCorrection()
 ~~~~~
-Application-context scripts can use getParam as well.  When the execute button 
+Application-context scripts can use getParam as well.  When the execute button
 is pressed the default values are used, but when shift-Execute is pressed a 
 dialog for controlling the parameters is shown. Scripts can be run from the 
 command line as well, and would look like:
@@ -269,9 +269,9 @@ java -cp autoplot.jar org.autoplot.AutoplotUI --script /tmp/myscript.jy sensor=r
 ~~~~~
 
 ## Exceptions and Logging
-Often when running a process, we know exceptional cases may occur 
+Often when running a process, we know exceptional cases may occur
 and we want to invoke special code to handle them. For example, we may open a 
-sequence of files, and if one is misformatted, we want to log it to a file and 
+sequence of files, and if one is misformatted, we want to log it to a file and
 carry on with processing other files.
 
 In Jython we use try/except blocks, something like:
@@ -378,6 +378,8 @@ takes one or two parameters, and the "Run Batch Tool" at
 for the script.  The job is then run, and blue or red dots show successful and
 failed runs, and the standard output from each run is kept.  Optionally, the
 tool will also capture the canvas image at the end of each run.
+
+<img align="right" src="image/RunBatch.png" width="200">
 
 # Relation Between .jy, .jyds, and .vap Files
 With two types of Jython scripts running around, it can be confusing as to 
