@@ -379,7 +379,7 @@ for the script.  The job is then run, and blue or red dots show successful and
 failed runs, and the standard output from each run is kept.  Optionally, the
 tool will also capture the canvas image at the end of each run.
 
-<img align="right" src="image/RunBatch.png" width="200">
+<img align="right" src="image/runBatch.png" width="200">
 
 # Relation Between .jy, .jyds, and .vap Files
 With two types of Jython scripts running around, it can be confusing as to 
