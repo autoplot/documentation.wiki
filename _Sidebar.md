@@ -55,6 +55,12 @@ Table Of Contents
 ## Managing Autoplot's Data Cache
 ## [Manual Ticks](tickValues)
 
+# Using Autoplot with Python, IDL, and Matlab
+## Reading data into Python
+## Reading data into IDL
+## Reading data into Matlab
+## [Using Autoplot to plot from IDL](https://github.com/autoplot/documentation/blob/master/external/applotIDL.md)
+
 # QDataSet Data Model
 ## [QDataSet Overview](QDataSet)
 ## [Schemes](QDataSet.Schemes)
