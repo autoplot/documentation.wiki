@@ -14,4 +14,5 @@ A table of example control strings and their rendering follows.
 | &amp;Delta;M Parameter | HTML Entities <a href='https://unicodelookup.com/#greek/1' target='_blank'>Table</a> | <img src='image/granny/_Delta_M_Parameter.png'> |
 | &amp;#9742; 555-1212 | HTML Entities | <img src='image/granny/__9742__555_1212.png'> |
 | some &lt;b&gt;Bold&lt;/b&gt; text | Bold text | |
+
 See also https://github.com/das-developers/das2java/wiki/Granny-Text-Strings.
