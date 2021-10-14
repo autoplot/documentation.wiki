@@ -42,7 +42,7 @@ Table Of Contents
 ## Events List
 ## Run Batch
 
-# Annotations
+# [Annotations](https://github.com/autoplot/documentation/blob/master/docs/annotations.md)
 
 # Advanced Topics
 ## [Granny Strings](Granny-Strings)
