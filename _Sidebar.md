@@ -67,3 +67,4 @@ Table Of Contents
 
 # [Scripting](scripting)
 # [Scripting Reference](ScriptingReference)
+# [Scripting Cookbook](scripting-cookbook)
