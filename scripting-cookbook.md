@@ -1,0 +1,1 @@
+Purpose: Reformat and clean up of the cookbook page at autoplot.org/cookbook.
