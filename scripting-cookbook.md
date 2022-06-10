@@ -14,7 +14,7 @@ their own.
 The script [NewLSpec](https://github.com/autoplot/dev/blob/master/demos/2022/NewLSpec.jy) shows how data can be reformed so that L-Shell is
 used for the Y-axis, Time the X-axis, and another parameter, such as the density, is used for the Z-axis (colorbar).
 
-Lines 4 and 5 get the input for the script, namely the timerange to load data and the spacecraft to load.  Lines 8-10 load the three parameters which are scalars which are a function of time.  These datasets are called "rank 1" datasets because they use one index which is the record number.  (A example rank 2 dataset might have three components for each time: B[Time,Component].  This script will produce a rank 2 spectrogram where each record is a the parameters against the L-Shell.)
+Lines 4 and 5 get the input for the script, namely the timerange to load data and the spacecraft to load.  Lines 8-10 load the three parameters which are scalars which are a function of time.  These datasets are called "rank 1" datasets because they use one index which is the record number.  (An example rank 2 dataset might have three components for each time: B[Time,Component].  This script will produce a rank 2 spectrogram where each record is a the parameters against the L-Shell.)
 
 Line 14 defines the Y tags for the result, which will be rank 2.  
 
