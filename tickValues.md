@@ -12,3 +12,4 @@ Here are some examples:
 * *10/10 normal log ticks, with 10 minor divisions.
 * 20,30,40,50  ticks at these locations.
 * 20,30,40,50/2,4,6 major ticks at the locations, with minor ticks at 22,24,26,32,34,36, etc.
+* 100,200,300/50,150,250,350 explicit list of major and minor ticks.
