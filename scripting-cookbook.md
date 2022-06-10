@@ -9,8 +9,8 @@ their own.
 
 ## L-shell as Y-axis
 
-<img src='image/NewLSpec.png' align='right' width='100'>
-The script https://github.com/autoplot/dev/blob/master/demos/2022/NewLSpec.jy shows how data can be reformed so that L-Shell is
+<img src='image/NewLSpec.png' align='right' width='300'>
+The script [NewLSpec](https://github.com/autoplot/dev/blob/master/demos/2022/NewLSpec.jy) shows how data can be reformed so that L-Shell is
 used for the Y-axis, Time the X-axis, and another parameter, such as the density, is used for the Z-axis (colorbar).
 
 
