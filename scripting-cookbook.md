@@ -21,7 +21,7 @@ Line 14 defines the Y tags for the result, which will be rank 2.
 Lines 16-19 set up the data to hold the results.
 
 LANL has produced a variable to mark the inward and outward direction of the spacecraft.  Line 16 identifies where this changes, and these
-changes delimit the inward and outward sweeps.  In lines 21-34 we interpolate over each sweep to produce a uniform sweep in L.
+changes delimit the inward and outward sweeps.  In lines 21-34 we accumulate the data in each sweep to produce a uniform sweep in L.
 
 Lines 36-42 display the results.  Line 36 resets Autoplot to clear any graphics which are on the display, returning it to its initial state.  Line 38 "links" the data together, asserting that the result is a rank 2 dataset which is a function of the times and the lgrid.  If result has more records than times, this would raise an error.  If lgrid has more channels than result has in each record, this too would raise an error.  Line 39 plots the top color plot.  The plot command returns a reference to the plot and the plot element used for the data.  (A plot is the container with three axes, and the plot element is the spectrogram itself).  To verify things, at line 40 we plot a color scatter of time,l,density and if you look carefully at the image you'll see that they are consistent.  Lines 41 and 42 show L and density used for the plot.
 
