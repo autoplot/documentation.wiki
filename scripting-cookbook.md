@@ -27,3 +27,9 @@ Lines 36-42 display the results.  Line 36 resets Autoplot to clear any graphics 
 
 
 # Data Processing
+
+## Multi-core processing
+
+Often we have thousands of small tasks to accomplish to accomplish a bigger task.  For example, we have files which are ASCII and we want to store them as CDF.  Autoplot's scripting environment has the "runInParallel" command, which allows these tasks to be run on multiple "threads," so that multiple cores of the CPU can be utilized at once.
+
+The script [demoRunInParallel423.jy](https://github.com/autoplot/dev/blob/master/demos/2022/20220612/demoRunParallel423.jy) demonstrates how this can be used.  Here, a simple function "runone" takes a file for a given month and converts it to a CDF file.  Calling runone('199501') converts the ASCII file for January 1995 to a CDF file (which is commented out at line 14).  At line 16 we generate all the independent jobs, which are identified by six-digit strings ($Y$m or YYYYmm).  The runInParallel command is then given the function "runone" and then the list of 12 strings for the year 1998.  The runInParallel command uses only six threads, and may soon be made to utilitize more CPU cores available.
