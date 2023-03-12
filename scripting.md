@@ -20,6 +20,7 @@ For example, consider this script:
 ds1= getDataSet( 'http://autoplot.org/data/image/Capture_00158.jpg?channel=greyscale' )
 ds2= getDataSet( 'http://autoplot.org/data/image/Capture_00159.jpg?channel=greyscale' )
 result= abs( ds2 - ds1 )
+plot( result )
 ~~~~~
 
 It should be fairly clear what the script does.  It loads in two grayscale
