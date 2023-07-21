@@ -117,6 +117,7 @@ of commonly used commands to introduce scripting.
 |getDataSet|load the URI into memory|`u='http://autoplot.org/data/14MB_1.qds'`<br>`ds=getDataSet(u,monitor)`|
 |dataset|form a dataset from an array or multiple datasets, adding properties|`dataset(x,y,title='x as a function of y')`|
 |ds.putProperty|set a property for the data|`ds.putProperty(QDataSet.TITLE,'14 MB of data')`|
+|formatDataSet|format the dataset to a file|`formatDataSet(dataset,'/tmp/mydata.cdf')`|
 |plot|plot the data set|`plot(ds,ytitle='14MB'`)|
 |trim|trim the data to the indeces or range|`tr='2000-01-19T01:00/2000-01-20T10:00'`<br>`ds=trim(ds,datumRange(tr))`|
 |where|return indeces where the condition is true|`r=where(ds.gt(1e5))`|
