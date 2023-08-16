@@ -162,7 +162,7 @@ time interval is easily found.  Consider
 
 where 10 files covering the month of January 2000 are found.  
 
-    http://autoplot.org/autoplot/data/agg/efi/2000/po_k0_efi_$Y$m$d_v$v.cdf?POTENT&timerange=2014-01-02
+    http://autoplot.org/autoplot/data/agg/efi/$Y/po_k0_efi_$Y$m$d_v$v.cdf?POTENT&timerange=2000-01-01
 
 is an aggregation, where the data files for a specific time will be downloaded
 and each loaded and combined to make one continuous dataset.  The following 
