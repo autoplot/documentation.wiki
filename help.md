@@ -325,16 +325,61 @@ NetCDF files are like the CDF files used in space physics, but are used more oft
 
 # Exporting Data
 ## Export Types
-## Additional controls
-## Aggregation
+Data can be exported using [menubar]->File->Export Data. This will take the data that has the focus set by the last mouse click and export either the data as it was originally loaded in or as it is displayed. For example, if Flux[Time,Energy,Angle] is loaded, a slice is displayed. The scientist can either export the original 4-D data, or export a slice of just Flux[Time,Energy].
+
+Autoplot's plug-in data sources can also provide methods for formatting data, and the list of available methods for writing data are displayed. Autoplot checks to see if the data will "fit" into the format, and disable the option when it will not. For example, Density[Time] could not be exported as a .png image, but Image[Rows,Columns,3] could.
+
+Plug-in data sources may also provide a GUI which controls how the formatting is done.
+
+There is a second option where Autoplot is able to format many datasets at once, in the "export all" dialog. This will show all the loaded URIs, and will then load them all, interpolate to common timetags, and will "bundle" them into one dataset for export.
+
+## Use within Scripts
+
+When scripting, the command "formatDataSet" is used. The command takes two arguments, a dataset and a URI. The URI is similar to the URI which would read the data, where its arguments are used to control how the data is exported. (A URI string is used because a future version of Autoplot will allow data to be exported to databases and websites, but this has not yet been explored.) URI parameters for scripting are described below. The following script shows how data is loaded from a CDF file and formatted to an ASCII file.
+
+ ```python
+ ds= getDataSet( 'http://autoplot.org/data/ac_h2_mfi_20060101_v05.cdf?Magnitude' )
+ formatDataSet( ds, '/tmp/mag.txt' )
+``````
 
 # PNGWalk Tool
+The PNG Walk Tool provides efficient browsing of a series of images.  An aggregation template which points at png (or jpg) files is entered in its address bar (at the bottom), and all the images are loaded with the interpretted time span for each image.  An astrisk (wildcard) can be used to match files, and the images will be loaded without corresponding time ranges.
+
+Autoplot has a menu item for generating PNG walks.  Given a .vap layout, the template for each png filename, and the time span to cover, Autoplot will produce png images for each interval.  More information about this can be found at [PNG_Walks](http://autoplot.org/PNG_Walks).
+
+Autoplot will also generate a text file called a .pngwalk file, which describes a pngwalk, so that the scientist need not compose the aggregation template themselves.  
 
 # Annotations
+Annotations add additional text to the page. They are free text that can be attached anywhere to the canvas or attached to data. This is a step usually left to another software as the figure is prepared for publication, such as Photoshop or Power Point, but it's useful to be able to do this within Autoplot for communication with a colleague and to get the display all the closer to be ready for publication.
+
+More on annotations [here](http://autoplot.org/Annotations).
 
 # Advanced Topics
 ## Granny Strings 
+All labels may include "Granny" strings defined by Grandle and Nystrom. A few of these are
+
+ !A superscript
+ <br>!B subscript
+ <br>!E superscript with smaller font size
+ <br>!D subscript with smaller font size
+ <br>!N normal position
+ <br>!C carriage return (newline)
+ <br>!S push current position and size on to stack.
+ <br>!R pop position and size from stack.
+
+so that !A2!Ns!A-2!N results in m<sup>2</sup>s<sup>-2</sup>.
+
+Labels may include Unicode (indicated using its entity number, e.g. &amp;#197;). In addition, the named html entities listed at http://www.fileformat.info/format/w3c/htmlentity.htm may be used. The list includes:
+
+Greek letters (use without quotes): &amp;Alpha; &amp;Beta; &amp;Delta; &amp;alpha; &amp;beta; &amp;delta; &amp;pi; &amp;rho; &amp;omega;
+
+Math symbols: &amp;sum; (&sum;) &amp;plusmn; (&plusmn;)
+
+Titles and labels often have a "..." button which will enter a GUI for creating these strings.
+
 ## Colors
+Colors can be selected using a color picker GUI.  This GUI provides a list of Web colors ("SlateBlue") and tool for picking colors off the desktop.  Last, colors can have transparency, so that one dataset can be seen behind another.
+
 ## TimeSeriesBrowse and other Capabilities
 ## Events Lists
 ## Caching
