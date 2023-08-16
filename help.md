@@ -187,7 +187,7 @@ wildcards can be used:
             <ul>
                 <li> $(milli) three digit milliseconds since second boundary. (please use subsec instead of this)
                 <li> $(micro) three digit microseconds since millisecond boundary. (please use subsec instead of this)
-                <li> &dollar;(subsec;places=3) three digits are milliseconds. $(subsec,places=6) means the 6 digits are microseconds.
+                <li> $(subsec;places=3) three digits are milliseconds. $(subsec,places=6) means the 6 digits are microseconds.
                 <li> $v version number, decimal sort. $(v,alpha) is for alpha sort, and $(v,sep) for "x.y.z" Note sometimes the filename will contain a V before this, and this should be just the number like so: V$v
                 <li> $o orbit number, arguments like $(o,id=crres) make this useful. see http://www.autoplot.org/developer.orbitTimeSpec#Orbits_in_Time_Ranges
                 <li> $x ignore, match anything but don't interpret the field.
