@@ -158,11 +158,11 @@ Often in our field you will come across web sites containing directories of
 hundreds of files, systematically named so that the file corresponding to any
 time interval is easily found.  Consider
 
-    https://www.ngdc.noaa.gov/stp/space-weather/satellite-data/satellite-systems/lanl_geo/data/LANL-97A/mpa/20140101_LANL-97A_MPA_MOMENTS_1Cycle_json_v1.1.0.txt?column=SC_POTEN
+    http://autoplot.org/autoplot/data/agg/efi/2000/po_k0_efi_20000101_v01.cdf?POTENT
 
-where 31 files covering the month of January 2014 are found.  
+where 10 files covering the month of January 2000 are found.  
 
-    https://www.ngdc.noaa.gov/stp/space-weather/satellite-data/satellite-systems/lanl_geo/data/LANL-97A/mpa/$Y$m$d_LANL-97A_MPA_MOMENTS_1Cycle_json_v$(v,sep).txt?column=SC_POTEN&timerange=2014-01-02
+    http://autoplot.org/autoplot/data/agg/efi/2000/po_k0_efi_$Y$m$d_v$v.cdf?POTENT&timerange=2014-01-02
 
 is an aggregation, where the data files for a specific time will be downloaded
 and each loaded and combined to make one continuous dataset.  The following 
