@@ -236,11 +236,11 @@ HAPI is an open interface groups can implement to provide access to their data.
 What makes HAPI unique is that any group can set up this API, which has been 
 developed by a committee of heliophysics data providers. HAPI URIs look like:
 
-    vap+hapi:http://datashop.elasticbeanstalk.com/hapi?id=CASSINI_MAG_HI_RES&parameters=SSO_X,SSO_Y,SSO_Z&timerange=2004-07-01
+    vap+hapi:http://hapi-server.org/servers/SSCWeb/hapi?id=ace&parameters=Time,DipL-V&timerange=2023-10-23
 
 which says with the HAPI server located at 
-http://datashop.elasticbeanstalk.com/hapi, from the dataset CASSINI_MAG_HI_RES,
-load the parameters SSO_X,SSO_Y,SSO_Z. Any group can set up a HAPI server using
+http://hapi-server.org/servers/SSCWeb/hapi, from the dataset ace,
+load the parameters DipL-V. Any group can set up a HAPI server using
 the documentation at http://hapi-server.org/.  A list of known HAPI servers is
 retrieved from [https://github.com/hapi-server/servers/blob/master/all.txt](https://github.com/hapi-server/servers/blob/master/all.txt),
 and once a HAPI server is manually entered in the GUI, it will appear in the 
