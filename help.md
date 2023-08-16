@@ -20,23 +20,23 @@ science products.  This document tries to be comprehensive, but one doesn't
 need to understand later sections to use the software productively.
 
 # Installation
-Autoplot can be found at http://autoplot.org/latest/.  It is typically started 
-with Java's WebStart, where clicking on the "Start Autoplot" link will download 
-and start the application after security risk dialogs are confirmed.  Development 
+Autoplot can be found at http://autoplot.org/latest/.  There links are provided
+for Windows and Mac installations, or a single jar file (Java Archive) can be
+used with Java directly.  Development 
 releases with new features and bug fixes are made about once a week.  Though 
 each release is tested using a suite of automatic tests, these 
 development releases may contain new bugs which could interfere use, and should
-not be used in production environments. Production-quality releases have been
-more thoroughly tested, and have been made monthly.
+not be used in production environments. Production-quality releases are
+more thoroughly tested and are made monthly.
 
-WebStart has no longer provided by Oracle and other methods are often used.  
+WebStart was once the easy method for running Java apps, and while a link for WebStart
+is provided, this is no longer recommended. 
 
 On Macs, a .dmg file that contains the Autoplot release and a bundled version
-of the Java Runtime Environment is used.  This 70Mb download is signed and
+of the Java Runtime Environment is used.  This 90Mb download is signed and
 should run on Macs.
 
-Windows machines can use the "single-jar" release.  This is downloaded, and then
-double-clicking on the jar should launch the application.
+For Windows a .exe file is provided which will install Autoplot.
 
 <img src="http://autoplot.org/data/logos/logo48.png" align="right" alt="autoplot logo">
 
