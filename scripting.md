@@ -116,7 +116,7 @@ of commonly used commands to introduce scripting.
 |getFile|retrieve a file to make it local to the machine|`f='http://autoplot.org/data/14MB_1.qds'`<br>`print(getFile(f),monitor).length())`|
 |getDataSet|load the URI into memory|`u='http://autoplot.org/data/14MB_1.qds'`<br>`ds=getDataSet(u,monitor)`|
 |dataset|form a dataset from an array or multiple datasets, adding properties|`dataset(x,y,title='x as a function of y')` and asserting y is dependent on x|
-|bundle|form a "bundle" dataset, asserting that two or more datasets are correlated.
+|bundle|form a "bundle" dataset, asserting that two or more datasets are correlated.|`bmag=getDataSet(...)`<br>`fce=getDataSet(...)`<br>`fpi=getDataSet(...)`<br>`ds=bundle(bmag,fce,fpi)` |
 |ds.putProperty|set a property for the data|`ds.putProperty(QDataSet.TITLE,'14 MB of data')`|
 |formatDataSet|format the dataset to a file|`formatDataSet(dataset,'/tmp/mydata.cdf')`|
 |plot|plot the data set|`plot(ds,ytitle='14MB'`)|
