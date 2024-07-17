@@ -48,7 +48,7 @@ Inline URIs contain data without any more data loading.
 
 Highlite a region in time. Note by default there is some transparency:
 
-  - <http://autoplot.org/autoplot.jnlp?vap+inline:ds=createEvent>('2014-01-01+1:04+to+1:05',0x000000,'error')\&ds
+  - <http://autoplot.org/autoplot.jnlp?vap+inline:ds=createEvent('2014-01-01+1:04+to+1:05',0x000000,'error')&ds>
   - <http://autoplot.org/autoplot.jnlp?vap+inline:2013-044,5kg;2013-045,6kg;2013-046,7kg;2013-047,8kg>
 
 # TSDS Links
