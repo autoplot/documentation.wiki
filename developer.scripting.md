@@ -3731,7 +3731,7 @@ Throws:
 Example:
 
 ```
-fil= downloadResourceAsTempFile( URL('`<http://autoplot.org/data/autoplot.dat>`'), monitor )
+fil= downloadResourceAsTempFile( URL('http://autoplot.org/data/autoplot.dat'), monitor )
 ```
 
 ## getFile( surl, mon )
@@ -3769,7 +3769,7 @@ can be used to monitor the download. Note "monitor" is the local
 variable that contains a ProgressMonitor object.
 
 ```
-uri= '`<http://www.rbsp-ect.lanl.gov/data_pub/rbspa/hope/level2/rbspa_rel01_ect-hope-sci-L2_$Y$m$d_v$(v,sep>`).cdf?FEDU'
+uri= 'http://www.rbsp-ect.lanl.gov/data_pub/rbspa/hope/level2/rbspa_rel01_ect-hope-sci-L2_$Y$m$d_v$(v,sep).cdf?FEDU'
 timerange= getParam( 'timerange', '2013-04-25', 'timerange to load' )
 ds= getDataSet( uri, timerange )
 ```
@@ -3906,27 +3906,6 @@ dom.timeRange= DatumRangeUtil.parseTimeRange('2014')
 print dom.bindings
 ```
 
-# Proper, Fully-Capable, Jython Scripts
-
-Ed W at RPWG points out that python provides some of the functionality I
-recreate, if scientists were willing to learn a little python. Also Bob
-W and I were discussing a method for defining DataSourceEditorPanels for
-jyds sources. I've always meant to have an alternate form for specifying
-these scripts and this section begins this discussion.
-
-```
-def mysource( orbit='A' ):
-  """Look up data for an orbit.
-     orbit: the orbit number to lookup. A,B,C,0-41"""
-```
-
-```
-class plugin:
-  def dataSourceEditorPanel( uri ): uri
-  def getDataSet( params ): QDataSet, or dictionary of calculated parameters
-  def formatDataSet( QDataSet, params )
-```
-
 # TimeSeriesBrowse
 
 Time Series Browse is the datasource's capability to cover long
@@ -4000,7 +3979,7 @@ mm.dataPointSelected= mousePointSelected
 It's tricky to decipher the stack traces in error messages when there's
 a problem in the call back, because Autoplot is not built to receive and
 interpret these messages. In the stack trace, look for the name of the
-script (demoSlice2.jy in this case):
+script (demoSlice2.jy in this case, see HERE):
 
 ```
 at org.python.core.Py.AttributeError(Py.java:127)
@@ -4061,35 +4040,31 @@ A few other things are imported into sessions automatically, because
 they are useful and we don't want to burden new users with having to
 import them.
 
-  - <https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/qds/ops/Ops.html#method_summary>
-  - <https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/autoplot/jythonsupport/JythonOps.html>
-  - <https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/autoplot/jythonsupport/Util.html>
-  - <https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/qds/QDataSet.html>
+  - <https://cottagesystems.com/jenkins/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/qds/ops/Ops.html#method_summary>
+  - <https://cottagesystems.com/jenkins/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/autoplot/jythonsupport/JythonOps.html>
+  - <https://cottagesystems.com/jenkins/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/autoplot/jythonsupport/Util.html>
+  - <https://cottagesystems.com/jenkins/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/qds/QDataSet.html>
     (prefix with class name: QDataSet.DEPEND\_0, etc)
-  - <https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/qds/util/BinAverage.html>
-  - <https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/qds/util/Reduction.html>
+  - <https://cottagesystems.com/jenkins/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/qds/util/BinAverage.html>
+  - <https://cottagesystems.com/jenkins/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/qds/util/Reduction.html>
 
 These are prefixed with the class name (e.g. Units.cm):
 
-  - <https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/datum/DatumRange.html>
-  - <https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/datum/Units.html>
-  - <https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/datum/DatumRangeUtil.html>
-  - <https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/datum/TimeUtil.html>
-  - <https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/datum/TimeParser.html>
-  - <https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/util/filesystem/FileSystem.html>
-  - <https://ci-pw.physics.uiowa.edu/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/fsm/FileStorageModel.html>
+  - <https://cottagesystems.com/jenkins/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/datum/DatumRange.html>
+  - <https://cottagesystems.com/jenkins/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/datum/Units.html>
+  - <https://cottagesystems.com/jenkins/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/datum/DatumRangeUtil.html>
+  - <https://cottagesystems.com/jenkins/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/datum/TimeUtil.html>
+  - <https://cottagesystems.com/jenkins/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/datum/TimeParser.html>
+  - <https://cottagesystems.com/jenkins/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/util/filesystem/FileSystem.html>
+  - <https://cottagesystems.com/jenkins/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/fsm/FileStorageModel.html>
 
 These are useful but must be imported:
 
   - from org.das2.qds import DataSetUtil
-    <http://apps-pw.physics.uiowa.edu/hudson/job/autoplot-javadoc/ws/doc/org/das2/qds/DataSetUtil.html>
+    <https://cottagesystems.com/jenkins/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/qds/DataSetUtil.html>
   - from org.das2.qds.dataset import DataSetOps
-    <http://apps-pw.physics.uiowa.edu/hudson/job/autoplot-javadoc/ws/doc/org/das2/qds/DataSetOps.html>
+    <https://cottagesystems.com/jenkins/job/autoplot-javadoc/lastSuccessfulBuild/artifact/doc/org/das2/qds/DataSetOps.html>
 
-TODO:
-
-  - sync up with javadoc
-  - remove javadoc, this is the authoritative copy
 
 # Order of Operations
 
@@ -4128,8 +4103,8 @@ Here we point out some annoyances to be aware of.
 
 # Debugging with pdb
 
-Python has a debugging method built-in "pdb", which probably could be
-used in Autoplot's scripting environment. However experiments have shown
+Python has a debugging method built-in "pdb", which can be used with some
+care in Autoplot's scripting environment. However experiments have shown
 that it is very easy to loose control of the debugger, potentially
 hanging the application. That said, some notes about this should be
 recorded here: [developer.jython.pdb](developer.jython.pdb "wikilink")
@@ -4139,7 +4114,7 @@ recorded here: [developer.jython.pdb](developer.jython.pdb "wikilink")
 The console tab has a command line so that commands can be entered
 interactively. For example, start the console tab
 (\[menubar\]&rarr;Options&rarr;Enable Feature&rarr;Log Console) and type in at
-the AP prompt "plot( '<http://autoplot.org/data/autoplot.dat>' )". This
+the AP prompt "plot( '<https://autoplot.org/data/autoplot.dat>' )". This
 is the equivalent as typing in the command at the address bar, and also
 executing the command in a script. The session persists between
 commands, so for example you can type in:
@@ -4201,7 +4176,7 @@ to see how close they are. This is a brief list of differences found:
   - pycdf/getDataSet CDF reading is different.
 
 There is an effort to make Jython work with native Python code,
-[JyNI](http://jyni.org/), and this is expected to be released around the
+[JyNI](https://jyni.org/), and this is expected to be released around the
 same time Jython2.7 is released as a production release.
 
 # Including a standard library
