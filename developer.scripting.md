@@ -3701,7 +3701,7 @@ Holding shift and pressing the execute will enter a GUI.
 ## downloadResourceAsTempFile
 
 ```
-downloadResourceAsTempFile( url, mon ) &rarr; File
+downloadResourceAsTempFile( url, mon ) → File
 downloadResourceAsTempFile( url, timeoutSeconds, mon ) → File
 ```
 
