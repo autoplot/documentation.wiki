@@ -41,8 +41,6 @@ ds1= getDataSet( 'http://autoplot.org/data/image/Capture_00158.jpg?channel=greys
 ds2= getDataSet( 'http://autoplot.org/data/image/Capture_00159.jpg?channel=greyscale' )
 result= abs( ds2- ds1 )
 ```
-`
-```
 
 It should be fairly clear what the script does: load in two grayscale
 views of images, and then assign the absolute difference to the variable
