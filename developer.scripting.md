@@ -3701,8 +3701,8 @@ Holding shift and pressing the execute will enter a GUI.
 ## downloadResourceAsTempFile
 
 ```
-downloadResourceAsTempFile( url, mon ) -> File
-downloadResourceAsTempFile( url, timeoutSeconds, mon ) -> File
+downloadResourceAsTempFile( url, mon ) &rarr; File
+downloadResourceAsTempFile( url, timeoutSeconds, mon ) → File
 ```
 
 Download the resource into a file. The URL may be any web address, and
