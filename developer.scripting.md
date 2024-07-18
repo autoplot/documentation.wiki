@@ -4102,7 +4102,7 @@ magnitude(a)\*magnitude(b).gt(0) should be
 Here we point out some annoyances to be aware of.
 
   - Constructor calls fail to adapt to PyQDataSet. QDataSets are adapted
-    to PyQDataSet, which allows ds\[2\] -\> ds.value(2) and all
+    to PyQDataSet, which allows ds\[2\] &rarr; ds.value(2) and all
     operators.
   - Often you have to explicitly convert a number or list into a
     QDataSet. Use the dataset() command.
@@ -4115,7 +4115,7 @@ Here we point out some annoyances to be aware of.
     In the script editor, highlight an expression, and mouse over to get
     a tooltip. The tooltip shows the value of the expression.
   - Similarly, you can highlite an variable or expression, and
-    \[right-click\]-\>Actions-\>Plot. This will send the data highlited
+    \[right-click\]&rarr; Actions&rarr; Plot. This will send the data highlited
     over to another Autoplot running in server mode. Start up a second
     Autoplot (jnlp won't let you do this, so use the single jar),
     Options-\>Enable Server, on port 12345. The "plot" command exports
