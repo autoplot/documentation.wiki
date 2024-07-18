@@ -3787,7 +3787,7 @@ listDirectory( uri )
 For example:
 
 ```
-files= listDirectory( '`<http://autoplot.org/data/>`*.cdf' )
+files= listDirectory( 'http://autoplot.org/data/*.cdf' )
 ```
 
 returns a listing of the directory "uri." If uri ends with a slash, then
@@ -3796,10 +3796,10 @@ the slash is a glob that is matched. Note, the list does not contain the
 folder name, so it is typically added to the result:
 
 ```
-files= listDirectory( '`<http://autoplot.org/data/>`*.cdf' )
+files= listDirectory( 'http://autoplot.org/data/*.cdf' )
 for f in files:
+   print 'http://autoplot.org/data/'+f
 ```
-`&nbsp;&nbsp;&nbsp;print&nbsp;'`&lt;http://autoplot.org/data/'+f&gt;
 
 ## Color
 
