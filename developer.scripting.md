@@ -4212,7 +4212,7 @@ to include those functions. This can also be on a website, so that you
 can share code with colleagues. For example:
 
 ```
-f= getFile( '`<http://www-pw.physics.uiowa.edu/~jbf/autoplot/myfunctions.jy>`',monitor)
+f= getFile( 'https://space.physics.uiowa.edu/~jbf/autoplot/myfunctions.jy',monitor)
 execfile( f.toString() ) 
 ```
   
