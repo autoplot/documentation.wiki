@@ -58,7 +58,7 @@ application context, so that new applications can be created.
 ## Script Editor
 
 Autoplot provides a editor GUI for working with scripts. Selecting
-Options-\>Enable Feature-\>Script Panel will reveal a tab named "script"
+Options&rarr;Enable Feature&rarr;"Script Panel" will reveal a tab named "script"
 where scripts may be entered and executed. The editor provides simple
 completions for this environment. To see completions, enter TAB or
 ctrl-space. (Note TAB can use reset to the TAB character whitespace with
@@ -317,7 +317,7 @@ if ( ds.length()==0 ):
 Application-context scripts can be added to the Autoplot GUI by adding
 them to HOME/autoplot\_data/putting them in the
 HOME/autoplot\_data/bookmarks/tools.xml, which can be added graphically
-with Tools-\>"Manage and Browse Tools", and when a tool is run for the
+with Tools&rarr;"Manage and Browse Tools", and when a tool is run for the
 first time a dialog showing the script and its control panel also has a
 checkbox for adding the script to the Tools menu.
 
@@ -1739,8 +1739,8 @@ returns the number of physical dimensions of a dataset. JOIN, BINS do
 not increase dataset dimensionality. DEPEND increases dimensionality by
 dimensionality of DEPEND ds. BUNDLE increases dimensionality by N where
 N is the number of bundled datasets. Note this includes implicit
-dimensions taken by the primary dataset. Z(time,freq)-\>3
-rand(20,20)-\>3 B\_gsm(20,\[X,Y,Z\])-\>4
+dimensions taken by the primary dataset. Z(time,freq)&rarr;3
+rand(20,20)&rarr;3 B\_gsm(20,\[X,Y,Z\])&rarr;4
 
 Parameters:
 
@@ -3184,7 +3184,7 @@ public static QDataSet sawtooth(QDataSet t)
 
 generates a sawtooth from the tags, where a peak occurs with a period
 2\*PI. All values of T should be ge zero. TODO: I think there should be
-a modp function that is always positive. (-93 % 10 -\>7 though...)
+a modp function that is always positive. (-93 % 10 &rarr;7 though...)
 
 Parameters:
 
@@ -4118,7 +4118,7 @@ Here we point out some annoyances to be aware of.
     \[right-click\]&rarr; Actions&rarr; Plot. This will send the data highlited
     over to another Autoplot running in server mode. Start up a second
     Autoplot (jnlp won't let you do this, so use the single jar),
-    Options-\>Enable Server, on port 12345. The "plot" command exports
+    Options&rarr;Enable Server, on port 12345. The "plot" command exports
     the data as a .qds file and sends a plot command to the Autoplot in
     server mode.
   - to force execution to stop at a given point, I call the undefined
@@ -4138,7 +4138,7 @@ recorded here: [developer.jython.pdb](developer.jython.pdb "wikilink")
 
 The console tab has a command line so that commands can be entered
 interactively. For example, start the console tab
-(\[menubar\]-\>Options-\>Enable Feature-\>Log Console) and type in at
+(\[menubar\]&rarr;Options&rarr;Enable Feature&rarr;Log Console) and type in at
 the AP prompt "plot( '<http://autoplot.org/data/autoplot.dat>' )". This
 is the equivalent as typing in the command at the address bar, and also
 executing the command in a script. The session persists between
