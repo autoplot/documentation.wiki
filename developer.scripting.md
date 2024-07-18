@@ -4145,8 +4145,8 @@ Autoplot session to plot data in the file. This server mode is a session
 just like the command line session. For example try from a unix command
 line:
 
-`unix%&nbsp;wget&nbsp;-O&nbsp;autoplot.jar&nbsp;`&lt;http://autoplot.org/jnlp/latest/autoplot.jar&gt;  
 ```
+unix> wget -O autoplot.jar 'http://autoplot.org/jnlp/latest/autoplot.jar'  
 unix% java -cp autoplot.jar org.autoplot.AutoplotUI --server=12345 &
 unix% telnet localhost 12345
 autoplot> ds1= randn(100)
