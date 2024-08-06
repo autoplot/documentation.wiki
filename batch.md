@@ -61,22 +61,6 @@ The results can be saved to a file, see File-\>"Export Results". Once
 the file name FILE is set, the results will be written to FILE.pending
 as the batch is run.
 
-# What's To-Be-Done
-
-This is a long-overdue facility written to solve a problem one day,
-which turns out to be quite useful. As such, the feature set is still
-incomplete and needs to be flushed out. New features include:
-
-  - A GUI for writing the output file template.
-
-Let us know ([1](https://groups.google.com/forum/#!forum/autoplot)) if
-you have ideas for how to make this more effective\!
-
-# See Also
-
-HTML Tutorial:
-http://autoplot.org/data/tutorials/20170223_runBatch/20170223_1231.html
-
 # multi argument
 
 Since v2022a\_2 Autoplot allows either parameter to be a semicolon-separated list of
@@ -100,4 +84,21 @@ list of seed, red, green, and blue values, split by a semicolon:
 ```
 
 This will set seed, red, green, and blue parameters for each step.
+
+
+# What's To-Be-Done
+
+This is a long-overdue facility written to solve a problem one day,
+which turns out to be quite useful. As such, the feature set is still
+incomplete and needs to be flushed out. New features include:
+
+  - A GUI for writing the output file template.
+
+Let us know ([1](https://groups.google.com/forum/#!forum/autoplot)) if
+you have ideas for how to make this more effective\!
+
+# See Also
+
+HTML Tutorial:
+http://autoplot.org/data/tutorials/20170223_runBatch/20170223_1231.html
 
