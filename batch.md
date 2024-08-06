@@ -49,6 +49,16 @@ The following script parameter types are supported:
 | enumeration    | yes       | Checkbox list allows selection of values to use.         |
 | floats         | yes       | Dialog for creating linspace list (0.1,0.2,0.3,...,99.9) |
 
+# Write PNG
+The "Write" checkbox will write the canvas out to a PNG or PDF file.  The name of the file is controlled with a template
+string, where each $x wildcard is replaced with the field value.  The number of "wildcards" must match the number of
+parameters.  Time strings have slashes (/), spaces, and colons (:) replaced with underscores.
+
+Some simple formatting controls are available as well.  These include:
+* %d format the integer value
+* %04d integer value is formatted into four characters with leading zeros.
+* %06.3f floats are formatted with three decimal places.
+
 # Other Use Cases
 
   - rename weblogs by the last date in the file
