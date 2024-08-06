@@ -83,11 +83,11 @@ you have ideas for how to make this more effective\!
 # See Also
 
 HTML Tutorial:
-<http://autoplot.org/data/tutorials/20170223_runBatch/20170223_1231.html>
+http://autoplot.org/data/tutorials/20170223_runBatch/20170223_1231.html
 
 # multi argument
 
-v2022a\_2 will allow the first (left) parameter to be a list of
+Since v2022a\_2 Autoplot allows either parameter to be a semicolon-separated list of
 parameters, so that you can just run through a list of values.
 
 For example, using the script
