@@ -33,6 +33,9 @@ You can verify the Java version by calling the Java method:
 >> java.lang.System.getProperty('java.version')
 ans =
 1.8.0_181
+>> java.lang.System.getProperty('os.arch')
+ans =
+amd64
 ```
 
 ## Connecting the Jar File
