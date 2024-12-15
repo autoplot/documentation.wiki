@@ -413,20 +413,18 @@ print, apds.toString()
 help, apds.slice( 3 )
 plot, apds.slice( 3 ), /ylog
 ```
-
 Using Autoplot to get a file from the web
 
 ```
 ; Copy and paste these lines to the IDL command prompt.
 ```
-  
-`setenv,&nbsp;'CLASSPATH=autoplot.jar'&nbsp;&nbsp;;&nbsp;download&nbsp;from&nbsp;`&lt;http://autoplot.org/latest/autoplot.jar&gt;  
+setenv, 'CLASSPATH=autoplot.jar'
 ```
 pm= OBJ_NEW( ) ; like null in Java or None in Jython 
 ```
   
 ```
-url= OBJ_NEW( 'IDLJavaObject$URL', 'java.net.URL', '`<https://emfisis.physics.uiowa.edu/events/rbsp-a/misc-support-files/rbspa-half-orbit-periods2.txt>`' )
+url= OBJ_NEW( 'IDLJavaObject$URL', 'java.net.URL', 'https://emfisis.physics.uiowa.edu/events/rbsp-a/misc-support-files/rbspa-half-orbit-periods2.txt' )
 ```
   
 ```
@@ -446,11 +444,4 @@ WHILE NOT EOF(lun) DO BEGIN & $
   print, line
 ENDWHILE
 ```
-
-# Previous Documentation
-
-  - Some older scripts show how to pass data to Autoplot from IDL and
-    MATLAB through a pipe:
-    [1](http://autoplot.svn.sourceforge.net/viewvc/autoplot/autoplot/trunk/VirboAutoplot/src/external/)
-  - <http://autoplot.org/wiki/index.php?title=developer&oldid=3660#IDL.2FMATLAB>
 
