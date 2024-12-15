@@ -47,14 +47,14 @@ example, the release at <http://autoplot.org/jnlp/latest/> has a link to
 a single jar version here:
 <http://autoplot.org/jnlp/latest/autoplot.jar>. We will download it to
 /tmp/autoplot.jar or some location appropriate for your workstation.
-This 30 megabyte jar file is similar to a .so file from C/Fortran and
+This 50 megabyte jar file is similar to a .so file from C/Fortran and
 contains compiled code and also needed resources. Note this is a full
 Autoplot and can be used from the command line, bypassing the mechanism
 normally used to launch Autoplot. If this seems large, consider that
 this contains code to read NetCDF, OpenDAP, CDF, Excel, and many other
 forms of data.
 
-Note this jar file requires Java 7 and will only work with IDL 8.4 and
+Note this jar file requires Java 8 and will only work with IDL 8.4 and
 newer.
 
 Notes:
@@ -62,10 +62,8 @@ Notes:
   - sometimes you'll see this called a jumbojar, which is the name we
     use for our software and all the libraries it needs, combined into
     one jar file.
-  - Latest versions of Autoplot require Java 7, and older versions of
-    IDL may still use Java 6. IDL 8.4 is okay, 8.1 will not work with
-    v2015a\_6 or newer.
-  - IDL 8.1 allows obj.method() as well as obj-\>method(), and this form
+  - Latest versions of Autoplot require Java 8, and IDL must be 8.4 or newer.
+  - Both obj.method() as well as obj-\>method() work at, and the obj.method() form
     is used here.
 
 ### Connecting to IDL
@@ -74,8 +72,8 @@ For IDL, the jar file must be connected to the IDL process before
 starting the session. This must be a fully-qualified path, because it
 will work **inconsistently** if it's not. Using bash:
 
-`Unix&gt;&nbsp;wget&nbsp;-N&nbsp;`&lt;http://autoplot.org/jnlp/latest/autoplot.jar&gt;  
 ```
+Unix> wget -N http://autoplot.org/jnlp/latest/autoplot.jar
 Unix> export CLASSPATH=autoplot.jar
 ```
 
@@ -100,7 +98,7 @@ Here's the code in IDL. Remember, the CLASSPATH variable must be set in
 the Unix environment as described above.
 
 ```
-IDL> apds.setDataSetURI, '`<http://www.autoplot.org/data/swe-np.xls?column=data&depend0=dep0>`'
+IDL> apds.setDataSetURI, 'http://www.autoplot.org/data/swe-np.xls?column=data&depend0=dep0'
 IDL> apds.doGetDataSet
 IDL> print, apds.toString()
 data: data[dep0=287] (dimensionless)
@@ -291,8 +289,7 @@ should consider adding a wrapper for often-used functions to simplify
 this as well.
 
 There's an asynchronous version of the loader, so that multiple things
-can be loaded at once, and progress feedback is provided. (TODO:
-document this.)
+can be loaded at once, and progress feedback is provided.
 
 ## Static methods in IDL
 
@@ -300,8 +297,9 @@ It's a little non-trivial to use static methods in IDL, but it is
 possible. Here is an example showing use of the FileSystem and
 FileStorageModel objects, note the $Static$ part in the OBJ\_NEW part:
 
-`Unix&gt;&nbsp;wget&nbsp;-N&nbsp;`&lt;http://autoplot.org/jnlp/latest/autoplot.jar&gt;  
+
 ```
+Unix> wget -N http://autoplot.org/jnlp/latest/autoplot.jar 
 Unix> export CLASSPATH=autoplot.jar
 ```
   
@@ -339,14 +337,14 @@ IDL> apds.loadDataSet, 'vap+das2Server:`<http://jupiter.physics.uiowa.edu/das/se
 This github directory shows an example where Autoplot is used to
 download files. See ap\_get\_file.pro:
 
-`&nbsp;`&lt;https://github.com/autoplot/dev/tree/master/demos/2021/20210202&gt;
+https://github.com/autoplot/dev/tree/master/demos/2021/20210202
 
 # Problems
 
 Also:
 
   - The CLASSPATH problem in IDL is nasty, because you might have
-    multiple jar files when autoplot and other libraries are needed. I
+    multiple jar files when Autoplot and other libraries are needed. I
     assume this can be done.
   - It seems clear that you'd want to be able to use Autoplot to verify
     data, so applot should accept apds as an argument.
