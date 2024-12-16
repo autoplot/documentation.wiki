@@ -11,10 +11,10 @@ Branch versions are in
 rarely used.
 
 ```
- svn co `<https://svn.code.sf.net/p/autoplot/code/autoplot/trunk/>` autoplot
+ svn co https://svn.code.sf.net/p/autoplot/code/autoplot/trunk/ autoplot
  cd autoplot
+ git clone https://github.com/das-developers/das2java.git
 ```
-`&nbsp;git&nbsp;clone&nbsp;`&lt;https://github.com/das-developers/das2java.git&gt;
 
 Check out the sources with Netbeans or some other svn client into the
 directory "autoplot"
