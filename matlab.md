@@ -25,7 +25,7 @@ data formats, and this code is useful in Matlab as well.
 
 First we need to connect the Autoplot code to the environment. In these
 examples, "Unix\>" is used to indicate commands entered into a Unix BASH
-shell, and "MATLAB\>" an MATLAB v7.7 session.
+shell, and "MATLAB\>" a MATLAB v7.7 session.
 
 You can verify the Java version by calling the Java method:
 
