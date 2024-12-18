@@ -42,9 +42,9 @@ amd64
 
 In either case, you'll need to download the Autoplot "single jar"
 release that is available along with each release of the software. For
-example, the development release at <http://autoplot.org/jnlp/latest/>
+example, the development release at <https://autoplot.org/jnlp/latest/>
 has a link to a single jar version here:
-<http://autoplot.org/jnlp/latest/autoplot.jar>. For MATLAB, you don't
+<https://autoplot.org/jnlp/latest/autoplot.jar>. For MATLAB, you don't
 need to download the file, but to be consistent with IDL, we will
 download it to /tmp/autoplot.jar or some location appropriate for your
 workstation. This 30 megabyte jar file is similar to a .so file from C
@@ -66,7 +66,7 @@ MATLAB> javaaddpath( '/tmp/autoplot.jar' )
 Note this can be a URL, like
 
 ```
-MATLAB> javaaddpath( 'http://autoplot.org/jnlp/latest/autoplot.jar' )
+MATLAB> javaaddpath( 'https://autoplot.org/jnlp/latest/autoplot.jar' )
 ```
 
 Note older versions of Matlab use Java 6 and will not work with Autoplot
@@ -88,11 +88,11 @@ MATLAB](idlMatlabInterface.png
 "Autoplot can be used to read data into IDL and MATLAB")
 
 Suppose you have been using the Autoplot URI (data address)
-<http://www.autoplot.org/data/swe-np.xls?column=data&depend0=dep0> to
+<https://autoplot.org/data/swe-np.xls?column=data&depend0=dep0> to
 read data into Autoplot.
 
 ```
-MATLAB> apds.setDataSetURI( '`<http://www.autoplot.org/data/swe-np.xls?column=data&depend0=dep0>`' )
+MATLAB> apds.setDataSetURI( 'https://autoplot.org/data/swe-np.xls?column=data&depend0=dep0' )
 MATLAB> apds.doGetDataSet
 ```
 
@@ -104,7 +104,7 @@ ignored. Note the default autoplot\_data/fscache must always be used.
 MATLAB> apds
 apds =
 ```
-<http://www.autoplot.org/data/swe-np.xls?column=data&depend0=dep0>  
+<https://autoplot.org/data/swe-np.xls?column=data&depend0=dep0>  
 ```
 data: data[dep0=288] (dimensionless)
 dep0: dep0[288] (days since 1899-12-30T00:00:00.000Z) (DEPEND_0)
@@ -196,7 +196,7 @@ Other classes Autoplot uses can be accessed. For example,
 
 ```
 sc= org.autoplot.ScriptContext;
-x= sc.getCompletions( 'vap+cdfj:`<http://autoplot.org/data/somedata.cdf>`?')
+x= sc.getCompletions( 'vap+cdfj:http://autoplot.org/data/somedata.cdf?')
 ```
 
 lists all the variables in the CDF file.
@@ -238,7 +238,7 @@ Also:
 # See Also
 
 Here is the nightly test which tells all:
-<http://jfaden.net/jenkins/job/autoplot-test024/>. See Test024.java,
+<http://cottagesystems.com/jenkins/job/autoplot-test024/>. See Test024.java,
 which uses Java (instead of Matlab) to call the interface.
 
 # Complete MATLAB Examples
@@ -246,7 +246,7 @@ which uses Java (instead of Matlab) to call the interface.
 ```
 apds= org.autoplot.idlsupport.APDataSet;
 t= '2019-01-17';
-apds.setDataSetURI( strcat( '`<https://cdaweb.gsfc.nasa.gov/sp_phys/data/ace/swepam/level_2_cdaweb/swe_k0/$Y/ac_k0_swe_$Y$m$d_v$v.cdf?Np&timerange=>`', t ) );
+apds.setDataSetURI( strcat( 'https://cdaweb.gsfc.nasa.gov/sp_phys/data/ace/swepam/level_2_cdaweb/swe_k0/$Y/ac_k0_swe_$Y$m$d_v$v.cdf?Np&timerange=', t ) );
 apds.doGetDataSet;
 apds.setPreferredUnits( 'hours since 2019-01-17' );
 plot( apds.values( apds.depend(0) ), apds.values );
@@ -256,7 +256,7 @@ Read Emfisis waveform files:
 
 ```
 apds= org.autoplot.idlsupport.APDataSet;
-apds.setDataSetURI( '`<https://emfisis.physics.uiowa.edu/Flight/RBSP-A/L2/2013/10/03/rbsp-a_WFR-waveform-continuous-burst_emfisis-L2_20131003T17_v1.3.2.cdf?BuSamples>`' );
+apds.setDataSetURI( 'https://emfisis.physics.uiowa.edu/Flight/RBSP-A/L2/2013/10/03/rbsp-a_WFR-waveform-continuous-burst_emfisis-L2_20131003T17_v1.3.2.cdf?BuSamples' );
 apds.doGetDataSet;
 apds.setPreferredUnits( 'seconds since 2013-10-03T17:00' );
 plot( apds.values( apds.depend(1) ), apds.slice(1) );
@@ -266,7 +266,7 @@ We wish to easily write Excel files (.xls). This script allows us to do
 this with Autoplot:
 
 ```
-javaaddpath( '`<http://autoplot.org/jnlp/latest/autoplot.jar>`' )
+javaaddpath( 'https://autoplot.org/jnlp/latest/autoplot.jar' )
 SC= org.autoplot.ScriptContext; 
 ```
   
