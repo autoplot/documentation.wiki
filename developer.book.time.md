@@ -34,8 +34,9 @@ Presumably Units.CDF_TT2100 would be introduced, if this software is still usefu
 
 | name  | example value  |  as string | resolution  |
 |---|---|---|---|
-| Unit.t1970 | example value | as string | resolution |
 | t1970 | 1.7356896E9 | 2025-01-01T00:00:00.000Z | 2.384186e-007 s |
+| ms1970 | 1.7356896E12 | 2025-01-01T00:00:00.000Z | 2.441406e-004 ms |
+| mj1958 | 24472.0 | 2025-01-01T00:00:00.000Z | 3.637979e-012 days |
 | cdfTT2000 | 7.88961669184E17 | 2025-01-01T00:00:00.000Z | 1ns |
 | us2000 | 7.890048E14 | 2025-01-01T00:00:00.000Z | 1.250000e-001 microseconds |
 
