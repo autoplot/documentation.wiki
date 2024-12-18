@@ -66,11 +66,11 @@ MATLAB> javaaddpath( '/tmp/autoplot.jar' )
 Note this can be a URL, like
 
 ```
-MATLAB> javaaddpath( '`<http://autoplot.org/jnlp/latest/autoplot.jar>`' )
+MATLAB> javaaddpath( 'http://autoplot.org/jnlp/latest/autoplot.jar' )
 ```
 
 Note older versions of Matlab use Java 6 and will not work with Autoplot
-version v2015a\_5 and newer.
+version v2015a\_5 and newer.  Autoplot requires Java 8 to be installed.
 
 Now we can test to see that the jar file is connected:
 
