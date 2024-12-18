@@ -47,7 +47,7 @@ has a link to a single jar version here:
 <https://autoplot.org/jnlp/latest/autoplot.jar>. For MATLAB, you don't
 need to download the file, but to be consistent with IDL, we will
 download it to /tmp/autoplot.jar or some location appropriate for your
-workstation. This 30 megabyte jar file is similar to a .so file from C
+workstation. This 50 megabyte jar file is similar to a .so file from C
 and Fortran, and contains compiled code and also needed resources. Note
 this is a full Autoplot and can be used from the command line, bypassing
 the mechanism normally used to launch Autoplot. If this seems large,
