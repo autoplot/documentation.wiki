@@ -22,6 +22,23 @@ which could become outdated. Note however that events which occur during
 the leap second are not properly represented, and subtractions used to
 calculate distances will be missing the leap second as well.
 
+In Autoplot scripting, the object Units is automatically imported, so that
+many units are available.  For example, Units.us2000 is the number of non-leap microseconds since 2000-01-01T00:00Z.
+Units.us2000 was the standard unit for many operators in Das2.  Note as we 
+use it to represent later and later times, its resolution becomes poorer, and
+Units.us2020 can also be used.  Units.t1970 is commonly used in many systems,
+though its resolution is limited for times in 2020.  Units.cdfTT2000 is interesting
+because it is typically backed by a 64-bit long integer, so its resolution
+does not degrade with time, though times after about 2170 cannot be represented.
+Presumably Units.CDF_TT2100 would be introduced, if this software is still useful.
+
+| name  | example value  |  as string | resolution  |
+|---|---|---|---|
+| Unit.t1970 | example value | as string | resolution |
+| t1970 | 1.7356896E9 | 2025-01-01T00:00:00.000Z | 2.384186e-007 s |
+| cdfTT2000 | 7.88961669184E17 | 2025-01-01T00:00:00.000Z | 1ns |
+| us2000 | 7.890048E14 | 2025-01-01T00:00:00.000Z | 1.250000e-001 microseconds |
+
 # Other topics suggested by Ivar
 
   - different formats (cdfTT2000, ...)
