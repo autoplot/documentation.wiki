@@ -471,7 +471,7 @@ Note more abstract schemes are coming to describe scientific use of
 datasets.
 
 See
-<http://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/QDataSet/src/org/das2/qds/examples/Schemes.java>
+<https://github.com/das-developers/das2java/blob/main/QDataSet/src/org/das2/qds/examples/Schemes.java>
 which starts to experiment with detecting schemes programmatically.
 
 # Schemes Not Described
