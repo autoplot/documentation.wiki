@@ -37,4 +37,5 @@ Note:
 
   - <https://sourceforge.net/p/autoplot/feature-requests/381/>
   - <sftp://jfaden.net/home/jbf/ct/autoplot/script/demos/pythonDebugger>
+  - <https://github.com/autoplot/dev/blob/master/demos/2025/20250430/debuggingJython.jy>
 
