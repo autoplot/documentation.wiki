@@ -26,10 +26,6 @@ which reads the files.
 If the environment variable "jydsExtension_<EXT>" is set, then this
 alternate version of the script will be used. Logger apdss.jyds will
 report what script is actually used.
-
-```
-System.setProperty("jydsExtension_sps","")
-```
   
 ```
 System.setProperty("jydsExtension_sps","file:/home/jbf/project/earth/svn/public/jyds/readTypeSps.jyds")
