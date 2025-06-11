@@ -6,14 +6,15 @@ https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/QDataSet/src/or
 ### Datum
 rank==0<br>
 * digital - will display the string representation in the upper left corner of the plot
-* eventsList - will display a strike line at this location
+* eventsList - will display a strike line at this location in x.
 
 There is a Java object "Datum" for this type which is typically used.
 
 ### Datum Range
-rank==1<br>length()==2<br>not a bundle 
+rank==1<br>length()==2<br>not a bundle<br>bins_0=min,max
 
-<em>No renderers support this form.</em>
+* digital
+* eventsList - should display the interval in x.
 There is a Java object "DatumRange" for this type which is typically used.
 
 ### Bounding Box 
