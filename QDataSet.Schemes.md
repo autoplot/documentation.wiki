@@ -5,39 +5,40 @@ https://sourceforge.net/p/autoplot/code/HEAD/tree/autoplot/trunk/QDataSet/src/or
 
 ### Datum
 rank==0<br>
-* digital - will display the string representation in the upper left corner of the plot
-* eventsList - will display a strike line at this location in x.
+* Digital - will display the string representation in the upper left corner of the plot
+* Events List - will display a strike line at this location in x.
 
 There is a Java object "Datum" for this type which is typically used.
 
 ### Datum Range
 rank==1<br>length()==2<br>not a bundle<br>bins_0=min,max
 
-* digital
-* eventsList - should display the interval in x.
+* Digital - will display string rendering of the datum range.
+* Events Bar - should display the interval in x.
 There is a Java object "DatumRange" for this type which is typically used.
 
 ### Bounding Box 
 rank==2<br>length()==2<br>length(1)==2 
 
-<em>No renderers support this form.</em>
+* Bounds
 
 ### rank 2 waveform 
 rank==2<br>has depend_0 which is the base time for each waveform<br>has depend_1 which are the offsets<br>depend_1 units are offset of depend_0 units
 
-* series
-* huge scatter
+* Series
+* Huge Scatter
 
 ### rank 3 waveform 
 rank==3<br>each slice is rank 2 waveform 
 
-* series
-* huge scatter
+* Series
+* Huge Scatter
 
 ### rank 2 waveform rank 2 offsets 
 like rank 2 waveform, but depend_1 is rank 2. 
 
-series
+* Series
+* Huge Scatter (TODO: verify)
 
 ### time series 
 has DEPEND_0<br>DEPEND_0 units are time locations
@@ -48,31 +49,31 @@ Almost any render plots this form, exceptions include PitchAngleDistributionRend
 <img src='https://github.com/autoplot/documentation/blob/master/small_spectrogram.png' align='right'>
 rank==2 or rank==3<br>not a bundle 
 
-spectrogram 
+* spectrogram 
 
 ### complex spectrogram 
 
 rank==3<br>
 zeroth index is a "join" which just connects one or more simple spectrograms.
 
-spectrogram
+* spectrogram
 
 ### vector time series 
 <img src='http://jfaden.net/~jbf/autoplot/renderings/VectorTimeSeries.sm.png' align='right'>
 time series<br>rank==2<br>isQube<br>each component has same units 
 
-series by unbundling 
+* series by unbundling 
 
 ### color scatter 
 <img src='http://jfaden.net/~jbf/autoplot/renderings/XYZData.png' align='right'>
 
 rank==2<br>length(0)=3 
 
-color scatter
+* color scatter
 
 ### events list 
 rank==2<br>bundle<br>length(0)==3 or length(0)==4 
-events bar
+* events bar
 
 ### events list with colors 
 <img src='https://github.com/autoplot/documentation/blob/master/20200123_191030_sm.png' align='right' alt='vap+dat:http://autoplot.org/autoplot/data/event/events.dat'>
