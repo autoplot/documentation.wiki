@@ -6,6 +6,8 @@ into Python, and to use other Autoplot codes from these environments
 See also: [help.jython](help.jython "wikilink") which is the Java-based
 version of Python which is used to script Autoplot.
 
+See https://github.com/autoplot/python which is the most up-to-date!
+
 # Introduction
 
 **More recent versions of Python (e.g 3.8 on Linux) are not able to use
