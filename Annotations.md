@@ -122,9 +122,10 @@ will show the value of the tag "name" in the USER\_PROPERTIES map, and
 will show the number of records in a CDF file. Other examples include:
 
 ```
-%{PROPERTIES.DEPEND_0.UNITS}
+%{PROPERTIES.DEPEND_0.UNITS}  -- grab units from a dataset's timetags
 %{CONTEXT}
-%{TIMERANGE}
+%{TIMERANGE} -- display the dom timerange, using the xaxis position or plot context property
+%{TIMERANGE;FORMAT=$o}  --  display the orbit number when an orbit time range is used, like orbit:rbspa-pp:960
 ```
 
 # Control Sequences
