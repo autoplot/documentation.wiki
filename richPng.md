@@ -109,4 +109,4 @@ What happens with this is vaguely defined:
   - define convention for decorating existing images, for example have
     ".richpng" file alongside the original.
   - a JSON schema should be written to describe the format.
-
+  - See https://sourceforge.net/p/autoplot/feature-requests/858/
