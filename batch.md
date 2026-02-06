@@ -105,6 +105,16 @@ to disk.  The jobs will be enumerated in the subdirectory "jobs" and as the batc
 be moved from "jobs" to "pending" and then to "complete".  On filesystems where move (or rename) is an atomic operation 
 (like with Linux and Mac, and modern Windows filesystems), multiple machines can work together to complete a batch job. 
 
+# Multi-threaded runs
+Processors can handle multiple tasks simultaneously, each task is done on a "thread".  When a processor is described as an
+64-core processor, it means it can efficiently handle 64 tasks simultaneously.  (This simplifies things greatly, and note that
+other tasks such as painting the canvas and take time too, not to mention other processes running on the machine.)  But
+often you can run many jobs at the same time without any performance loss (per job).  So when running with the Run Batch Tool
+it will ask how many threads to use, and for an eight-core CPU you might see if eight threads gives eight times speedup.  The
+command line can also accept --runBatchThreads to explicitly control this, and the default is eight.  Note the Run Batch Tool
+with multiple parameters does not support parallel execution, so save to a .batch file and run from the command line.
+
+
 # What's To-Be-Done
 
 This is a long-overdue facility written to solve a problem one day,
