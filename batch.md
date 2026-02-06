@@ -30,9 +30,9 @@ print r.length()
 ```
 
 The batch tool can be used to used to run this on each image in a set of
-files. In Autoplot, select \[menubar\]-\>Tools-\>Run Batch..., and then
+files. In Autoplot, select \[menubar\]&rarr;Tools&rarr;Run Batch..., and then
 in the GUI select the script
-"<http://autoplot.org/data/script/examples/countColors.jy>" and hit the
+"https://github.com/autoplot/dev/blob/master/demos/2026/20260206/countColors.jy" and hit the
 green play button. On the left window, the parameters of the script are
 listed in the droplist. Select timerange, and then in the area below,
 enter each timerange. Typically this would be copy-and-pasted, and there
@@ -45,7 +45,7 @@ The following script parameter types are supported:
 
 | Parameter Type | Supported | How                                                      |
 | -------------- | --------- | -------------------------------------------------------- |
-| resourceURI    | yes       | File Chooser Dialog allows selection of files.           |
+| resourceURI    | yes       | File Chooser Dialog allows selection of multiple files.  |
 | enumeration    | yes       | Checkbox list allows selection of values to use.         |
 | floats         | yes       | Dialog for creating linspace list (0.1,0.2,0.3,...,99.9) |
 
@@ -95,6 +95,15 @@ list of seed, red, green, and blue values, split by a semicolon:
 
 This will set seed, red, green, and blue parameters for each step.
 
+# .batch files
+A batch file is a JSON text file with the base script URI and all the parameter values to run the script with.  This
+can be saved and loaded in the Run Batch Tool, or run from the command line (v2026a_2) using the --runBatch command
+line argument.  
+
+The batch will be managed in memory, or if the --runBatchDirectory is set then the state of the batch job is written
+to disk.  The jobs will be enumerated in the subdirectory "jobs" and as the batch is run (from the command line), they will
+be moved from "jobs" to "pending" and then to "complete".  On filesystems where move (or rename) is an atomic operation 
+(like with Linux and Mac, and modern Windows filesystems), multiple machines can work together to complete a batch job. 
 
 # What's To-Be-Done
 
