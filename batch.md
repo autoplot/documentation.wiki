@@ -138,6 +138,7 @@ which turns out to be quite useful. As such, the feature set is still
 incomplete and needs to be flushed out. New features include:
 
   - A GUI for writing the output file template.
+  - Run Batch Tool will connect to Run Batch Directory and show status of the run.
 
 Let us know ([1](https://groups.google.com/forum/#!forum/autoplot)) if
 you have ideas for how to make this more effective\!
