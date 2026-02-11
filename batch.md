@@ -114,6 +114,21 @@ it will ask how many threads to use, and for an eight-core CPU you might see if 
 command line can also accept --runBatchThreads to explicitly control this, and the default is eight.  Note the Run Batch Tool
 with multiple parameters does not support parallel execution, so save to a .batch file and run from the command line.
 
+The command line argument --runBatchDirectory is the name of the directory where the batch is managed.  When this is created, empty
+directories are created:
+* <code>jobs</code> - text files forming a queue of jobs to perform.  
+* <code>pending</code> - a batch processor has claimed a job and is performing the work.
+* <code>completed</code> - a job has been run successfully.
+* <code>exceptions</code> - jobs which raised an exception are put here.
+* <code>stdout</code> - the standard output of each job.
+* <code>images</code> - links to images created by the batch job. "testPngFilename" is used to set the template.
+When the batch is started, the processor which set up the job is the "host".  It creates the file main.batch at the root of the batch
+directory.  When this file exists already and jobs are found in the jobs directory, the batch processor is started in "guest" mode,
+meaning it will start pulling jobs from the jobs directory to assist in the batch run.  In this way, many Autoplot processes on multiple
+machines, can cooperate to complete the batch job more quickly.  If the file "shutdown.txt" is found in the directory, all guests and the
+host should quit processing soon.
+
+Note job files in <code>completed</code> will have useful data about which batch processor and machine was used to complete the job.
 
 # What's To-Be-Done
 
