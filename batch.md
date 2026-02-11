@@ -122,6 +122,7 @@ directories are created:
 * <code>exceptions</code> - jobs which raised an exception are put here.
 * <code>stdout</code> - the standard output of each job.
 * <code>images</code> - links to images created by the batch job. "testPngFilename" is used to set the template.
+
 When the batch is started, the processor which set up the job is the "host".  It creates the file main.batch at the root of the batch
 directory.  When this file exists already and jobs are found in the jobs directory, the batch processor is started in "guest" mode,
 meaning it will start pulling jobs from the jobs directory to assist in the batch run.  In this way, many Autoplot processes on multiple
