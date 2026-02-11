@@ -126,7 +126,10 @@ directories are created:
 When the batch is started, the processor which set up the job is the "host".  It creates the file main.batch at the root of the batch
 directory.  When this file exists already and jobs are found in the jobs directory, the batch processor is started in "guest" mode,
 meaning it will start pulling jobs from the jobs directory to assist in the batch run.  In this way, many Autoplot processes on multiple
-machines, can cooperate to complete the batch job more quickly.  If the file "shutdown.txt" is found in the directory, all guests and the
+machines, can cooperate to complete the batch job more quickly.  Note that the filesystem containing the run batch directory must support 
+atomic moves, so that only one process will become custodian of any job.  All modern filesystems do.
+
+If the file "shutdown.txt" is found in the directory, all guests and the
 host should quit processing soon.
 
 Note job files in <code>completed</code> will have useful data about which batch processor and machine was used to complete the job.
