@@ -128,12 +128,13 @@ will show the number of records in a CDF file. Other examples include:
 %{TIMERANGE;FORMAT=$o}  --  display the orbit number when an orbit time range is used, like orbit:rbspa-pp:960
 ```
 Note that .vap files themselves can have macros, which share the same namespace as
-annotations.  See 
+annotations.  See https://github.com/autoplot/documentation/blob/main/md/MacrosInVaps.md .
+
 
 # Control Sequences
 
 There are some control sequences which are useful in labels (axis labels
-as well as annotations) as well.  See https://github.com/autoplot/documentation/blob/main/md/MacrosInVaps.md
+as well as annotations) as well.  
 
 ```
 !(color;saddleBrown)
