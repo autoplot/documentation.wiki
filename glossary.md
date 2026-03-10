@@ -346,7 +346,7 @@ four columns, having startTime, endTime, \[rgbColor,\] label.
 file, like "orbit:junoPP:7"
 
 **ad-hoc orbit time range** orbits time range, with the filename, like
-"<http://das2.org/Orbits/de1.dat>"
+"<https://github.com/das-developers/das2meta/blob/main/orbits/de1.dat>"
 
 **data mashing** the practice of taking several datasets and combining
 them to create a new dataset. For example, take B magnitude and
