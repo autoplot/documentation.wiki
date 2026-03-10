@@ -209,6 +209,10 @@ appropriate for the data, but the scientist (or script) can override
 this. This shows rendering types:
 <http://autoplot.org/developer.renderTypes>
 
+**decorators** From design patterns in computer science, something that adds functionality to existing object.
+
+**painters** Painters draw things on to the graphics context in Java2D graphics.
+
 **keyword** See named parameter. IDL uses this name for its similar
 idiom, and keyword is sometimes used as a synonym.
 
