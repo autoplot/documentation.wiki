@@ -232,7 +232,7 @@ DataSetSelector with the "inspect" button pressed.
 
 **inspect button** folder and magnifier.
 
-**play button** green triangle pointed west.
+**play button** green triangle pointed east (<img src="https://github.com/autoplot/documentation/blob/main/md/icons/play.png?raw=true">).
 
 **GUI** graphical user interface.
 
