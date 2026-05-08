@@ -88,7 +88,7 @@ This allows one label to point at multiple targets.
 Autoplot has an "annotation" command simplifying use in Jython scripts:
 
 ```
-a= annotation(0,text="Annotation",borderType='Rounded_Rectangle')
+a= annotation(0,text='Annotation',borderType='Rounded_Rectangle')
 ```
 
 The "0" is like the plot command's index, where it is just an index so
@@ -125,7 +125,8 @@ will show the number of records in a CDF file. Other examples include:
 %{PROPERTIES.DEPEND_0.UNITS}  -- grab units from a dataset's timetags
 %{CONTEXT}
 %{TIMERANGE} -- display the dom timerange, using the xaxis position or plot context property
-%{TIMERANGE;FORMAT=$o}  --  display the orbit number when an orbit time range is used, like orbit:rbspa-pp:960
+%{TIMERANGE;FORMAT=$o}  --  display the orbit number when an orbit time range is used, like orbit:rbspa-pp:960  Note this only works when special orbit range objects are found (objects containing the spacecraft context), and these are easily lost as axes are tweaked.
+%{TIMERANGE;CONTEXT=ts2-roi-list;FORMAT=$o} -- explicitly declares the spacecraft context, and will allow for 10% fuzz around the start and stop of the interval.
 ```
 Note that .vap files themselves can have macros, which share the same namespace as
 annotations.  See https://github.com/autoplot/documentation/blob/main/md/MacrosInVaps.md .
